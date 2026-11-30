@@ -169,4 +169,45 @@
       { id: 78, name: "Fur Oil", category: "Bodycare", price: 3600, stock: 12, image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80", desc: "Signature pubic hair & skin oil.", rating: 4.8 },
       { id: 79, name: "Topicals Like Butter", category: "Bodycare", price: 2800, stock: 16, image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80", desc: "Thick ceramide body cream.", rating: 4.7 },
       { id: 80, name: "Kopari Coconut Melt", category: "Bodycare", price: 1800, stock: 22, image: "https://images.unsplash.com/photo-1597354930198-d1f0590c528f?auto=format&fit=crop&w=600&q=80", desc: "100% organic coconut oil.", rating: 4.8 }
-    ],
+    ]
+  };
+
+  // ============================================================
+  // PRODUCT DATA ACCESS - Single Source of Truth
+  // ============================================================
+  // Reads products from localStorage with fallback to defaultProducts
+  function getProducts() {
+    const storageKey = window.JHUMUR_CONFIG?.storageKeys?.products || 'jhumur_products';
+    try {
+      const stored = localStorage.getItem(storageKey);
+      if (stored) {
+        const parsed = JSON.parse(stored);
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          return parsed;
+        }
+      }
+    } catch (e) {
+      console.warn('Failed to parse products from localStorage:', e);
+    }
+    // Fallback to default products
+    return window.JHUMUR_CONFIG?.defaultProducts || [];
+  }
+
+  // Expose getProducts globally
+  window.getProducts = getProducts;
+
+  // Save products to localStorage
+  function saveProducts(products) {
+    const storageKey = window.JHUMUR_CONFIG?.storageKeys?.products || 'jhumur_products';
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(products));
+      return true;
+    } catch (e) {
+      console.error('Failed to save products to localStorage:', e);
+      return false;
+    }
+  }
+
+  // Expose saveProducts globally
+  window.saveProducts = saveProducts;
+})();
