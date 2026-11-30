@@ -10,22 +10,54 @@ package-lock.json
 # OS
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # Claude/Development
 .claude/
 .agents/
 skills-lock.json
 
-# Personal/Private
-*.docx
+# Personal/Private - Financial & Business
 *.xlsx
+*.docx
 *.pdf
-/signatures/
-/BOQ/
-/Leave Register/
-/Wedding/
-/Skills/
-/Full moon/
-Authorization_Letter.docx
 *_Signature*.png
+Authorization_Letter.docx
+*_Year_Financial_Report*.xlsx
+Attendance_Report*.html
+Attendance_Report*.xlsx
+Attendence.xlsx
+Sales.xlsx
+DIT_logo*.png
+Dit Logo.png
+
+# Personal/Private - Folders
+BOQ/
+Leave Register/
+Wedding/
+Skills/
+Full moon/
+
+# Build scripts (not part of website)
+build_*.js
+extract_*.js
 generate_*.js
+find_*.js
+scratch_*.js
+search_*.js
+read_*.js
+verify_*.js
+update_*.js
+apply_*.js
+clean_*.js
+setup_*.js
+add_print_buttons.js
+remove_github_btn.js
+
+# Dashboard data
+dashboard_data.json
+financial_report_dashboard.html
+
+# Package files
+package.json
+package-lock.json
