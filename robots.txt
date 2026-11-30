@@ -1,0 +1,100 @@
+# Jhumur Hut - robots.txt
+# Luxury Beauty & Skincare E-commerce
+
+User-agent: *
+Allow: /
+
+# Disallow admin and private areas
+Disallow: /admin.html
+Disallow: /order.html
+Disallow: /account.html
+Disallow: /login.html
+Disallow: /checkout.html
+Disallow: /tracking.html
+Disallow: /skin-quiz.html
+Disallow: /wishlist.html
+Disallow: /*.json$
+Disallow: /sw.js
+Disallow: /manifest.json
+Disallow: /touch-gestures.js
+Disallow: /brand-colors.css
+
+# Allow search engines to crawl product pages
+Allow: /product.html
+Allow: /category.html
+Allow: /index.html
+
+# AI Crawler Control
+User-agent: GPTBot
+Disallow: /admin.html
+Disallow: /order.html
+Disallow: /account.html
+Disallow: /login.html
+Disallow: /checkout.html
+Disallow: /tracking.html
+Disallow: /skin-quiz.html
+Disallow: /wishlist.html
+Allow: /product.html
+Allow: /category.html
+Allow: /index.html
+
+User-agent: CCBot
+Disallow: /admin.html
+Disallow: /order.html
+Disallow: /account.html
+Disallow: /login.html
+Disallow: /checkout.html
+Disallow: /tracking.html
+Disallow: /skin-quiz.html
+Disallow: /wishlist.html
+Allow: /product.html
+Allow: /category.html
+Allow: /index.html
+
+User-agent: ChatGPT-User
+Disallow: /admin.html
+Disallow: /order.html
+Disallow: /account.html
+Disallow: /login.html
+Disallow: /checkout.html
+Disallow: /tracking.html
+Disallow: /skin-quiz.html
+Disallow: /wishlist.html
+Allow: /product.html
+Allow: /category.html
+Allow: /index.html
+
+User-agent: Anthropic-AI
+Disallow: /admin.html
+Disallow: /order.html
+Disallow: /account.html
+Disallow: /login.html
+Disallow: /checkout.html
+Disallow: /tracking.html
+Disallow: /skin-quiz.html
+Disallow: /wishlist.html
+Allow: /product.html
+Allow: /category.html
+Allow: /index.html
+
+User-agent: PerplexityBot
+Disallow: /admin.html
+Disallow: /order.html
+Disallow: /account.html
+Disallow: /login.html
+Disallow: /checkout.html
+Disallow: /tracking.html
+Disallow: /skin-quiz.html
+Disallow: /wishlist.html
+Allow: /product.html
+Allow: /category.html
+Allow: /index.html
+
+# Crawl delay (be respectful)
+Crawl-delay: 10
+
+# Sitemap location
+Sitemap: https://jhumurhut.com/sitemap.xml
+
+# Host preference
+Host: https://jhumurhut.com

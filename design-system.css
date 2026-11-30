@@ -1,0 +1,138 @@
+/* ==========================================================================
+   JHUMUR HUT - ULTIMATE LUXURY DESIGN SYSTEM v3.0
+   "Ethereal Beauty, Redefined"
+   An avant-garde, world-class e-commerce framework
+   ========================================================================== */
+
+:root {
+  /* ============================================================
+     COLOR PALETTE: "Celestial Rose & Obsidian"
+     ============================================================ */
+
+  /* Primary: Obsidian Black - The depth of luxury */
+  --color-obsidian: #080808;
+  --color-onyx: #121212;
+
+  /* Brand: Ethereal Rose */
+  --color-rose-gold: #E5B7A1;
+  --color-champagne-luxe: #F3E5D8;
+  --color-deep-rose: #9D2D44;
+  --color-neon-rose: #FF3B6B;
+
+  /* Textures */
+  --color-silk: #F9F7F5;
+  --color-pearl: #FFFFFF;
+
+  /* Typography Tokens */
+  --font-main: 'Plus Jakarta Sans', sans-serif;
+  --font-editorial: 'Playfair Display', serif;
+  --font-signature: 'Great Vibes', cursive;
+
+  /* Spacing System (Golden Ratio inspired) */
+  --s-1: 0.5rem;
+  --s-2: 1rem;
+  --s-3: 1.5rem;
+  --s-4: 2.5rem;
+  --s-5: 4rem;
+  --s-6: 6.5rem;
+
+  /* Shadows: "Weightless" shadows */
+  --shadow-float: 0 30px 60px -12px rgba(0, 0, 0, 0.25);
+  --shadow-glow: 0 0 40px rgba(157, 45, 68, 0.15);
+
+  /* Bezier Curves */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-luxury: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+/* Base Overrides */
+body {
+  background-color: var(--color-obsidian);
+  color: var(--color-silk);
+  font-family: var(--font-main);
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Glassmorphism 2.0 */
+.glass-luxe {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Typography Utility */
+.editorial-text {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.signature-text {
+  font-family: var(--font-signature);
+}
+
+/* Buttons: The "Impact" Button */
+.btn-impact {
+  background: var(--color-pearl);
+  color: var(--color-obsidian);
+  padding: 1.25rem 2.5rem;
+  border-radius: 100px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+  transition: all 0.6s var(--ease-expo);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-impact:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(255, 255, 255, 0.1);
+  background: var(--color-rose-gold);
+}
+
+/* Luxury Card */
+.card-luxe {
+  background: var(--color-onyx);
+  border-radius: 24px;
+  padding: 1rem;
+  transition: all 0.8s var(--ease-luxury);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.card-luxe:hover {
+  background: #1a1a1a;
+  border-color: rgba(229, 183, 161, 0.2);
+  transform: translateY(-10px);
+}
+
+/* Hero Title Mask */
+.text-mask {
+  background: linear-gradient(to right, #fff 20%, #E5B7A1 50%, #9D2D44 80%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 8s linear infinite;
+}
+
+@keyframes shine {
+  to { background-position: 200% center; }
+}
+
+/* Immersive Scroll Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s var(--ease-expo);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}

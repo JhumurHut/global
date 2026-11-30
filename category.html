@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Category | Jhumur Hut</title>
+
+    <!-- Website Tab Favicon Logo -->
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#080808" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#080808" media="(prefers-color-scheme: light)">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jhumur Hut">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Jhumur Hut">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- Speculative Loading -->
+    <script type="speculationrules">
+    {
+      "prefetch": [
+        { "source": "document", "where": { "and": [
+          { "href_matches": "/product.html*" },
+          { "href_matches": "/index.html*" },
+          { "href_matches": "/account.html*" }
+        ]}}
+      ]
+    }
+    </script>
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" as="style" href="/design-system.css" fetchpriority="high">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&family=Great+Vibes&display=swap" crossorigin>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&family=Great+Vibes&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <!-- Design System -->
+    <link rel="stylesheet" href="/design-system.css" media="print" onload="this.media='all'">
+    <link rel="preload" as="script" href="/shared-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/recommendation-engine.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/accessibility-seo.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/performance.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/loyalty-engine.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/header-utils.js" fetchpriority="high">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#080808',
+                        onyx: '#121212',
+                        'rose-gold': '#E5B7A1',
+                        'champagne-luxe': '#F3E5D8',
+                        'deep-rose': '#9D2D44',
+                        'neon-rose': '#FF3B6B',
+                        silk: '#F9F7F5',
+                        pearl: '#FFFFFF',
+                    },
+                    fontFamily: {
+                        main: ['Plus Jakarta Sans', 'sans-serif'],
+                        editorial: ['Playfair Display', 'serif'],
+                        signature: ['Great Vibes', 'cursive'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-main bg-obsidian text-silk antialiased flex flex-col min-h-screen" data-theme="dark">
+
+    <!-- HEADER -->
+    <header class="bg-onyx/80 backdrop-blur-xl border-b border-white/5 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-4 group">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-rose-gold via-deep-rose to-pearl p-0.5 shadow-glow group-hover:scale-105 transition-transform duration-500 overflow-hidden">
+                        <img src="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png" alt="Jhumur Hut Official Logo" class="w-full h-full object-cover rounded-full border border-white/10">
+                    </div>
+                    <div>
+                        <span class="signature-text text-3xl md:text-4xl font-normal text-rose-gold block leading-none">Jhumur Hut</span>
+                        <span class="text-[10px] tracking-widest uppercase font-semibold text-champagne-luxe/60 block mt-1">Ladies Beauty & Skincare Paradise</span>
+                    </div>
+                </a>
+
+                <a href="index.html" class="btn-impact text-sm px-6 py-3">
+                    <span>Back to Home</span>
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-16 flex-1 space-y-12">
+        <!-- Category Header -->
+        <div class="text-center reveal">
+            <span class="text-micro font-bold uppercase tracking-widest text-rose-gold/70 bg-white/5 px-4 py-1.5 rounded-full border border-white/10">Curated Collection</span>
+            <h1 id="catTitle" class="editorial-text text-display-lg font-bold text-silk mt-4 text-mask">Category Collection</h1>
+            <p class="text-body-lg text-white/50 mt-3 max-w-2xl mx-auto">Discover our hand-picked selection of premium beauty essentials, crafted for the modern connoisseur.</p>
+        </div>
+
+        <!-- Sort & Filter Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-4 glass-luxe rounded-2xl p-4 reveal delay-1">
+            <div class="flex items-center gap-3">
+                <span class="text-body-sm text-white/50">Sort by:</span>
+                <select id="sortSelect" class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl text-body-sm focus:outline-none focus:ring-2 focus:ring-rose-gold/50 text-silk bg-onyx/50" onchange="applySort()">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="newest">Newest First</option>
+                    <option value="rating">Top Rated</option>
+                </select>
+            </div>
+            <div class="flex items-center gap-2">
+                <span class="text-body-sm text-white/50" id="productCount">0 Products</span>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div id="catProductsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" role="list"></div>
+
+        <!-- Pagination -->
+        <div id="pagination" class="flex items-center justify-center gap-2 reveal delay-2" style="display: none;"></div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-onyx border-t border-white/5 py-12 text-center text-body-sm reveal">
+        <p class="signature-text text-4xl text-rose-gold mb-2">Jhumur Hut</p>
+        <p class="text-champagne-luxe/60 mb-4">Dhaka, Bangladesh | Authentic Ladies Beauty & Skincare Paradise</p>
+        <p class="text-white/30 text-caption">© 2026 Jhumur Hut. All rights reserved.</p>
+    </footer>
+
+    <script src="/shared-utils.js"></script>
+    <script src="/header-utils.js"></script>
+    <script>
+        // ============================================================
+        // CATEGORY PAGE LOGIC - v3.0 Design System
+        // ============================================================
+
+        const params = new URLSearchParams(window.location.search);
+        const cat = params.get('cat') || 'Skincare';
+        document.getElementById('catTitle').innerText = `${cat} Collection`;
+
+        let allProducts = [];
+        let currentPage = 1;
+        const productsPerPage = 12;
+
+        // Use shared utilities for product data
+        function getProducts() {
+            return window.getProducts ? window.getProducts() : [];
+        }
+
+        function applySort() {
+            const sortBy = document.getElementById('sortSelect').value;
+            switch(sortBy) {
+                case 'price-low': allProducts.sort((a, b) => a.price - b.price); break;
+                case 'price-high': allProducts.sort((a, b) => b.price - a.price); break;
+                case 'newest': allProducts.sort((a, b) => b.id - a.id); break;
+                case 'rating': allProducts.sort((a, b) => (b.rating || 4.5) - (a.rating || 4.5)); break;
+                default: allProducts.sort((a, b) => a.id - b.id);
+            }
+            currentPage = 1;
+            renderProducts();
+            renderPagination();
+        }
+
+        function renderProducts() {
+            const container = document.getElementById('catProductsGrid');
+            const start = (currentPage - 1) * productsPerPage;
+            const end = start + productsPerPage;
+            const pageProducts = allProducts.slice(start, end);
+
+            document.getElementById('productCount').innerText = `${allProducts.length} Products`;
+
+            if (pageProducts.length === 0) {
+                container.innerHTML = `
+                    <div class="col-span-full text-center py-20">
+                        <div class="skeleton h-12 w-64 mx-auto rounded-xl mb-6"></div>
+                        <p class="text-white/40 text-body-lg">No items found in this category.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = pageProducts.map((p, idx) => `
+                <article class="card-luxe group relative overflow-hidden flex flex-col justify-between reveal" style="animation-delay: ${idx * 50}ms" role="listitem">
+                    <div class="aspect-square bg-onyx relative overflow-hidden">
+                        <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute top-4 left-4">
+                            <span class="text-micro font-bold uppercase tracking-wider glass-luxe text-rose-gold px-3 py-1.5 rounded-full border border-white/10">${p.category}</span>
+                        </div>
+                        ${p.stock > 0 ? '' : '<div class="absolute top-4 right-4 bg-slate-500/90 text-white text-micro font-bold px-3 py-1.5 rounded-full">Out of Stock</div>'}
+                        <div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex gap-3 justify-center">
+                            <button onclick="quickView(${p.id})" class="w-12 h-12 rounded-full glass-luxe flex items-center justify-center hover:bg-white/10 transition-colors shadow-lg" aria-label="Quick view ${p.name}">
+                                <i class="fa-solid fa-eye text-rose-gold"></i>
+                            </button>
+                            <button onclick="addToWishlist(${p.id})" class="w-12 h-12 rounded-full glass-luxe flex items-center justify-center hover:bg-white/10 transition-colors shadow-lg" aria-label="Add ${p.name} to wishlist">
+                                <i class="fa-regular fa-heart text-white/80"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <h4 class="editorial-text font-semibold text-body-lg text-silk line-clamp-2">${p.name}</h4>
+                        <div class="flex items-center justify-between pt-3 border-t border-white/5">
+                            <span class="text-rose-gold font-bold text-body-xl">${window.JHUMUR_CONFIG?.business?.currencySymbol || '৳'} ${p.price.toLocaleString()}</span>
+                            <a href="product.html?id=${p.id}" class="btn-impact text-xs px-5 py-2.5">
+                                <span>View</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function renderPagination() {
+            const totalPages = Math.ceil(allProducts.length / productsPerPage);
+            const pagination = document.getElementById('pagination');
+
+            if (totalPages <= 1) {
+                pagination.style.display = 'none';
+                return;
+            }
+            pagination.style.display = 'flex';
+
+            let html = '';
+            if (currentPage > 1) {
+                html += `<button onclick="changePage(${currentPage - 1})" class="w-12 h-12 rounded-full glass-luxe flex items-center justify-center hover:bg-white/10 transition-colors"><i class="fa-solid fa-chevron-left text-rose-gold"></i></button>`;
+            }
+            for (let i = 1; i <= totalPages; i++) {
+                if (i === 1 || i === totalPages || (i >= currentPage - 1 && i <= currentPage + 1)) {
+                    html += `<button onclick="changePage(${i})" class="w-12 h-12 rounded-full ${i === currentPage ? 'bg-gradient-to-r from-rose-gold to-deep-rose text-obsidian shadow-glow font-bold' : 'glass-luxe text-white/80 hover:bg-white/10'} transition-all duration-300">${i}</button>`;
+                } else if (i === currentPage - 2 || i === currentPage + 2) {
+                    html += `<span class="w-12 h-12 flex items-center justify-center text-white/30">...</span>`;
+                }
+            }
+            if (currentPage < totalPages) {
+                html += `<button onclick="changePage(${currentPage + 1})" class="w-12 h-12 rounded-full glass-luxe flex items-center justify-center hover:bg-white/10 transition-colors"><i class="fa-solid fa-chevron-right text-rose-gold"></i></button>`;
+            }
+            pagination.innerHTML = html;
+        }
+
+        function changePage(page) {
+            currentPage = page;
+            renderProducts();
+            renderPagination();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function quickView(id) {
+            window.location.href = `product.html?id=${id}`;
+        }
+
+        function addToWishlist(id) {
+            const user = JSON.parse(localStorage.getItem('jhumur_logged_user'));
+            if (!user) { window.location.href = 'login.html'; return; }
+            let wishlist = JSON.parse(localStorage.getItem('jhumur_wishlist') || '[]');
+            if (!wishlist.includes(id)) { wishlist.push(id); localStorage.setItem('jhumur_wishlist', JSON.stringify(wishlist)); }
+            if (window.haptic) window.haptic('light');
+            // Show toast instead of alert
+            showToast('Added to wishlist! ❤️');
+        }
+
+        function showToast(message) {
+            const toast = document.createElement('div');
+            toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 glass-luxe px-6 py-3 rounded-xl shadow-glow z-50 animate-fade-up text-white/90';
+            toast.innerText = message;
+            document.body.appendChild(toast);
+            setTimeout(() => { toast.style.opacity = '0'; toast.style.transform = 'translate(-50%, 20px)'; setTimeout(() => toast.remove(), 300); }, 2500);
+        }
+
+        // Initialize
+        allProducts = getProducts().filter(p => p.category === cat);
+        applySort();
+
+        // Initialize header account system
+        if (window.renderHeaderAccountSystem) {
+            window.renderHeaderAccountSystem();
+        }
+
+        // Register Service Worker for PWA
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(reg => console.log('[SW] Registered:', reg.scope))
+                    .catch(err => console.log('[SW] Registration failed:', err));
+            });
+        }
+
+        // Initialize Touch Gestures
+        if (window.TouchGestures) {
+            window.TouchGestures.init();
+        }
+
+        // Initialize Recommendation Engine
+        if (window.RecommendationEngine) {
+            window.RecommendationEngine.init();
+
+            // Predictive search enhancement
+            const searchContainer = document.createElement('div');
+            searchContainer.className = 'relative w-full sm:w-80';
+            searchContainer.innerHTML = `
+                <input type="text" id="predictiveSearch" placeholder="Search products..." class="w-full glass-luxe px-4 py-2.5 rounded-xl text-body-sm focus:outline-none focus:ring-2 focus:ring-rose-gold/50 text-silk placeholder-white/40 bg-onyx/50" autocomplete="off">
+                <div id="searchSuggestions" class="absolute top-full left-0 right-0 mt-2 glass-luxe rounded-xl shadow-glow hidden z-50 max-h-80 overflow-y-auto border border-white/10"></div>
+            `;
+            // Insert before sort select
+            const sortContainer = document.querySelector('.flex.items-center.gap-3');
+            if (sortContainer) {
+                sortContainer.parentElement.insertBefore(searchContainer, sortContainer);
+            }
+
+            // Predictive search functionality
+            const searchInput = document.getElementById('predictiveSearch');
+            const suggestionsContainer = document.getElementById('searchSuggestions');
+            let searchDebounce = null;
+
+            if (searchInput && window.RecommendationEngine) {
+                searchInput.addEventListener('input', (e) => {
+                    clearTimeout(searchDebounce);
+                    searchDebounce = setTimeout(() => {
+                        const query = e.target.value.trim();
+                        if (query.length >= 2) {
+                            const suggestions = window.RecommendationEngine.semanticSearch(query, 6);
+                            if (suggestions.length > 0) {
+                                suggestionsContainer.innerHTML = suggestions.map(p => `
+                                    <a href="product.html?id=${p.id}" class="block px-4 py-3 hover:bg-white/5 transition-colors flex items-center gap-3 border-b border-white/5 last:border-0">
+                                        <img src="${p.image}" alt="${p.name}" class="w-12 h-12 object-cover rounded-lg">
+                                        <div class="flex-1">
+                                            <p class="font-semibold text-silk text-body-sm">${p.name}</p>
+                                            <p class="text-rose-gold font-bold text-caption">${window.JHUMUR_CONFIG?.business?.currencySymbol || '৳'} ${p.price.toLocaleString()}</p>
+                                        </div>
+                                    </a>
+                                `).join('');
+                                suggestionsContainer.classList.remove('hidden');
+                            } else {
+                                suggestionsContainer.classList.add('hidden');
+                            }
+                        } else {
+                            suggestionsContainer.classList.add('hidden');
+                        }
+                    }, 150);
+                });
+
+                // Hide suggestions on click outside
+                document.addEventListener('click', (e) => {
+                    if (!searchContainer.contains(e.target)) {
+                        suggestionsContainer.classList.add('hidden');
+                    }
+                });
+            }
+        }
+
+        // Intersection Observer for reveal animations
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>

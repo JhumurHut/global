@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Product Details - Jhumur Hut</title>
+
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#080808" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#080808" media="(prefers-color-scheme: light)">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jhumur Hut">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Jhumur Hut">
+    <meta name="format-detection" content="telephone=no">
+
+    <script type="speculationrules">
+    {
+      "prefetch": [
+        { "source": "document", "where": { "and": [
+          { "href_matches": "/index.html*" },
+          { "href_matches": "/category.html*" },
+          { "href_matches": "/account.html*" }
+        ]}}
+      ]
+    }
+    </script>
+
+    <!-- Design System v3.0 - Obsidian & Celestial Rose -->
+    <link rel="stylesheet" href="/design-system.css">
+
+    <!-- Fonts & Icons -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+
+    <!-- Core Scripts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preload" as="script" href="/shared-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/recommendation-engine.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/virtual-tryon.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/accessibility-seo.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/performance.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/loyalty-engine.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/header-utils.js" fetchpriority="high">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#080808',
+                        onyx: '#121212',
+                        'rose-gold': '#E5B7A1',
+                        'champagne-luxe': '#F3E5D8',
+                        'deep-rose': '#9D2D44',
+                        'neon-rose': '#FF3B6B',
+                        silk: '#F9F7F5',
+                        pearl: '#FFFFFF',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        cursive: ['Great Vibes', 'cursive'],
+                    },
+                    boxShadow: {
+                        'float': '0 30px 60px -12px rgba(0, 0, 0, 0.25)',
+                        'glow': '0 0 40px rgba(157, 45, 68, 0.15)',
+                    },
+                    transitionTimingFunction: {
+                        'expo': 'cubic-bezier(0.16, 1, 0.3, 1)',
+                        'luxury': 'cubic-bezier(0.76, 0, 0.24, 1)',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-obsidian text-silk font-sans min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header id="siteHeader" class="fixed top-0 left-0 right-0 z-50 glass-luxe border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-4 group">
+                <div class="w-11 h-11 md:w-12 md:h-12 rounded-full bg-gradient-to-tr from-rose-gold via-champagne-luxe to-silk p-1 shadow-md group-hover:scale-105 transition-transform duration-500 overflow-hidden flex-shrink-0">
+                    <div class="w-full h-full bg-obsidian rounded-full flex items-center justify-center overflow-hidden">
+                        <img src="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png" alt="Jhumur Hut Official Logo" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="hidden sm:block">
+                    <span class="font-cursive text-2xl md:text-3xl font-normal text-silk block leading-none">Jhumur Hut</span>
+                    <span class="text-[9px] tracking-widest uppercase font-semibold text-rose-gold/70 block mt-0.5">Ladies Beauty & Skincare Paradise</span>
+                </div>
+            </a>
+
+            <div class="flex items-center gap-4">
+                <a href="index.html" class="text-body-sm font-semibold text-silk/70 hover:text-silk transition-colors flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 hover:border-white/20 glass-luxe">
+                    <i class="fa-solid fa-arrow-left"></i> Catalog
+                </a>
+
+                <div id="accountMenuWrapper" class="relative group/acc"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN PRODUCT DETAILS -->
+    <main class="flex-1 pt-28 pb-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <!-- Breadcrumb -->
+            <nav class="mb-8 flex items-center gap-2 text-xs text-silk/40" aria-label="Breadcrumb">
+                <a href="index.html" class="hover:text-rose-gold transition-colors">Home</a>
+                <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                <a href="category.html" class="hover:text-rose-gold transition-colors">Catalog</a>
+                <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                <span id="breadcrumbCategory" class="text-silk/60">Category</span>
+                <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                <span id="breadcrumbName" class="font-medium text-silk">Product</span>
+            </nav>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8" id="productMain">
+                <!-- Loading Skeleton -->
+                <div class="lg:col-span-2 space-y-6" id="gallerySkeleton">
+                    <div class="aspect-square bg-onyx rounded-2xl skeleton"></div>
+                    <div class="flex gap-3 overflow-x-auto pb-2 no-scrollbar">
+                        <div class="flex-shrink-0 w-20 h-20 rounded-xl bg-onyx skeleton"></div>
+                        <div class="flex-shrink-0 w-20 h-20 rounded-xl bg-onyx skeleton"></div>
+                        <div class="flex-shrink-0 w-20 h-20 rounded-xl bg-onyx skeleton"></div>
+                        <div class="flex-shrink-0 w-20 h-20 rounded-xl bg-onyx skeleton"></div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-1" id="infoSkeleton">
+                    <div class="sticky top-28 space-y-6 bg-onyx/50 backdrop-blur-xl rounded-2xl border border-white/5 p-6 glass-luxe">
+                        <div class="h-6 w-2/3 bg-onyx rounded skeleton"></div>
+                        <div class="h-10 w-full bg-onyx rounded skeleton"></div>
+                        <div class="h-6 w-1/4 bg-onyx rounded skeleton"></div>
+                        <div class="h-12 w-full bg-onyx rounded skeleton"></div>
+                        <div class="h-16 w-full bg-onyx rounded-xl skeleton"></div>
+                        <div class="h-16 w-full bg-onyx rounded-xl skeleton"></div>
+                        <div class="space-y-3 pt-6 border-t border-white/5">
+                            <div class="h-5 w-full bg-onyx rounded skeleton"></div>
+                            <div class="h-5 w-full bg-onyx rounded skeleton"></div>
+                            <div class="h-5 w-full bg-onyx rounded skeleton"></div>
+                            <div class="h-5 w-full bg-onyx rounded skeleton"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PRODUCT TABS SECTION -->
+    <section id="tabsSection" class="hidden px-4 sm:px-6 lg:px-8 pb-16">
+        <div class="max-w-7xl mx-auto">
+            <div class="card-luxe overflow-hidden">
+                <div class="border-b border-white/5">
+                    <nav class="flex gap-1 p-1 bg-onyx/50" role="tablist" aria-label="Product details">
+                        <button role="tab" aria-selected="true" onclick="switchTab('description')" id="tab-description" class="tab-btn flex-1 py-3 px-6 text-caption font-semibold text-silk/70 hover:text-silk rounded-xl transition-colors bg-obsidian/50 shadow-sm">Description</button>
+                        <button role="tab" aria-selected="false" onclick="switchTab('ingredients')" id="tab-ingredients" class="tab-btn flex-1 py-3 px-6 text-caption font-semibold text-silk/50 hover:text-silk/70 rounded-xl transition-colors">Ingredients</button>
+                        <button role="tab" aria-selected="false" onclick="switchTab('howto')" id="tab-howto" class="tab-btn flex-1 py-3 px-6 text-caption font-semibold text-silk/50 hover:text-silk/70 rounded-xl transition-colors">How to Use</button>
+                        <button role="tab" aria-selected="false" onclick="switchTab('reviews')" id="tab-reviews" class="tab-btn flex-1 py-3 px-6 text-caption font-semibold text-silk/50 hover:text-silk/70 rounded-xl transition-colors">Reviews</button>
+                    </nav>
+                </div>
+
+                <div class="p-6 md:p-8 space-y-8">
+                    <div id="panel-description" class="tab-panel active" role="tabpanel">
+                        <h3 class="editorial-text text-title-lg font-bold text-silk mb-6">Product Description</h3>
+                        <p id="pDesc" class="text-body-md text-silk/70 leading-relaxed whitespace-pre-wrap">Product description loading...</p>
+                        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="glass-luxe rounded-2xl p-5 border border-white/5"><p class="font-semibold text-silk mb-2 flex items-center gap-2"><i class="fa-solid fa-circle-check text-rose-gold"></i> 100% Authentic Guaranteed</p><p class="text-body-sm text-silk/60">Sourced directly from authorized distributors</p></div>
+                            <div class="glass-luxe rounded-2xl p-5 border border-white/5"><p class="font-semibold text-silk mb-2 flex items-center gap-2"><i class="fa-solid fa-truck-fast text-rose-gold"></i> Fast Delivery Across Bangladesh</p><p class="text-body-sm text-silk/60">Express shipping to all districts</p></div>
+                            <div class="glass-luxe rounded-2xl p-5 border border-white/5"><p class="font-semibold text-silk mb-2 flex items-center gap-2"><i class="fa-solid fa-shield-halved text-rose-gold"></i> Money-Back Authenticity Guarantee</p><p class="text-body-sm text-silk/60">Full refund if not 100% genuine</p></div>
+                            <div class="glass-luxe rounded-2xl p-5 border border-white/5"><p class="font-semibold text-silk mb-2 flex items-center gap-2"><i class="fa-solid fa-gift text-rose-gold"></i> Free Samples with Every Order</p><p class="text-body-sm text-silk/60">Discover new favorites</p></div>
+                        </div>
+                    </div>
+
+                    <div id="panel-ingredients" class="tab-panel" role="tabpanel">
+                        <h3 class="editorial-text text-title-lg font-bold text-silk mb-6">Full Ingredient List (INCI)</h3>
+                        <div id="ingredientsList" class="glass-luxe rounded-2xl p-6 border border-white/5"><p class="text-body-md text-silk/70 leading-relaxed" id="ingredientsText">Loading ingredients...</p></div>
+                        <div class="mt-6 p-4 glass-luxe border border-white/5 rounded-2xl"><p class="font-semibold text-silk mb-3 flex items-center gap-2"><i class="fa-solid fa-circle-info text-champagne-luxe"></i> Key Benefits</p><ul id="keyBenefits" class="space-y-2 text-body-sm text-silk/70"></ul></div>
+                    </div>
+
+                    <div id="panel-howto" class="tab-panel" role="tabpanel">
+                        <h3 class="editorial-text text-title-lg font-bold text-silk mb-6">How to Use</h3>
+                        <div id="howToUseSteps" class="space-y-6"></div>
+                        <div class="mt-8 p-4 glass-luxe border border-white/5 rounded-2xl"><p class="font-semibold text-silk mb-3 flex items-center gap-2"><i class="fa-solid fa-lightbulb text-champagne-luxe"></i> Pro Tips</p><ul id="proTips" class="space-y-2 text-body-sm text-silk/70"></ul></div>
+                    </div>
+
+                    <div id="panel-reviews" class="tab-panel" role="tabpanel">
+                        <div class="flex items-center justify-between mb-8"><h3 class="editorial-text text-title-lg font-bold text-silk">Customer Reviews</h3><button class="btn-impact text-micro"><span>Write a Review</span><i class="fa-solid fa-pen text-xs"></i></button></div>
+                        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8 p-6 glass-luxe border border-white/5 rounded-2xl">
+                            <div class="md:col-span-1 text-center"><div class="text-5xl md:text-7xl font-bold text-silk" id="avgRating">4.9</div><div class="flex items-center justify-center gap-1 text-champagne-luxe mt-2" id="avgStars"></div><p class="text-body-sm text-silk/50 mt-1" id="totalReviews">Based on 128 reviews</p></div>
+                            <div class="md:col-span-3 space-y-2" id="ratingBreakdown"></div>
+                        </div>
+                        <div id="reviewsList" class="space-y-6"></div>
+                        <div class="text-center mt-8"><button class="glass-luxe border border-white/10 text-silk/70 font-semibold py-3 px-8 rounded-xl hover:border-rose-gold/50 hover:text-silk transition-colors">Load More Reviews</button></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RELATED PRODUCTS / COMPLETE THE ROUTINE -->
+    <section id="relatedSection" class="hidden px-4 sm:px-6 lg:px-8 pb-16">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center justify-between mb-8"><h2 class="editorial-text text-display-sm font-bold text-silk">Complete Your Routine</h2><a href="category.html" class="text-body-sm font-semibold text-rose-gold hover:text-champagne-luxe transition-colors flex items-center gap-1">View All <i class="fa-solid fa-arrow-right text-xs"></i></a></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="relatedProducts"></div>
+        </div>
+    </section>
+
+    <!-- BUNDLE SUGGESTIONS -->
+    <section id="bundleSection" class="hidden px-4 sm:px-6 lg:px-8 pb-16">
+        <div class="max-w-7xl mx-auto"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-obsidian border-t border-white/5 py-12 text-center text-body-sm text-silk/40">
+        <p class="font-cursive text-3xl text-silk mb-1">Jhumur Hut</p>
+        <p class="text-silk/60 mb-4">Dhaka, Bangladesh | Authentic Ladies Beauty & Skincare Paradise</p>
+        <p class="text-caption text-silk/30">© 2026 Jhumur Hut. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // ============================================================
+        // PRODUCT PAGE LOGIC - v3.0 Obsidian & Celestial Rose
+        // ============================================================
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const productId = parseInt(urlParams.get('id'));
+
+        // Use shared utilities for product data
+        let products = [];
+        let product = null;
+
+        // ============================================================
+        // INITIALIZATION
+        // ============================================================
+        function init() {
+            // Get products from shared utils
+            if (window.getProducts) {
+                products = window.getProducts();
+            } else {
+                // Fallback - will be populated when shared-utils loads
+                const stored = localStorage.getItem('jhumur_products');
+                if (stored) products = JSON.parse(stored);
+            }
+
+            product = products.find(p => p.id === productId);
+
+            if (product) {
+                renderProduct();
+                initializeTabs();
+                loadRelatedProducts();
+                initializeRecommendationEngine();
+                initializeVirtualTryOn();
+            } else {
+                showProductNotFound();
+            }
+
+            // Initialize header account system
+            if (window.renderHeaderAccountSystem) {
+                window.renderHeaderAccountSystem();
+            }
+
+            initTheme();
+        }
+
+        // ============================================================
+        // RENDER PRODUCT
+        // ============================================================
+        function renderProduct() {
+            document.title = `${product.name} - Jhumur Hut`;
+
+            // Update breadcrumbs
+            document.getElementById('breadcrumbCategory').textContent = product.category;
+            document.getElementById('breadcrumbCategory').href = `category.html?cat=${product.category}`;
+            document.getElementById('breadcrumbName').textContent = product.name.length > 30 ? product.name.substring(0, 30) + '...' : product.name;
+
+            // Hide skeletons, show content
+            document.getElementById('gallerySkeleton').style.display = 'none';
+            document.getElementById('infoSkeleton').style.display = 'none';
+            document.getElementById('productMain').classList.remove('hidden');
+            document.getElementById('tabsSection').classList.remove('hidden');
+            document.getElementById('relatedSection').classList.remove('hidden');
+
+            // Render gallery
+            renderGallery();
+
+            // Render product info
+            renderProductInfo();
+
+            // Render tabs content
+            renderTabsContent();
+        }
+
+        function renderGallery() {
+            const mainContainer = document.getElementById('mainImageContainer');
+            const thumbStrip = document.getElementById('thumbnailStrip');
+
+            const allImages = product.images ? [product.image, ...product.images] : [product.image];
+
+            // Main image
+            mainContainer.innerHTML = `
+                <img id="pImg" src="${product.image}" alt="${product.name}" class="w-full h-full object-cover" style="cursor: zoom-in;">
+                <button onclick="openImageZoom()" class="absolute top-4 right-4 w-10 h-10 rounded-full glass-luxe flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="Zoom image">
+                    <i class="fa-solid fa-expand text-silk/70"></i>
+                </button>
+            `;
+
+            // Thumbnails
+            thumbStrip.innerHTML = allImages.map((img, idx) => `
+                <button onclick="changeMainImage(${idx})" class="flex-shrink-0 w-20 h-20 rounded-xl overflow-hidden border-2 transition-colors ${idx === 0 ? 'border-rose-gold' : 'border-transparent hover:border-white/20'}" aria-label="View image ${idx + 1}">
+                    <img src="${img}" alt="${product.name} view ${idx + 1}" class="w-full h-full object-cover">
+                </button>
+            `).join('');
+        }
+
+        function renderProductInfo() {
+            document.getElementById('pCat').textContent = product.category;
+            document.getElementById('pCat').href = `category.html?cat=${product.category}`;
+            document.getElementById('pName').textContent = product.name;
+            document.getElementById('pPrice').textContent = `৳ ${product.price.toLocaleString()}`;
+
+            // Stock
+            const stockEl = document.getElementById('pStock');
+            const stockText = document.getElementById('stockText');
+            const stockDot = stockEl.querySelector('.w-2');
+            if (product.stock > 0) {
+                stockText.textContent = `In Stock (${product.stock} left)`;
+                stockEl.className = 'text-body-sm font-bold text-emerald-400 flex items-center gap-1';
+                stockDot.className = 'w-2 h-2 rounded-full bg-emerald-400';
+            } else {
+                stockText.textContent = 'Out of Stock';
+                stockEl.className = 'text-body-sm font-bold text-rose-400 flex items-center gap-1';
+                stockDot.className = 'w-2 h-2 rounded-full bg-rose-400';
+            }
+
+            // Rating
+            const rating = product.rating || 4.5;
+            const reviewCount = product.reviewCount || 0;
+            document.getElementById('ratingValue').textContent = rating.toFixed(1);
+            document.getElementById('reviewCount').textContent = `(${reviewCount} reviews)`;
+            document.getElementById('avgRating').textContent = rating.toFixed(1);
+            document.getElementById('totalReviews').textContent = `Based on ${reviewCount} reviews`;
+            renderStars(rating, 'stars', 'text-lg');
+            renderStars(rating, 'avgStars', 'text-xl');
+
+            // Rating breakdown
+            renderRatingBreakdown(rating);
+
+            // Subscription option
+            if (product.subscriptionEligible) {
+                document.getElementById('subscriptionOption').classList.remove('hidden');
+                const subPrice = Math.round(product.price * 0.9);
+                document.getElementById('subscriptionPrice').textContent = `৳${subPrice.toLocaleString()}/delivery (Save ৳${(product.price - subPrice).toLocaleString()})`;
+            }
+
+            // Disable add to cart if out of stock
+            const addBtn = document.getElementById('addBtn');
+            if (product.stock <= 0) {
+                addBtn.innerHTML = '<span>Out of Stock</span><i class="fa-solid fa-xmark"></i>';
+                addBtn.disabled = true;
+                addBtn.className = "w-full bg-slate-700 text-slate-500 font-bold py-4 rounded-xl cursor-not-allowed flex items-center justify-center gap-2";
+            }
+
+            // Wishlist state
+            updateWishlistUI();
+        }
+
+        function renderRatingBreakdown(rating) {
+            const breakdownContainer = document.getElementById('ratingBreakdown');
+            const percentages = [0.65, 0.2, 0.1, 0.03, 0.02];
+            breakdownContainer.innerHTML = '';
+            for (let i = 5; i >= 1; i--) {
+                const pct = percentages[5-i] || 0;
+                breakdownContainer.innerHTML += `
+                    <div class="flex items-center gap-3">
+                        <span class="text-body-sm text-silk/50 w-8 text-right">${i}★</span>
+                        <div class="flex-1 h-2 bg-onyx rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-champagne-luxe to-rose-gold rounded-full transition-all duration-1000" style="width: ${pct * 100}%"></div>
+                        </div>
+                        <span class="text-body-sm text-silk/40 w-12">${Math.round(pct * 100)}%</span>
+                    </div>
+                `;
+            }
+        }
+
+        function renderTabsContent() {
+            // Description
+            document.getElementById('pDesc').textContent = product.desc || 'Authentic beauty product guaranteed.';
+
+            // Ingredients
+            document.getElementById('ingredientsText').textContent = product.ingredients || 'Ingredients list not available.';
+
+            // Key Benefits
+            const benefits = [];
+            if (product.skinTypes) {
+                product.skinTypes.forEach(type => {
+                    const labels = {
+                        dry: 'Deep hydration for dry skin',
+                        oily: 'Controls excess sebum',
+                        combination: 'Balances combination skin',
+                        sensitive: 'Gentle for sensitive skin',
+                        normal: 'Maintains healthy skin',
+                        all: 'Suitable for all skin types'
+                    };
+                    if (labels[type]) benefits.push(labels[type]);
+                });
+            }
+            if (product.concerns) {
+                product.concerns.forEach(concern => {
+                    const labels = {
+                        'uv-protection': 'Broad-spectrum UV protection',
+                        hydration: 'Intense hydration',
+                        repair: 'Skin barrier repair',
+                        elasticity: 'Improves elasticity',
+                        'acne-scars': 'Fades acne scars',
+                        'dry-lips': 'Heals dry lips',
+                        'chapped-lips': 'Soothes chapped lips',
+                        cleansing: 'Gentle cleansing',
+                        'barrier-support': 'Supports skin barrier',
+                        'oil-control': 'Controls oil production',
+                        blemishes: 'Reduces blemishes',
+                        texture: 'Refines skin texture',
+                        'lash-volume': 'Adds lash volume',
+                        'lash-length': 'Lengthens lashes',
+                        'lip-color': 'Long-lasting color',
+                        'damage-repair': 'Repairs molecular damage',
+                        'bleach-damage': 'Reverses bleach damage',
+                        'heat-damage': 'Protects from heat damage',
+                        'body-hydration': 'Deep body hydration',
+                        firming: 'Visible firming effect'
+                    };
+                    if (labels[concern]) benefits.push(labels[concern]);
+                });
+            }
+            document.getElementById('keyBenefits').innerHTML = benefits.slice(0, 6).map(b =>
+                `<li class="flex items-center gap-2"><i class="fa-solid fa-check text-rose-gold text-xs"></i>${b}</li>`
+            ).join('');
+
+            // How to Use
+            const steps = product.howToUse ? product.howToUse.split('. ').filter(s => s.trim()) : [];
+            document.getElementById('howToUseSteps').innerHTML = steps.map((step, idx) => `
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-deep-rose to-rose-gold flex items-center justify-center text-obsidian font-bold text-lg">${idx + 1}</div>
+                    <div class="pt-1">
+                        <p class="font-semibold text-silk">Step ${idx + 1}</p>
+                        <p class="text-body-md text-silk/70">${step.trim()}.</p>
+                    </div>
+                </div>
+            `).join('');
+
+            // Pro Tips
+            const tips = [
+                'Patch test new products on inner forearm for 24 hours',
+                'Apply products from thinnest to thickest consistency',
+                'Wait 30-60 seconds between layers for better absorption',
+                'Sunscreen is non-negotiable - even indoors!',
+                'Store Vitamin C and retinoids in a cool, dark place'
+            ];
+            document.getElementById('proTips').innerHTML = tips.map(t =>
+                `<li class="flex items-center gap-2"><i class="fa-solid fa-check text-rose-gold text-xs"></i>${t}</li>`
+            ).join('');
+
+            // Mock Reviews
+            const mockReviews = [
+                { name: 'Sarah A.', rating: 5, date: '2 weeks ago', verified: true, text: 'Absolutely love this! My skin has never felt so hydrated and the glow is real. Will definitely repurchase.', photos: [] },
+                { name: 'Meera K.', rating: 5, date: '1 month ago', verified: true, text: 'Perfect for my sensitive skin. No irritation at all and I can see the difference in just a week.', photos: [] },
+                { name: 'Tanvir R.', rating: 4, date: '2 months ago', verified: true, text: 'Great product but packaging could be better. The formula itself is amazing though.', photos: [] }
+            ];
+            document.getElementById('reviewsList').innerHTML = mockReviews.map(r => `
+                <div class="glass-luxe border border-white/5 rounded-2xl p-6">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-deep-rose to-rose-gold flex items-center justify-center text-obsidian font-bold">${r.name.charAt(0)}</div>
+                            <div>
+                                <p class="font-semibold text-silk">${r.name}</p>
+                                <p class="text-caption text-silk/50">${r.date}${r.verified ? ' • Verified Purchase' : ''}</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-1 text-champagne-luxe" id="reviewStars-${r.name.replace(/\s/g,'')}"></div>
+                    </div>
+                    <p class="text-body-md text-silk/70 leading-relaxed">${r.text}</p>
+                </div>
+            `).join('');
+            mockReviews.forEach(r => renderStars(r.rating, `reviewStars-${r.name.replace(/\s/g,'')}`, 'text-sm'));
+        }
+
+        // ============================================================
+        // HELPER FUNCTIONS
+        // ============================================================
+        function renderStars(rating, containerId, size = 'text-base') {
+            const fullStars = Math.floor(rating);
+            const hasHalf = rating % 1 >= 0.5;
+            const emptyStars = 5 - fullStars - (hasHalf ? 1 : 0);
+            let starsHtml = '';
+            for (let i = 0; i < fullStars; i++) starsHtml += `<i class="fa-solid fa-star ${size}"></i>`;
+            if (hasHalf) starsHtml += `<i class="fa-solid fa-star-half-stroke ${size}"></i>`;
+            for (let i = 0; i < emptyStars; i++) starsHtml += `<i class="fa-regular fa-star ${size}"></i>`;
+            document.getElementById(containerId).innerHTML = starsHtml;
+        }
+
+        let currentImageIndex = 0;
+
+        function changeMainImage(index) {
+            const allImages = product.images ? [product.image, ...product.images] : [product.image];
+            if (index >= allImages.length) return;
+            currentImageIndex = index;
+            document.getElementById('pImg').src = allImages[index];
+            document.querySelectorAll('#thumbnailStrip button').forEach((btn, i) => {
+                btn.className = `flex-shrink-0 w-20 h-20 rounded-xl overflow-hidden border-2 transition-colors ${i === index ? 'border-rose-gold' : 'border-transparent hover:border-white/20'}`;
+            });
+        }
+
+        function openImageZoom() {
+            const allImages = product.images ? [product.image, ...product.images] : [product.image];
+            const modal = document.createElement('div');
+            modal.className = 'fixed inset-0 z-50 flex items-center justify-center bg-obsidian/95 backdrop-blur-sm';
+            modal.innerHTML = `
+                <button onclick="this.parentElement.remove(); document.body.style.overflow='';" class="absolute top-6 right-6 z-10 w-12 h-12 rounded-full glass-luxe flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="Close zoom">
+                    <i class="fa-solid fa-xmark text-silk"></i>
+                </button>
+                <div class="relative w-full h-full max-w-6xl max-h-[90vh] p-4">
+                    <img src="${allImages[currentImageIndex]}" alt="${product.name}" class="w-full h-full object-contain" id="zoomImg">
+                    ${allImages.length > 1 ? `
+                        <button onclick="zoomChangeImage(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full glass-luxe flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="Previous image"><i class="fa-solid fa-chevron-left text-silk"></i></button>
+                        <button onclick="zoomChangeImage(1)" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full glass-luxe flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="Next image"><i class="fa-solid fa-chevron-right text-silk"></i></button>
+                    ` : ''}
+                    <div class="flex justify-center gap-2 mt-4" id="zoomThumbs"></div>
+                </div>
+            `;
+            document.body.appendChild(modal);
+            document.body.style.overflow = 'hidden';
+
+            // Thumbnails in zoom modal
+            const thumbsContainer = document.getElementById('zoomThumbs');
+            thumbsContainer.innerHTML = allImages.map((img, idx) => `
+                <button onclick="zoomSetImage(${idx})" class="w-16 h-16 rounded-xl overflow-hidden border-2 transition-colors ${idx === currentImageIndex ? 'border-rose-gold' : 'border-transparent hover:border-white/20'}">
+                    <img src="${img}" alt="" class="w-full h-full object-cover">
+                </button>
+            `).join('');
+        }
+
+        window.zoomChangeImage = function(dir) {
+            const allImages = product.images ? [product.image, ...product.images] : [product.image];
+            currentImageIndex = (currentImageIndex + dir + allImages.length) % allImages.length;
+            document.getElementById('zoomImg').src = allImages[currentImageIndex];
+            document.querySelectorAll('#zoomThumbs button').forEach((btn, i) => {
+                btn.className = `w-16 h-16 rounded-xl overflow-hidden border-2 transition-colors ${i === currentImageIndex ? 'border-rose-gold' : 'border-transparent hover:border-white/20'}`;
+            });
+        };
+
+        window.zoomSetImage = function(index) {
+            currentImageIndex = index;
+            document.getElementById('zoomImg').src = (product.images ? [product.image, ...product.images] : [product.image])[index];
+            document.querySelectorAll('#zoomThumbs button').forEach((btn, i) => {
+                btn.className = `w-16 h-16 rounded-xl overflow-hidden border-2 transition-colors ${i === index ? 'border-rose-gold' : 'border-transparent hover:border-white/20'}`;
+            });
+        };
+
+        function addToCartFromPage() {
+            if (!product || product.stock <= 0) return;
+            if (window.haptic) window.haptic('medium');
+
+            // Check if subscription is selected
+            const subscribeCheckbox = document.getElementById('subscribeCheckbox');
+            const isSubscription = subscribeCheckbox && subscribeCheckbox.checked;
+
+            const cartItem = {
+                ...product,
+                quantity: 1,
+                subscription: isSubscription,
+                addedAt: Date.now()
+            };
+
+            // Use shared utils cart function if available
+            if (window.addToCart) {
+                window.addToCart(cartItem);
+            } else {
+                // Fallback
+                let cart = JSON.parse(localStorage.getItem('jhumur_cart') || '[]');
+                const existing = cart.find(item => item.id === productId && item.subscription === isSubscription);
+                if (existing) {
+                    existing.quantity += 1;
+                } else {
+                    cart.push(cartItem);
+                }
+                localStorage.setItem('jhumur_cart', JSON.stringify(cart));
+            }
+
+            // Show success toast
+            showToast(`${product.name} ${isSubscription ? 'subscription' : ''} added to bag!`);
+
+            // Redirect to cart after short delay
+            setTimeout(() => {
+                window.location.href = "index.html#cart";
+            }, 1500);
+        }
+
+        function toggleWishlist() {
+            const user = JSON.parse(localStorage.getItem('jhumur_logged_user'));
+            if (!user) {
+                window.location.href = 'login.html';
+                return;
+            }
+            let wishlist = JSON.parse(localStorage.getItem('jhumur_wishlist') || '[]');
+            const icon = document.getElementById('wishlistIcon');
+            const btnText = document.getElementById('wishlistBtn').querySelector('span');
+            if (wishlist.includes(productId)) {
+                wishlist = wishlist.filter(id => id !== productId);
+                icon.className = 'fa-regular fa-heart';
+                btnText.textContent = 'Add to Wishlist';
+            } else {
+                wishlist.push(productId);
+                icon.className = 'fa-solid fa-heart text-rose-gold';
+                btnText.textContent = 'Remove from Wishlist';
+            }
+            localStorage.setItem('jhumur_wishlist', JSON.stringify(wishlist));
+            if (window.haptic) window.haptic('light');
+            showToast(wishlist.includes(productId) ? 'Added to wishlist' : 'Removed from wishlist');
+        }
+
+        function updateWishlistUI() {
+            const user = JSON.parse(localStorage.getItem('jhumur_logged_user'));
+            if (user) {
+                let wishlist = JSON.parse(localStorage.getItem('jhumur_wishlist') || '[]');
+                const icon = document.getElementById('wishlistIcon');
+                const btnText = document.getElementById('wishlistBtn').querySelector('span');
+                if (wishlist.includes(productId)) {
+                    icon.className = 'fa-solid fa-heart text-rose-gold';
+                    btnText.textContent = 'Remove from Wishlist';
+                } else {
+                    icon.className = 'fa-regular fa-heart';
+                    btnText.textContent = 'Add to Wishlist';
+                }
+            }
+        }
+
+        // ============================================================
+        // TABS
+        // ============================================================
+        function initializeTabs() {
+            // Already handled by inline onclick handlers
+        }
+
+        function switchTab(tabName) {
+            document.querySelectorAll('.tab-panel').forEach(panel => panel.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.className = 'tab-btn flex-1 py-3 px-6 text-caption font-semibold text-silk/50 hover:text-silk/70 rounded-xl transition-colors';
+                btn.setAttribute('aria-selected', 'false');
+            });
+            document.getElementById(`panel-${tabName}`).classList.add('active');
+            const activeBtn = document.getElementById(`tab-${tabName}`);
+            if (activeBtn) {
+                activeBtn.className = 'tab-btn flex-1 py-3 px-6 text-caption font-semibold text-silk rounded-xl transition-colors bg-obsidian/50 shadow-sm';
+                activeBtn.setAttribute('aria-selected', 'true');
+            }
+        }
+
+        // ============================================================
+        // RELATED PRODUCTS
+        // ============================================================
+        function loadRelatedProducts() {
+            // Category-based related products
+            const related = products.filter(p => p.category === product.category && p.id !== product.id).slice(0, 4);
+            renderRelatedProducts(related);
+        }
+
+        function renderRelatedProducts(relatedProducts) {
+            document.getElementById('relatedProducts').innerHTML = relatedProducts.map(p => `
+                <a href="product.html?id=${p.id}" class="group card-luxe overflow-hidden">
+                    <div class="aspect-square bg-onyx relative overflow-hidden">
+                        <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        ${p.tags?.includes('bestseller') ? `<span class="absolute top-2 left-2 text-micro font-bold text-obsidian bg-champagne-luxe px-2 py-0.5 rounded">Bestseller</span>` : ''}
+                        ${p.tags?.includes('new') ? `<span class="absolute top-2 left-2 text-micro font-bold text-obsidian bg-rose-gold px-2 py-0.5 rounded">New</span>` : ''}
+                    </div>
+                    <div class="p-4 space-y-2">
+                        <p class="text-micro font-semibold text-rose-gold uppercase tracking-wider">${p.category}</p>
+                        <h4 class="editorial-text font-semibold text-silk line-clamp-2">${p.name}</h4>
+                        <p class="text-champagne-luxe font-bold text-body-md">৳ ${p.price.toLocaleString()}</p>
+                    </div>
+                </a>
+            `).join('');
+        }
+
+        // ============================================================
+        // RECOMMENDATION ENGINE INTEGRATION
+        // ============================================================
+        function initializeRecommendationEngine() {
+            if (window.RecommendationEngine) {
+                window.RecommendationEngine.init();
+                window.RecommendationEngine.onViewProduct(productId);
+
+                // Load AI recommendations for "Complete Your Routine"
+                const aiRecs = window.RecommendationEngine.getRecommendations({
+                    productId: productId,
+                    limit: 4,
+                    types: ['contentBased', 'sessionBased', 'trending']
+                });
+
+                if (aiRecs.length > 0) {
+                    renderRelatedProducts(aiRecs);
+                }
+
+                // Smart bundle suggestions
+                const bundles = window.RecommendationEngine.getBundleSuggestions(productId, 3);
+                if (bundles.length > 0) {
+                    renderBundleSuggestions(bundles);
+                }
+            }
+        }
+
+        function renderBundleSuggestions(bundleProducts) {
+            const bundleContainer = document.getElementById('bundleSection');
+            bundleContainer.classList.remove('hidden');
+            bundleContainer.querySelector('div').innerHTML = `
+                <div class="glass-luxe border border-white/5 rounded-2xl p-6">
+                    <h4 class="editorial-text font-bold text-champagne-luxe mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-gift text-rose-gold"></i>
+                        Frequently Bought Together
+                    </h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        ${bundleProducts.map(p => `
+                            <button onclick="addToBundle(${p.id})" class="p-4 glass-luxe border border-white/5 rounded-xl hover:border-rose-gold/50 transition-colors flex flex-col items-center gap-2">
+                                <img src="${p.image}" alt="${p.name}" class="w-16 h-16 object-cover rounded-lg">
+                                <span class="text-micro font-semibold text-silk text-center line-clamp-1">${p.name}</span>
+                                <span class="text-champagne-luxe font-bold">৳ ${p.price.toLocaleString()}</span>
+                            </button>
+                        `).join('')}
+                    </div>
+                    <button onclick="addAllToCart()" class="mt-4 w-full btn-impact text-micro"><span>Add All to Bag</span><i class="fa-solid fa-bag-shopping"></i></button>
+                </div>
+            `;
+        }
+
+        window.addToBundle = function(id) {
+            if (window.haptic) window.haptic('success');
+            const p = products.find(p => p.id === id);
+            if (p) showToast(`Added ${p.name} to bundle!`);
+        };
+
+        window.addAllToCart = function() {
+            if (window.RecommendationEngine) {
+                const bundles = window.RecommendationEngine.getBundleSuggestions(productId, 3);
+                bundles.forEach(p => {
+                    const cartItem = { ...p, quantity: 1, addedAt: Date.now() };
+                    if (window.addToCart) window.addToCart(cartItem);
+                });
+                showToast('Bundle added to bag!');
+            }
+        };
+
+        // ============================================================
+        // VIRTUAL TRY-ON
+        // ============================================================
+        function initializeVirtualTryOn() {
+            const isLipProduct = product.category === 'Makeup' &&
+                (product.name.toLowerCase().includes('lipstick') ||
+                 product.name.toLowerCase().includes('lip tint') ||
+                 product.name.toLowerCase().includes('lip gloss') ||
+                 product.name.toLowerCase().includes('lip liner') ||
+                 product.name.toLowerCase().includes('lip'));
+
+            if (isLipProduct && window.VirtualTryOn && window.VirtualTryOn.isSupported()) {
+                // Add Virtual Try-On button
+                const tryOnBtn = document.createElement('button');
+                tryOnBtn.className = 'mt-4 w-full sm:w-auto btn-impact text-micro';
+                tryOnBtn.innerHTML = '<i class="fa-solid fa-face-smile-wink text-xs"></i><span>Virtual Try-On</span>';
+                tryOnBtn.onclick = openVirtualTryOn;
+
+                // Add button after wishlist button
+                const wishlistBtn = document.getElementById('wishlistBtn');
+                if (wishlistBtn) {
+                    wishlistBtn.parentNode.insertBefore(tryOnBtn, wishlistBtn.nextSibling);
+                }
+            }
+        }
+
+        function openVirtualTryOn() {
+            const container = document.createElement('div');
+            container.className = 'fixed inset-0 z-50 flex items-center justify-center p-4 bg-obsidian/80 backdrop-blur-sm';
+            container.style.cssText = 'animation: fadeIn 0.3s ease-out;';
+            container.innerHTML = '<div id="tryonContainer" class="w-full max-w-2xl h-[90vh] max-h-[90vh]"></div>';
+            document.body.appendChild(container);
+
+            // Prevent body scroll
+            document.body.style.overflow = 'hidden';
+
+            window.VirtualTryOn.createTryOnUI(document.getElementById('tryonContainer'), product);
+
+            // Set callbacks
+            window.VirtualTryOn.setCallbacks({
+                onAddToBag: (productId, shade) => {
+                    if (window.haptic) window.haptic('success');
+                    showToast(`Added ${product.name} (${shade.name}) to bag!`);
+                },
+                onShadeChange: (shade) => {
+                    console.log('Shade changed:', shade.name);
+                }
+            });
+
+            // Cleanup on close
+            const originalClose = window.VirtualTryOn.close;
+            window.VirtualTryOn.close = () => {
+                document.body.style.overflow = '';
+                container.remove();
+                if (originalClose) originalClose();
+            };
+        }
+
+        // ============================================================
+        // THEME & UTILITIES
+        // ============================================================
+        function initTheme() {
+            const savedTheme = localStorage.getItem('jhumur_theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+            document.documentElement.classList.toggle('dark', theme === 'dark');
+            document.body.setAttribute('data-theme', theme);
+        }
+
+        function showToast(message) {
+            // Create toast element
+            const toast = document.createElement('div');
+            toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 z-50 glass-luxe border border-rose-gold/30 text-silk font-medium px-6 py-3 rounded-xl shadow-float animate-fade-up';
+            toast.textContent = message;
+            document.body.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translate(-50%, 20px)';
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        function showProductNotFound() {
+            document.getElementById('gallerySkeleton').style.display = 'none';
+            document.getElementById('infoSkeleton').style.display = 'none';
+            document.getElementById('productMain').innerHTML = `
+                <div class="text-center py-20">
+                    <i class="fa-solid fa-circle-exclamation text-6xl text-rose-gold/50 mb-4"></i>
+                    <h2 class="editorial-text text-display-md font-bold text-silk mb-2">Product Not Found</h2>
+                    <p class="text-silk/50 mb-6">The product you're looking for doesn't exist or has been removed.</p>
+                    <a href="index.html" class="btn-impact inline-flex"><span>Back to Home</span><i class="fa-solid fa-home"></i></a>
+                </div>
+            `;
+        }
+
+        // Subscription checkbox handler
+        document.getElementById('subscribeCheckbox')?.addEventListener('change', (e) => {
+            const btn = document.getElementById('addBtn');
+            if (e.target.checked) {
+                btn.innerHTML = '<span>Subscribe & Save</span><i class="fa-solid fa-infinity"></i>';
+            } else {
+                btn.innerHTML = '<span>Add to Shopping Bag</span><i class="fa-solid fa-bag-shopping"></i>';
+            }
+        });
+
+        // Touch gestures for gallery swipe
+        if (window.TouchGestures) {
+            window.TouchGestures.init();
+            window.TouchGestures.initSwipeGallery('#mainImageContainer', { onChange: (i) => changeMainImage(i) });
+        }
+
+        // Service Worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').then(reg => console.log('[SW] Registered:', reg.scope)).catch(err => console.log('[SW] Registration failed:', err));
+            });
+        }
+
+        // Initialize on DOM ready
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>

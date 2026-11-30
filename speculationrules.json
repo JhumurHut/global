@@ -1,0 +1,30 @@
+{
+  "prefetch": [
+    {
+      "source": "document",
+      "where": {
+        "and": [
+          { "href_matches": "/product.html*" },
+          { "href_matches": "/category.html*" },
+          { "href_matches": "/account.html*" },
+          { "href_matches": "/checkout.html*" },
+          { "href_matches": "/tracking.html*" },
+          { "href_matches": "/skin-quiz.html*" },
+          { "href_matches": "/wishlist.html*" }
+        ]
+      },
+      "eagerness": "moderate"
+    }
+  ],
+  "prerender": [
+    {
+      "source": "document",
+      "where": {
+        "and": [
+          { "href_matches": "/checkout.html*" }
+        ]
+      },
+      "eagerness": "conservative"
+    }
+  ]
+}

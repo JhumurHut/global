@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Login | Jhumur Hut</title>
+
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#080808" media="(prefers-color-scheme: dark)">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jhumur Hut">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Jhumur Hut">
+    <meta name="format-detection" content="telephone=no">
+
+    <link rel="preload" as="style" href="/design-system.css" fetchpriority="high">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" crossorigin>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/design-system.css" media="print" onload="this.media='all'">
+    <link rel="preload" as="script" href="/shared-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/header-utils.js" fetchpriority="high">
+
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { obsidian: '#080808', onyx: '#121212', 'rose-gold': '#E5B7A1', 'champagne-luxe': '#F3E5D8', 'deep-rose': '#9D2D44', 'neon-rose': '#FF3B6B', silk: '#F9F7F5', pearl: '#FFFFFF' }, fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Plus Jakarta Sans', 'sans-serif'], cursive: ['Great Vibes', 'cursive'] }, fontSize: { 'display-xl': ['clamp(3.5rem, 8vw, 7rem)', { lineHeight: '1.05', letterSpacing: '-0.03em', fontWeight: '700' }], 'display-lg': ['clamp(2.5rem, 6vw, 5rem)', { lineHeight: '1.1', letterSpacing: '-0.02em', fontWeight: '600' }], 'display-md': ['clamp(2rem, 4.5vw, 3.5rem)', { lineHeight: '1.15', letterSpacing: '-0.01em', fontWeight: '600' }], 'display-sm': ['clamp(1.5rem, 3vw, 2.5rem)', { lineHeight: '1.2', letterSpacing: '0', fontWeight: '500' }], 'headline': ['clamp(1.25rem, 2.5vw, 2rem)', { lineHeight: '1.3', letterSpacing: '0', fontWeight: '500' }], 'title-lg': ['clamp(1.125rem, 2vw, 1.5rem)', { lineHeight: '1.4', letterSpacing: '0', fontWeight: '500' }], 'title-md': ['clamp(1rem, 1.5vw, 1.25rem)', { lineHeight: '1.45', letterSpacing: '0', fontWeight: '500' }], 'body-lg': ['clamp(1rem, 1.25vw, 1.125rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }], 'body-md': ['clamp(0.9375rem, 1vw, 1rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }], 'body-sm': ['clamp(0.8125rem, 0.875vw, 0.875rem)', { lineHeight: '1.55', letterSpacing: '0', fontWeight: '400' }], 'caption': ['clamp(0.75rem, 0.75vw, 0.8125rem)', { lineHeight: '1.5', letterSpacing: '0.01em', fontWeight: '400' }], 'micro': ['clamp(0.6875rem, 0.625vw, 0.75rem)', { lineHeight: '1.45', letterSpacing: '0.02em', fontWeight: '500' }], }, boxShadow: { 'float': '0 30px 60px -12px rgba(0, 0, 0, 0.25)', 'glow': '0 0 40px rgba(157, 45, 68, 0.15)', }, backgroundImage: { 'gradient-luxury': 'linear-gradient(135deg, #080808 0%, #121212 50%, #080808 100%)', } } }
+    </script>
+</head>
+<body class="antialiased flex flex-col justify-between min-h-screen bg-obsidian text-silk" data-theme="dark">
+
+    <div class="relative border-b border-white/10">
+        <header class="relative z-30 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="h-14 md:h-16 w-auto flex items-center justify-center group-hover:scale-105 transition-transform duration-400 flex-shrink-0">
+                    <img src="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png" alt="Jhumur Hut Official Logo" class="h-full w-auto object-contain drop-shadow-sm transition-transform duration-400 group-hover:rotate-3">
+                </div>
+                <div>
+                    <span class="font-cursive text-4xl md:text-5xl font-normal text-rose-gold block leading-none drop-shadow-sm tracking-wide animate-fade-up">Jhumur Hut</span>
+                    <span class="text-[10px] tracking-widest uppercase font-semibold text-silk/50 block mt-1 animate-fade-up delay-1">Ladies Beauty & Skincare Paradise</span>
+                </div>
+            </a>
+            <a href="index.html" class="p-3 glass-luxe rounded-full shadow-float hover:scale-105 transition-all duration-300 flex items-center justify-center text-silk/90 hover:text-rose-gold">
+                <i class="fa-solid fa-xmark text-base"></i>
+            </a>
+        </header>
+    </div>
+
+    <main class="max-w-md w-full mx-auto px-4 py-12 my-auto flex-1 flex items-center">
+        <div class="w-full glass-luxe rounded-3xl p-8 sm:p-10 border border-white/10 shadow-float space-y-6 animate-reveal">
+            <div class="text-center space-y-2">
+                <div class="w-16 h-16 mx-auto rounded-full bg-gradient-to-tr from-deep-rose to-rose-gold p-1 shadow-float mb-2 flex items-center justify-center animate-reveal delay-1">
+                    <img src="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/symbol.png" alt="Jhumur Hut Symbol" class="w-full h-full object-cover rounded-full border border-white/10">
+                </div>
+                <h1 class="font-serif text-display-sm font-bold text-silk animate-reveal delay-2">Welcome Back</h1>
+                <p class="text-body-sm text-silk/60 animate-reveal delay-3">Sign in to your beauty sanctuary</p>
+                <p class="text-body-sm text-silk/60 animate-reveal delay-4">New to Jhumur Hut? <a href="#" onclick="toggleMode('signup'); return false;" class="text-rose-gold font-bold hover:underline hover:text-neon-rose transition-colors">Create an account</a></p>
+            </div>
+            <form onsubmit="handleAuthSubmit(event)" id="authForm" class="space-y-5 text-body-sm">
+                <div id="nameFieldContainer" class="hidden animate-reveal">
+                    <label class="block font-semibold text-silk mb-1.5">Full Name *</label>
+                    <input type="text" id="inputName" class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30" placeholder="Your Full Name">
+                </div>
+                <div class="animate-reveal delay-1">
+                    <label class="block font-semibold text-silk mb-1.5">Phone number or email</label>
+                    <input type="text" id="inputIdentifier" required class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30" placeholder="Phone or email">
+                </div>
+                <div class="animate-reveal delay-2">
+                    <div class="flex justify-between items-center mb-1.5">
+                        <label class="font-semibold text-silk">Password</label>
+                        <a href="#" onclick="alert('Please contact our support page to reset password.'); return false;" class="text-caption font-semibold text-rose-gold hover:underline hover:text-neon-rose transition-colors">Forgot password?</a>
+                    </div>
+                    <input type="password" id="inputPassword" required class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30" placeholder="••••••••••••">
+                </div>
+                <button type="submit" id="authSubmitBtn" class="w-full btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-400 text-body-sm flex items-center justify-center gap-2 animate-reveal delay-3">
+                    <span>Sign In</span>
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </button>
+            </form>
+            <div class="relative flex py-1 items-center animate-reveal delay-4">
+                <div class="flex-grow border-t border-white/10"></div>
+                <span class="flex-shrink mx-3 text-caption font-bold uppercase tracking-wider text-silk/40">OR</span>
+                <div class="flex-grow border-t border-white/10"></div>
+            </div>
+            <div class="space-y-3 animate-reveal delay-5">
+                <button onclick="handleSocialAuth('Google')" class="w-full glass-luxe hover:bg-white/10 text-silk py-3.5 rounded-2xl border border-white/10 shadow-float flex items-center justify-center gap-3 transition-all duration-300 font-semibold text-body-sm">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                    <span>Continue with Google</span>
+                </button>
+                <button onclick="handleSocialAuth('Apple')" class="w-full glass-luxe hover:bg-white/10 text-silk py-3.5 rounded-2xl border border-white/10 shadow-float flex items-center justify-center gap-3 transition-all duration-300 font-semibold text-body-sm">
+                    <i class="fa-brands fa-apple text-pearl text-xl"></i>
+                    <span>Continue with Apple</span>
+                </button>
+            </div>
+            <p class="text-center text-caption text-silk/40 animate-reveal delay-6">By continuing, you agree to our <a href="#" class="text-rose-gold hover:underline hover:text-neon-rose transition-colors">Terms of Service</a> and <a href="#" class="text-rose-gold hover:underline hover:text-neon-rose transition-colors">Privacy Policy</a></p>
+        </div>
+    </main>
+
+    <footer class="bg-onyx text-silk/60 py-8 text-center text-body-sm border-t border-white/10">
+        <p class="font-cursive text-3xl text-rose-gold mb-1">Jhumur Hut</p>
+        <p class="text-silk/40 mb-2">Dhaka, Bangladesh | Authentic Ladies Beauty & Skincare Paradise</p>
+        <p class="text-silk/30 text-caption">© 2026 Jhumur Hut. All rights reserved.</p>
+    </footer>
+
+    <script src="/shared-utils.js"></script>
+    <script src="/header-utils.js"></script>
+    <script>
+    // Use shared utilities - initTheme, toggleTheme, updateThemeToggleIcon available via window.*
+    // getUsersDb, saveUsersDb, setLoggedUser, getLoggedUser available via window.*
+    let isSignUpMode = false;
+
+    function toggleMode(mode) {
+        isSignUpMode = (mode === 'signup');
+        const nameContainer = document.getElementById('nameFieldContainer');
+        const submitBtn = document.getElementById('authSubmitBtn');
+        const nameInput = document.getElementById('inputName');
+        if (isSignUpMode) {
+            nameContainer.classList.remove('hidden');
+            nameInput.required = true;
+            submitBtn.innerHTML = '<span>Create Account</span><i class="fa-solid fa-user-plus text-sm"></i>';
+        } else {
+            nameContainer.classList.add('hidden');
+            nameInput.required = false;
+            submitBtn.innerHTML = '<span>Sign In</span><i class="fa-solid fa-arrow-right text-sm"></i>';
+        }
+    }
+
+    function handleAuthSubmit(e) {
+        e.preventDefault();
+        const identifier = document.getElementById('inputIdentifier').value.trim().toLowerCase();
+        const password = document.getElementById('inputPassword').value;
+        const name = document.getElementById('inputName').value.trim();
+        const usersDb = getUsersDb();
+
+        if (isSignUpMode) {
+            const existing = usersDb.find(u => u.email === identifier || u.phone === identifier);
+            if (existing) {
+                return showToast('❌ An account with this Email/Phone already exists! Please Sign In.', 'error');
+            }
+            const newUser = {
+                name: name || 'Beauty Member',
+                email: identifier.includes('@') ? identifier : `${identifier}@jhumurhut.com`,
+                phone: identifier.includes('@') ? '' : identifier,
+                address: '',
+                password: password
+            };
+            usersDb.push(newUser);
+            saveUsersDb(usersDb);
+            setLoggedUser(newUser);
+            if (window.haptic) window.haptic('success');
+            showToast('✨ Account created successfully! Welcome to Jhumur Hut.');
+            window.location.href = "account.html";
+        } else {
+            const user = usersDb.find(u => (u.email === identifier || u.phone === identifier) && u.password === password);
+            if (user) {
+                setLoggedUser(user);
+                if (window.haptic) window.haptic('success');
+                showToast(`✨ Welcome back, ${user.name}!`);
+                window.location.href = "account.html";
+            } else {
+                showToast('❌ Invalid Credentials! Please check your email/phone and password.', 'error');
+            }
+        }
+    }
+
+    function handleSocialAuth(provider) {
+        const mockUser = {
+            name: `${provider} User`,
+            email: `user.${provider.toLowerCase()}@jhumurhut.com`,
+            phone: '',
+            address: '',
+            password: 'social_auth_user'
+        };
+        const usersDb = getUsersDb();
+        if (!usersDb.some(u => u.email === mockUser.email)) {
+            usersDb.push(mockUser);
+            saveUsersDb(usersDb);
+        }
+        setLoggedUser(mockUser);
+        if (window.haptic) window.haptic('success');
+        showToast(`✨ Signed in successfully with ${provider}!`);
+        window.location.href = "account.html";
+    }
+
+    // Initialize
+    initTheme();
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js')
+                .then(reg => console.log('[SW] Registered:', reg.scope))
+                .catch(err => console.log('[SW] Registration failed:', err));
+        });
+    }
+    if (window.TouchGestures) window.TouchGestures.init();
+
+    // Scroll reveal animations
+    document.addEventListener('DOMContentLoaded', () => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal, .animate-reveal').forEach(el => observer.observe(el));
+    });
+    </script>
+</body>
+</html>

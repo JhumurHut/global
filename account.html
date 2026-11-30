@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>My Account | Jhumur Hut</title>
+
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#080808" media="(prefers-color-scheme: dark)">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jhumur Hut">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Jhumur Hut">
+    <meta name="format-detection" content="telephone=no">
+
+    <link rel="preload" as="style" href="/design-system.css" fetchpriority="high">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" crossorigin>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/design-system.css" media="print" onload="this.media='all'">
+    <link rel="preload" as="script" href="/shared-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/header-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/loyalty-engine.js" fetchpriority="high">
+
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { obsidian: '#080808', onyx: '#121212', 'rose-gold': '#E5B7A1', 'champagne-luxe': '#F3E5D8', 'deep-rose': '#9D2D44', 'neon-rose': '#FF3B6B', silk: '#F9F7F5', pearl: '#FFFFFF' }, fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Plus Jakarta Sans', 'sans-serif'], cursive: ['Great Vibes', 'cursive'] }, fontSize: { 'display-xl': ['clamp(3.5rem, 8vw, 7rem)', { lineHeight: '1.05', letterSpacing: '-0.03em', fontWeight: '700' }], 'display-lg': ['clamp(2.5rem, 6vw, 5rem)', { lineHeight: '1.1', letterSpacing: '-0.02em', fontWeight: '600' }], 'display-md': ['clamp(2rem, 4.5vw, 3.5rem)', { lineHeight: '1.15', letterSpacing: '-0.01em', fontWeight: '600' }], 'display-sm': ['clamp(1.5rem, 3vw, 2.5rem)', { lineHeight: '1.2', letterSpacing: '0', fontWeight: '500' }], 'headline': ['clamp(1.25rem, 2.5vw, 2rem)', { lineHeight: '1.3', letterSpacing: '0', fontWeight: '500' }], 'title-lg': ['clamp(1.125rem, 2vw, 1.5rem)', { lineHeight: '1.4', letterSpacing: '0', fontWeight: '500' }], 'title-md': ['clamp(1rem, 1.5vw, 1.25rem)', { lineHeight: '1.45', letterSpacing: '0', fontWeight: '500' }], 'body-lg': ['clamp(1rem, 1.25vw, 1.125rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }], 'body-md': ['clamp(0.9375rem, 1vw, 1rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }], 'body-sm': ['clamp(0.8125rem, 0.875vw, 0.875rem)', { lineHeight: '1.55', letterSpacing: '0', fontWeight: '400' }], 'caption': ['clamp(0.75rem, 0.75vw, 0.8125rem)', { lineHeight: '1.5', letterSpacing: '0.01em', fontWeight: '400' }], 'micro': ['clamp(0.6875rem, 0.625vw, 0.75rem)', { lineHeight: '1.45', letterSpacing: '0.02em', fontWeight: '500' }], }, boxShadow: { 'float': '0 30px 60px -12px rgba(0, 0, 0, 0.25)', 'glow': '0 0 40px rgba(157, 45, 68, 0.15)', }, backgroundImage: { 'gradient-luxury': 'linear-gradient(135deg, #080808 0%, #121212 50%, #080808 100%)', } } }
+    </script>
+</head>
+<body class="antialiased flex flex-col justify-between min-h-screen bg-obsidian text-silk" data-theme="dark">
+
+    <div class="relative border-b border-white/10">
+        <header class="relative z-30 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="h-14 md:h-16 w-auto flex items-center justify-center group-hover:scale-105 transition-transform duration-400 flex-shrink-0">
+                    <img src="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png" alt="Jhumur Hut Official Logo" class="h-full w-auto object-contain drop-shadow-sm transition-transform duration-400 group-hover:rotate-3">
+                </div>
+                <div>
+                    <span class="font-cursive text-4xl md:text-5xl font-normal text-rose-gold block leading-none drop-shadow-sm tracking-wide">Jhumur Hut</span>
+                    <span class="text-[10px] tracking-widest uppercase font-semibold text-silk/50 block mt-1">Ladies Beauty & Skincare Paradise</span>
+                </div>
+            </a>
+            <a href="index.html" class="px-5 py-2.5 glass-luxe rounded-full shadow-float hover:scale-105 transition-all duration-300 flex items-center gap-2 text-silk/90 hover:text-rose-gold text-micro font-bold">
+                <i class="fa-solid fa-house"></i> Back to Shop
+            </a>
+        </header>
+    </div>
+
+    <main class="max-w-6xl mx-auto w-full px-4 py-8 md:py-12 flex-1">
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+            <!-- Sidebar -->
+            <div class="lg:col-span-1 glass-luxe rounded-3xl p-6 border border-white/10 shadow-float space-y-4 animate-reveal">
+                <div class="text-center border-b border-white/10 pb-5">
+                    <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-deep-rose to-rose-gold p-1 shadow-float mb-3 flex items-center justify-center overflow-hidden animate-reveal delay-1">
+                        <img id="userAvatar" src="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/symbol.png" alt="User Profile" class="w-full h-full object-cover rounded-full border border-white/10">
+                    </div>
+                    <h2 id="displayUserName" class="font-serif font-bold text-lg text-silk">Beauty Member</h2>
+                    <p id="displayUserEmail" class="text-caption text-silk/50 truncate">user@example.com</p>
+                </div>
+                <nav class="space-y-1.5 text-caption font-semibold text-silk/80">
+                    <button onclick="switchTab('profile')" id="tabBtn-profile" class="tab-btn w-full text-left px-4 py-3 rounded-2xl flex items-center gap-3 transition glass-luxe bg-rose-gold/20 text-rose-gold border border-rose-gold/30 animate-reveal delay-2">
+                        <i class="fa-regular fa-user text-sm w-4"></i> Profile Details
+                    </button>
+                    <button onclick="switchTab('orders')" id="tabBtn-orders" class="tab-btn w-full text-left px-4 py-3 rounded-2xl flex items-center gap-3 transition glass-luxe hover:bg-white/10 hover:border-white/20 text-silk/80 hover:text-silk animate-reveal delay-3">
+                        <i class="fa-solid fa-rotate-left text-sm w-4 text-rose-gold"></i> Order History
+                    </button>
+                    <button onclick="switchTab('address')" id="tabBtn-address" class="tab-btn w-full text-left px-4 py-3 rounded-2xl flex items-center gap-3 transition glass-luxe hover:bg-white/10 hover:border-white/20 text-silk/80 hover:text-silk animate-reveal delay-4">
+                        <i class="fa-solid fa-location-dot text-sm w-4 text-rose-gold"></i> Address Book
+                    </button>
+                    <button onclick="switchTab('wishlist')" id="tabBtn-wishlist" class="tab-btn w-full text-left px-4 py-3 rounded-2xl flex items-center gap-3 transition glass-luxe hover:bg-white/10 hover:border-white/20 text-silk/80 hover:text-silk animate-reveal delay-5">
+                        <i class="fa-regular fa-heart text-sm w-4 text-rose-gold"></i> Wishlist
+                    </button>
+                    <button onclick="switchTab('loyalty')" id="tabBtn-loyalty" class="tab-btn w-full text-left px-4 py-3 rounded-2xl flex items-center gap-3 transition glass-luxe hover:bg-white/10 hover:border-white/20 text-silk/80 hover:text-silk animate-reveal delay-6">
+                        <i class="fa-solid fa-crown text-sm w-4 text-champagne-luxe"></i> Loyalty & Rewards
+                    </button>
+                    <button onclick="switchTab('subscription')" id="tabBtn-subscription" class="tab-btn w-full text-left px-4 py-3 rounded-2xl flex items-center gap-3 transition glass-luxe hover:bg-white/10 hover:border-white/20 text-silk/80 hover:text-silk animate-reveal delay-7">
+                        <i class="fa-solid fa-repeat text-sm w-4 text-rose-gold"></i> Subscriptions
+                    </button>
+                    <button onclick="logoutAccount()" class="w-full text-left px-4 py-3 rounded-2xl flex items-center gap-3 transition glass-luxe hover:bg-white/10 hover:border-white/20 text-neon-rose font-bold hover:underline mt-4 border-t border-white/10 animate-reveal delay-8">
+                        <i class="fa-solid fa-right-from-bracket text-sm w-4"></i> Sign Out
+                    </button>
+                </nav>
+            </div>
+
+            <!-- Main Content -->
+            <div class="lg:col-span-3 glass-luxe rounded-3xl p-6 sm:p-8 border border-white/10 shadow-float">
+                <!-- PROFILE TAB -->
+                <div id="tabContent-profile" class="tab-content active space-y-6 animate-reveal">
+                    <div class="border-b border-white/10 pb-4">
+                        <h3 class="font-serif text-display-sm font-bold text-silk">Profile Information</h3>
+                        <p class="text-caption text-silk/50">Manage your personal details and contact info</p>
+                    </div>
+                    <form onsubmit="saveProfileInfo(event)" class="space-y-4 text-body-sm">
+                        <div>
+                            <label class="block font-semibold text-silk mb-1">Full Name</label>
+                            <input type="text" id="accName" required class="w-full p-4 bg-onyx/50 border border-white/10 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30">
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block font-semibold text-silk mb-1">Email Address</label>
+                                <input type="email" id="accEmail" readonly class="w-full p-4 bg-onyx/30 border border-white/10 rounded-xl text-silk/50 cursor-not-allowed">
+                            </div>
+                            <div>
+                                <label class="block font-semibold text-silk mb-1">Phone Number</label>
+                                <input type="tel" id="accPhone" required class="w-full p-4 bg-onyx/50 border border-white/10 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30">
+                            </div>
+                        </div>
+                        <button type="submit" class="w-full btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-400 flex items-center justify-center gap-2">
+                            <span>Save Profile Changes</span>
+                            <i class="fa-solid fa-check text-sm"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- ORDERS TAB -->
+                <div id="tabContent-orders" class="tab-content space-y-6 hidden animate-reveal">
+                    <div class="border-b border-white/10 pb-4">
+                        <h3 class="font-serif text-display-sm font-bold text-silk">My Order History</h3>
+                        <p class="text-caption text-silk/50">View and track all your skincare & beauty orders</p>
+                    </div>
+                    <div id="orderListContainer" class="space-y-4"></div>
+                </div>
+
+                <!-- ADDRESS TAB -->
+                <div id="tabContent-address" class="tab-content space-y-6 hidden animate-reveal">
+                    <div class="border-b border-white/10 pb-4">
+                        <h3 class="font-serif text-display-sm font-bold text-silk">Saved Shipping Address</h3>
+                        <p class="text-caption text-silk/50">Update your default delivery location</p>
+                    </div>
+                    <form onsubmit="saveAddressInfo(event)" class="space-y-4 text-body-sm">
+                        <div>
+                            <label class="block font-semibold text-silk mb-1">Delivery Address</label>
+                            <textarea id="accAddress" required class="w-full p-4 bg-onyx/50 border border-white/10 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30 h-28" placeholder="House, Road, Area details..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-400 flex items-center justify-center gap-2">
+                            <span>Update Address</span>
+                            <i class="fa-solid fa-check text-sm"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- WISHLIST TAB -->
+                <div id="tabContent-wishlist" class="tab-content space-y-6 hidden animate-reveal">
+                    <div class="border-b border-white/10 pb-4">
+                        <h3 class="font-serif text-display-sm font-bold text-silk">My Wishlist</h3>
+                        <p class="text-caption text-silk/50">Save your favorites for later</p>
+                    </div>
+                    <div id="wishlistContainer" class="space-y-4"></div>
+                </div>
+
+                <!-- LOYALTY TAB -->
+                <div id="tabContent-loyalty" class="tab-content space-y-6 hidden animate-reveal">
+                    <div class="border-b border-white/10 pb-4">
+                        <h3 class="font-serif text-display-sm font-bold text-silk">Loyalty & Rewards</h3>
+                        <p class="text-caption text-silk/50">Earn points on every purchase</p>
+                    </div>
+                    <div class="glass-luxe rounded-2xl p-6 border border-white/10">
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <p class="text-caption font-semibold text-champagne-luxe uppercase tracking-wider">Your Tier</p>
+                                <h4 class="font-serif text-2xl font-bold text-silk" id="loyaltyTier">Silver Member</h4>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-caption font-semibold text-champagne-luxe uppercase tracking-wider">Points Balance</p>
+                                <h4 class="font-serif text-3xl font-bold text-silk" id="loyaltyPoints">1,250</h4>
+                            </div>
+                        </div>
+                        <div class="h-2 bg-white/10 rounded-full overflow-hidden mb-4">
+                            <div id="loyaltyProgress" class="h-full bg-gradient-to-r from-rose-gold to-deep-rose rounded-full transition-all duration-500" style="width: 50%"></div>
+                        </div>
+                        <p class="text-body-sm text-silk/60">Earn 750 more points to reach Gold tier</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="glass-luxe border border-white/10 rounded-2xl p-5 text-center hover-lift">
+                            <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-gradient-to-br from-rose-gold to-deep-rose flex items-center justify-center">
+                                <i class="fa-solid fa-gift text-obsidian text-xl"></i>
+                            </div>
+                            <h4 class="font-serif font-bold text-silk mb-1">Birthday Gift</h4>
+                            <p class="text-body-sm text-silk/60">৳500 voucher on your special day</p>
+                        </div>
+                        <div class="glass-luxe border border-white/10 rounded-2xl p-5 text-center hover-lift">
+                            <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-gradient-to-br from-champagne-luxe to-rose-gold flex items-center justify-center">
+                                <i class="fa-solid fa-percent text-obsidian text-xl"></i>
+                            </div>
+                            <h4 class="font-serif font-bold text-silk mb-1">Exclusive Discounts</h4>
+                            <p class="text-body-sm text-silk/60">Early access to sales & offers</p>
+                        </div>
+                        <div class="glass-luxe border border-white/10 rounded-2xl p-5 text-center hover-lift">
+                            <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center">
+                                <i class="fa-solid fa-truck-fast text-white text-xl"></i>
+                            </div>
+                            <h4 class="font-serif font-bold text-silk mb-1">Free Express Shipping</h4>
+                            <p class="text-body-sm text-silk/60">On all orders over ৳1,500</p>
+                        </div>
+                    </div>
+                    <div class="glass-luxe border border-white/10 rounded-2xl p-6">
+                        <h4 class="font-serif font-bold text-silk mb-4">Referral Program</h4>
+                        <p class="text-body-sm text-silk/60 mb-4">Share your unique code with friends. They get ৳300 off their first order, you earn ৳500 credit!</p>
+                        <div class="flex gap-3">
+                            <input type="text" id="referralCode" readonly class="flex-1 p-3 bg-onyx/50 border border-white/10 rounded-xl text-center font-bold text-silk" value="JHUMUR-ABC123">
+                            <button onclick="copyReferralCode()" class="btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-300 flex items-center gap-2 px-6 py-3">
+                                <span>Copy Code</span>
+                                <i class="fa-solid fa-copy text-sm"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SUBSCRIPTION TAB -->
+                <div id="tabContent-subscription" class="tab-content space-y-6 hidden animate-reveal">
+                    <div class="border-b border-white/10 pb-4">
+                        <h3 class="font-serif text-display-sm font-bold text-silk">Subscription Manager</h3>
+                        <p class="text-caption text-silk/50">Manage your auto-replenishment subscriptions</p>
+                    </div>
+
+                    <!-- Subscription Perks -->
+                    <div class="glass-luxe rounded-3xl p-6 border border-white/10">
+                        <h3 class="font-serif text-title-lg font-bold text-silk mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-crown text-champagne-luxe"></i>
+                            Subscriber Perks
+                        </h3>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div class="flex items-center gap-3 p-4 glass-luxe border border-white/10 rounded-xl">
+                                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-rose-gold to-deep-rose flex items-center justify-center">
+                                    <i class="fa-solid fa-percent text-obsidian"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-silk">15% Off</p>
+                                    <p class="text-caption text-silk/50">On every subscription order</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 p-4 glass-luxe border border-white/10 rounded-xl">
+                                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center">
+                                    <i class="fa-solid fa-truck-fast text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-silk">Free Shipping</p>
+                                    <p class="text-caption text-silk/50">On all subscription orders</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 p-4 glass-luxe border border-white/10 rounded-xl">
+                                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-neon-rose to-deep-rose flex items-center justify-center">
+                                    <i class="fa-solid fa-gift text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-silk">Exclusive Samples</p>
+                                    <p class="text-caption text-silk/50">Free with every delivery</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 p-4 glass-luxe border border-white/10 rounded-xl">
+                                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                                    <i class="fa-solid fa-calendar-check text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-silk">Flexible Schedule</p>
+                                    <p class="text-caption text-silk/50">30, 45, 60, or 90 days</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Active Subscriptions -->
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between mb-4">
+                            <h2 class="font-serif text-display-sm font-bold text-silk">Your Subscriptions</h2>
+                            <button onclick="openAddSubscriptionModal()" class="btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-300 flex items-center gap-2 text-body-sm px-5 py-2.5">
+                                <i class="fa-solid fa-plus text-sm"></i>
+                                <span>Add Subscription</span>
+                            </button>
+                        </div>
+
+                        <div id="subscriptionsContainer" class="space-y-4">
+                            <!-- Rendered via JS -->
+                        </div>
+
+                        <div id="emptySubscriptions" class="hidden text-center py-16 glass-luxe border border-white/10 rounded-2xl">
+                            <i class="fa-solid fa-box-open text-4xl text-silk/30 mb-4"></i>
+                            <p class="font-bold text-body-lg text-silk mb-2">No active subscriptions</p>
+                            <p class="text-body-md text-silk/50 mb-6 max-w-sm mx-auto">Set up auto-replenishment for your favorite products and save 15% on every order</p>
+                            <button onclick="openAddSubscriptionModal()" class="inline-block btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-300">Create Your First Subscription</button>
+                        </div>
+                    </div>
+
+                    <!-- Subscription History -->
+                    <div class="mt-12">
+                        <h3 class="font-serif text-display-sm font-bold text-silk mb-4">Subscription History</h3>
+                        <div id="subscriptionHistory" class="space-y-4">
+                            <!-- Rendered via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-onyx text-silk/60 py-12 text-center text-body-sm border-t border-white/10">
+        <p class="font-cursive text-4xl text-rose-gold mb-1">Jhumur Hut</p>
+        <p class="text-silk/40 mb-4">Dhaka, Bangladesh | Authentic Ladies Beauty & Skincare Paradise</p>
+        <p class="text-silk/30 text-caption">© 2026 Jhumur Hut. All rights reserved.</p>
+    </footer>
+
+    <script src="/shared-utils.js"></script>
+    <script src="/header-utils.js"></script>
+    <script src="/loyalty-engine.js"></script>
+    <script>
+    // Use shared utilities - all functions available via window.*
+    let loggedUser = null;
+
+    function checkAuth() {
+        const userRaw = localStorage.getItem('jhumur_logged_user');
+        if (!userRaw) { window.location.href = "login.html"; return; }
+        loggedUser = JSON.parse(userRaw);
+        document.getElementById('displayUserName').innerText = loggedUser.name || 'Beauty Member';
+        document.getElementById('displayUserEmail').innerText = loggedUser.email || '';
+        document.getElementById('accName').value = loggedUser.name || '';
+        document.getElementById('accEmail').value = loggedUser.email || '';
+        document.getElementById('accPhone').value = loggedUser.phone || '';
+        document.getElementById('accAddress').value = loggedUser.address || '';
+        renderOrders();
+        renderWishlist();
+        renderLoyalty();
+        renderSubscriptions();
+    }
+
+    function switchTab(tabName) {
+        document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.className = "tab-btn w-full text-left px-4 py-3 rounded-2xl flex items-center gap-3 transition glass-luxe hover:bg-white/10 hover:border-white/20 text-silk/80 hover:text-silk";
+        });
+        document.getElementById(`tabContent-${tabName}`).classList.add('active');
+        const activeBtn = document.getElementById(`tabBtn-${tabName}`);
+        if (activeBtn) {
+            activeBtn.className = "tab-btn w-full text-left px-4 py-3 rounded-2xl flex items-center gap-3 transition glass-luxe bg-rose-gold/20 text-rose-gold border border-rose-gold/30";
+        }
+    }
+
+    function renderOrders() {
+        const allOrders = getOrders();
+        const userOrders = allOrders.filter(o => o.customerEmail && o.customerEmail.toLowerCase() === loggedUser.email.toLowerCase());
+        const container = document.getElementById('orderListContainer');
+        if (userOrders.length === 0) {
+            container.innerHTML = `<div class="text-center py-16 glass-luxe border border-white/10 rounded-2xl"><i class="fa-solid fa-bag-shopping text-4xl text-silk/30 mb-4"></i><p class="font-bold text-body-md text-silk mb-2">No orders found yet!</p><a href="index.html" class="inline-block mt-4 text-body-sm text-rose-gold font-bold hover:underline hover:text-neon-rose transition-colors">Start Shopping ✨</a></div>`;
+            return;
+        }
+        container.innerHTML = userOrders.map(order => `<div class="glass-luxe border border-white/10 rounded-2xl p-5 space-y-3 text-body-sm"><div class="flex flex-wrap items-center justify-between border-b border-white/10 pb-3 gap-2"><div><span class="font-bold text-silk text-body-md">${order.orderId}</span><span class="text-caption text-silk/50 block">${order.dateTime}</span></div><span class="px-3 py-1.5 rounded-full text-caption font-extrabold glass-luxe text-rose-gold border border-rose-gold/30">${order.status || 'PROCESSING'}</span></div><div class="text-silk/70 space-y-1"><p class="font-medium"><b>Items:</b> ${order.itemsTextSummary || order.items?.map(i => i.name).join(', ')}</p><p><b>Payment Method:</b> ${order.payMethod}</p><p><b>Shipping Address:</b> ${order.address}, ${order.city}</p></div><div class="border-t border-white/10 pt-3 flex justify-between items-center font-bold text-silk text-body-md"><span>Grand Total:</span><span class="text-rose-gold">৳ ${parseFloat(order.grandTotal).toLocaleString()}</span></div>`).join('');
+    }
+
+    function renderWishlist() {
+        const wishlist = getWishlist();
+        const products = getProducts();
+        const wishlistProducts = products.filter(p => wishlist.includes(p.id));
+        const container = document.getElementById('wishlistContainer');
+        if (wishlistProducts.length === 0) {
+            container.innerHTML = `<div class="text-center py-16 glass-luxe border border-white/10 rounded-2xl"><i class="fa-regular fa-heart text-4xl text-silk/30 mb-4"></i><p class="font-bold text-body-md text-silk mb-2">Your wishlist is empty</p><p class="text-body-sm text-silk/50 mb-6 max-w-sm mx-auto">Save items you love for later or share with someone special</p><a href="index.html" class="inline-block btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-300">Explore Products</a></div>`;
+            return;
+        }
+        container.innerHTML = wishlistProducts.map(p => `<div class="flex gap-4 p-4 glass-luxe border border-white/10 rounded-xl"><a href="product.html?id=${p.id}" class="flex-shrink-0 w-20 h-20 rounded-xl overflow-hidden border border-white/10"><img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover"></a><div class="flex-1 flex flex-col justify-between"><div><p class="text-micro font-semibold text-rose-gold uppercase tracking-wider">${p.category}</p><h4 class="font-serif font-semibold text-silk mt-1">${p.name}</h4></div><div class="flex items-center justify-between pt-2"><span class="text-rose-gold font-bold text-body-md">৳ ${p.price.toLocaleString()}</span><div class="flex gap-2"><button onclick="removeFromWishlist(${p.id})" class="p-2 rounded-xl glass-luxe border border-white/10 text-neon-rose hover:bg-white/10 transition-colors" aria-label="Remove from wishlist"><i class="fa-regular fa-trash-can"></i></button><a href="product.html?id=${p.id}" class="btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-300 text-caption px-4 py-2">View</a></div></div></div>`).join('');
+    }
+
+    function removeFromWishlist(id) {
+        const wishlist = getWishlist().filter(w => w !== id);
+        saveWishlist(wishlist);
+        if (window.haptic) window.haptic('light');
+        renderWishlist();
+    }
+
+    function renderLoyalty() {
+        // Initialize Loyalty Engine if not already done
+        if (window.LoyaltyEngine && !window.LoyaltyEngine.initialized) {
+            window.LoyaltyEngine.init();
+        }
+
+        // Get dashboard data from loyalty engine
+        const loyaltyData = window.LoyaltyEngine ? window.LoyaltyEngine.getDashboardData() : null;
+
+        if (loyaltyData) {
+            // Update tier display
+            const tierInfo = loyaltyData.tier;
+            document.getElementById('loyaltyTier').innerText = `${tierInfo.name} Member`;
+
+            // Update points
+            document.getElementById('loyaltyPoints').innerText = loyaltyData.points.toLocaleString();
+
+            // Update progress bar
+            const progress = loyaltyData.progress;
+            document.getElementById('loyaltyProgress').style.width = `${progress.percent}%`;
+
+            // Update next tier info
+            if (progress.nextTier) {
+                const progressText = document.querySelector('#loyaltyProgress').parentElement.nextElementSibling;
+                if (progressText) {
+                    progressText.innerText = `Earn ${progress.needed.toLocaleString()} more points to reach ${progress.nextTier} tier`;
+                }
+            }
+
+            // Update referral code
+            const referralCode = localStorage.getItem('jhumur_referral_code') || `JHUMUR-${loggedUser.name?.substring(0,3).toUpperCase()||'ABC'}${Date.now().toString().slice(-4)}`;
+            document.getElementById('referralCode').value = referralCode;
+        } else {
+            // Fallback
+            const points = 1250;
+            const tier = points >= 2000 ? 'Gold' : points >= 1000 ? 'Silver' : 'Bronze';
+            const nextTierThreshold = tier === 'Bronze' ? 1000 : tier === 'Silver' ? 2000 : 5000;
+            const progress = (points % nextTierThreshold) / (nextTierThreshold - (tier === 'Bronze' ? 0 : tier === 'Silver' ? 1000 : 2000)) * 100;
+
+            document.getElementById('loyaltyTier').innerText = `${tier} Member`;
+            document.getElementById('loyaltyPoints').innerText = points.toLocaleString();
+            document.getElementById('loyaltyProgress').style.width = `${Math.min(progress, 100)}%`;
+            document.getElementById('referralCode').value = `JHUMUR-${loggedUser.name?.substring(0,3).toUpperCase()||'ABC'}${Date.now().toString().slice(-4)}`;
+        }
+    }
+
+    function copyReferralCode() {
+        const code = document.getElementById('referralCode');
+        code.select();
+        document.execCommand('copy');
+        if (window.haptic) window.haptic('success');
+        showToast('Referral code copied! 🎁');
+    }
+
+    function saveProfileInfo(e) {
+        e.preventDefault();
+        loggedUser.name = document.getElementById('accName').value;
+        loggedUser.phone = document.getElementById('accPhone').value;
+        updateUserDatabase();
+        if (window.haptic) window.haptic('success');
+        showToast('✨ Profile Details updated successfully!');
+    }
+
+    function saveAddressInfo(e) {
+        e.preventDefault();
+        loggedUser.address = document.getElementById('accAddress').value;
+        updateUserDatabase();
+        if (window.haptic) window.haptic('success');
+        showToast('✨ Delivery Address updated successfully!');
+    }
+
+    function updateUserDatabase() {
+        localStorage.setItem('jhumur_logged_user', JSON.stringify(loggedUser));
+        let usersDb = JSON.parse(localStorage.getItem('jhumur_users_db') || '[]');
+        let idx = usersDb.findIndex(u => u.email === loggedUser.email);
+        if (idx !== -1) {
+            usersDb[idx] = loggedUser;
+            localStorage.setItem('jhumur_users_db', JSON.stringify(usersDb));
+        }
+        checkAuth();
+    }
+
+    function logoutAccount() {
+        localStorage.removeItem('jhumur_logged_user');
+        window.location.href = "login.html";
+    }
+
+    // Subscription functions
+    function renderSubscriptions() {
+        const subscriptions = getSubscriptions();
+        const products = getProducts();
+        const container = document.getElementById('subscriptionsContainer');
+        const emptyState = document.getElementById('emptySubscriptions');
+
+        if (!subscriptions || subscriptions.length === 0) {
+            container.innerHTML = '';
+            emptyState.classList.remove('hidden');
+            return;
+        }
+
+        emptyState.classList.add('hidden');
+        container.innerHTML = subscriptions.map(sub => {
+            const product = products.find(p => p.id === sub.productId);
+            if (!product) return '';
+            const nextDate = new Date(sub.nextDelivery);
+            const statusClass = sub.status === 'active' ? 'text-emerald-400' : 'text-rose-400';
+            return `<div class="glass-luxe border border-white/10 rounded-2xl p-5 space-y-4">
+                <div class="flex gap-4">
+                    <a href="product.html?id=${product.id}" class="flex-shrink-0 w-20 h-20 rounded-xl overflow-hidden border border-white/10">
+                        <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover">
+                    </a>
+                    <div class="flex-1">
+                        <div class="flex items-center justify-between">
+                            <h4 class="font-serif font-semibold text-silk">${product.name}</h4>
+                            <span class="px-3 py-1 rounded-full text-caption font-bold ${statusClass} glass-luxe border border-current/30">${sub.status}</span>
+                        </div>
+                        <p class="text-caption text-silk/50 mt-1">${sub.frequency} days interval</p>
+                        <p class="text-sm text-rose-gold font-semibold mt-1">৳ ${(product.price * 0.85).toLocaleString()} <span class="text-silk/50 line-through">৳ ${product.price.toLocaleString()}</span></p>
+                    </div>
+                    <div class="flex flex-col items-end gap-2">
+                        <p class="text-sm text-silk/70">Next: <span class="font-semibold text-silk">${nextDate.toLocaleDateString()}</span></p>
+                        <button onclick="cancelSubscription('${sub.id}')" class="text-caption text-neon-rose hover:underline font-medium">Cancel</button>
+                    </div>
+                </div>
+            </div>`;
+        }).join('');
+
+        // Render history
+        const history = getSubscriptionHistory();
+        const historyContainer = document.getElementById('subscriptionHistory');
+        if (history.length > 0) {
+            historyContainer.innerHTML = history.slice(0, 10).map(h => `<div class="glass-luxe border border-white/10 rounded-xl p-4 flex items-center justify-between text-body-sm"><div><p class="font-semibold text-silk">${h.productName}</p><p class="text-caption text-silk/50">${h.date} - ৳ ${h.amount.toLocaleString()}</p></div><span class="px-3 py-1 rounded-full text-caption font-bold ${h.status === 'delivered' ? 'text-emerald-400' : 'text-rose-400'} glass-luxe border border-current/30">${h.status}</span></div>`).join('');
+        } else {
+            historyContainer.innerHTML = '<p class="text-center text-silk/50 py-8">No subscription history yet</p>';
+        }
+    }
+
+    function getSubscriptions() {
+        return JSON.parse(localStorage.getItem('jhumur_subscriptions') || '[]');
+    }
+
+    function saveSubscriptions(subs) {
+        localStorage.setItem('jhumur_subscriptions', JSON.stringify(subs));
+    }
+
+    function getSubscriptionHistory() {
+        return JSON.parse(localStorage.getItem('jhumur_subscription_history') || '[]');
+    }
+
+    function saveSubscriptionHistory(hist) {
+        localStorage.setItem('jhumur_subscription_history', JSON.stringify(hist));
+    }
+
+    function openAddSubscriptionModal() {
+        const products = getProducts();
+        const modal = document.createElement('div');
+        modal.className = 'fixed inset-0 z-50 flex items-center justify-center p-4 bg-obsidian/80 backdrop-blur-sm';
+        modal.innerHTML = `<div class="glass-luxe border border-white/10 rounded-3xl max-w-md w-full max-h-[90vh] overflow-y-auto animate-reveal active">
+            <div class="p-6 border-b border-white/10 flex items-center justify-between">
+                <h3 class="font-serif text-title-lg font-bold text-silk">Create Subscription</h3>
+                <button onclick="this.closest('.fixed').remove()" class="p-2 glass-luxe rounded-xl text-silk/50 hover:text-silk hover:bg-white/10 transition-colors"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="p-6 space-y-4">
+                <div>
+                    <label class="block font-semibold text-silk mb-2">Select Product</label>
+                    <select id="subProductSelect" class="w-full p-4 bg-onyx/50 border border-white/10 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold text-silk">
+                        <option value="">Choose a product...</option>
+                        ${products.map(p => `<option value="${p.id}">${p.name} - ৳${p.price.toLocaleString()}</option>`).join('')}
+                    </select>
+                </div>
+                <div>
+                    <label class="block font-semibold text-silk mb-2">Delivery Frequency</label>
+                    <select id="subFrequencySelect" class="w-full p-4 bg-onyx/50 border border-white/10 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold text-silk">
+                        <option value="30">Every 30 days</option>
+                        <option value="45">Every 45 days</option>
+                        <option value="60">Every 60 days</option>
+                        <option value="90">Every 90 days</option>
+                    </select>
+                </div>
+                <div class="glass-luxe border border-white/10 rounded-xl p-4">
+                    <p class="text-sm text-silk/70 mb-2">You'll save 15% on every order + free shipping</p>
+                    <div id="subPricePreview" class="text-lg font-bold text-rose-gold hidden">Price: ৳0 per delivery</div>
+                </div>
+                <button onclick="createSubscription()" class="w-full btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-300 flex items-center justify-center gap-2">
+                    <span>Create Subscription</span>
+                    <i class="fa-solid fa-check text-sm"></i>
+                </button>
+            </div>
+        </div>`;
+        document.body.appendChild(modal);
+
+        document.getElementById('subProductSelect').addEventListener('change', updateSubPricePreview);
+    }
+
+    function updateSubPricePreview() {
+        const productId = parseInt(document.getElementById('subProductSelect').value);
+        const products = getProducts();
+        const product = products.find(p => p.id === productId);
+        const preview = document.getElementById('subPricePreview');
+        if (product) {
+            const discounted = product.price * 0.85;
+            preview.textContent = `Price: ৳${discounted.toLocaleString()} per delivery (Save ৳${(product.price - discounted).toLocaleString()})`;
+            preview.classList.remove('hidden');
+        } else {
+            preview.classList.add('hidden');
+        }
+    }
+
+    function createSubscription() {
+        const productId = parseInt(document.getElementById('subProductSelect').value);
+        const frequency = parseInt(document.getElementById('subFrequencySelect').value);
+        if (!productId) return showToast('Please select a product', 'error');
+
+        const products = getProducts();
+        const product = products.find(p => p.id === productId);
+        const subscriptions = getSubscriptions();
+
+        const newSub = {
+            id: 'SUB-' + Date.now(),
+            productId: product.id,
+            productName: product.name,
+            frequency: frequency,
+            status: 'active',
+            nextDelivery: new Date(Date.now() + frequency * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
+            createdAt: new Date().toISOString()
+        };
+
+        subscriptions.push(newSub);
+        saveSubscriptions(subscriptions);
+
+        document.querySelector('.fixed').remove();
+        if (window.haptic) window.haptic('success');
+        showToast('✨ Subscription created successfully!');
+        renderSubscriptions();
+    }
+
+    function cancelSubscription(id) {
+        if (!confirm('Are you sure you want to cancel this subscription?')) return;
+        const subscriptions = getSubscriptions().filter(s => s.id !== id);
+        saveSubscriptions(subscriptions);
+        if (window.haptic) window.haptic('success');
+        showToast('Subscription cancelled');
+        renderSubscriptions();
+    }
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const tabParam = urlParams.get('tab');
+    checkAuth();
+    if (tabParam) { switchTab(tabParam); }
+
+    // Initialize
+    initTheme();
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js')
+                .then(reg => console.log('[SW] Registered:', reg.scope))
+                .catch(err => console.log('[SW] Registration failed:', err));
+        });
+    }
+    if (window.TouchGestures) window.TouchGestures.init();
+
+    // Scroll reveal animations
+    document.addEventListener('DOMContentLoaded', () => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal, .animate-reveal').forEach(el => observer.observe(el));
+    });
+    </script>
+</body>
+</html>

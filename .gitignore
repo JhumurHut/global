@@ -1,13 +1,31 @@
-#node_modules
+# Dependencies
 node_modules/
-jhumur-hut/
+package-lock.json
 
-# OS and Temp files
-desktop.ini
-Thumbs.db
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
 .DS_Store
-*.log
-scratch*
-prepare*
-make*
-build_dashboard*
+Thumbs.db
+
+# Claude/Development
+.claude/
+.agents/
+skills-lock.json
+
+# Personal/Private
+*.docx
+*.xlsx
+*.pdf
+/signatures/
+/BOQ/
+/Leave Register/
+/Wedding/
+/Skills/
+/Full moon/
+Authorization_Letter.docx
+*_Signature*.png
+generate_*.js

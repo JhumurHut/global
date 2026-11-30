@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Skin Profile Quiz | Jhumur Hut</title>
+
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#B81155" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Jhumur Hut">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Jhumur Hut">
+    <meta name="format-detection" content="telephone=no">
+
+    <style>
+      :root{--pinkshade-50:#FFF5F8;--pinkshade-100:#FFE8EF;--pinkshade-200:#FFD1DC;--pinkshade-300:#FAA0B5;--pinkshade-400:#F472B6;--pinkshade-500:#E83E8C;--pinkshade-600:#D61F69;--pinkshade-700:#B81155;--pinkshade-800:#8E0D41;--pinkshade-900:#68072E;--pinkshade-950:#42031B;--champagne-50:#FDFBF7;--champagne-100:#FAF5EB;--champagne-200:#F3E8D0;--champagne-300:#E9D4A8;--champagne-400:#DCC07A;--champagne-500:#D0AC58;--champagne-600:#B89245;--champagne-700:#967538;--pearl-50:#FDFDFD;--pearl-100:#FAFAFA;--pearl-200:#F2F2F2;--pearl-300:#E8E8E8;--pearl-400:#D4D4D4;--pearl-500:#B8B8B8;--pearl-600:#9C9C9C;--pearl-700:#7E7E7E;--pearl-800:#666666;--pearl-900:#525252;--pearl-950:#2D2D2D;--rosegold-50:#FDF7F8;--rosegold-100:#FAEBED;--rosegold-200:#F2D1D8;--rosegold-300:#E6A8B4;--rosegold-400:#D57A8E;--rosegold-500:#C4566E;--rosegold-600:#A84058;--bg-primary:#FFFFFF;--bg-secondary:#FAFAFA;--bg-tertiary:#F5F5F5;--text-primary:#1A1A1A;--text-secondary:#4A4A4A;--text-muted:#7A7A7A;--border-light:#E8E8E8;--border-medium:#D4D4D4;--shadow-color:rgba(139,69,19,0.08);--accent-gold:#D4AC58;--accent-rose:#C4566E;--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px);}
+      .dark{--bg-primary:#141414;--bg-secondary:#1A1A1A;--bg-tertiary:#242424;--text-primary:#F5F5F5;--text-secondary:#D4D4D4;--text-muted:#9C9C9C;--border-light:#333333;--border-medium:#444444;--shadow-color:rgba(0,0,0,0.4);--accent-gold:#E8C56D;--accent-rose:#D87A8E;}
+      @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light}}
+      *, *::before, *::after{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*, *::before, *::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg-primary);color:var(--text-primary);overflow-x:hidden;margin:0;min-height:100vh;transition:background-color .4s ease,color .4s ease}.font-serif{font-family:'Playfair Display',serif}.font-cursive{font-family:'Great Vibes',cursive}::selection{background:var(--accent-gold);color:var(--bg-primary)}*:focus-visible{outline:3px solid var(--accent-gold);outline-offset:2px}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.3)}.dark .glass{background:rgba(20,20,20,.7);border:1px solid rgba(255,255,255,.1)}.btn-magnetic{position:relative;overflow:hidden}.btn-magnetic::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--accent-gold),var(--accent-rose));opacity:0;transition:opacity .15s ease}.btn-magnetic:hover::before{opacity:1}.btn-magnetic>*{position:relative;z-index:1}.animate-fade-up{animation:fadeUp .6s cubic-bezier(.25,.46,.45,.94) forwards;opacity:0}@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}.delay-1{animation-delay:80ms}.delay-2{animation-delay:160ms}.delay-3{animation-delay:240ms}.delay-4{animation-delay:320ms}.skeleton{background:linear-gradient(90deg,var(--bg-tertiary)25%,var(--bg-secondary)50%,var(--bg-tertiary)75%);background-size:200% 100%;animation:shimmer 1.5s infinite}@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}.hover-lift{transition:transform .25s cubic-bezier(.25,.46,.45,.94),box-shadow .25s cubic-bezier(.25,.46,.45,.94)}.hover-lift:hover{transform:translateY(-4px);box-shadow:0 20px 48px -12px var(--shadow-color)}.safe-top{padding-top:env(safe-area-inset-top,0px)}.safe-bottom{padding-bottom:env(safe-area-inset-bottom,0px)}.safe-x{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}img{max-width:100%;height:auto;display:block}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    </style>
+
+    <link rel="preload" as="style" href="/brand-colors.css" fetchpriority="high">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" crossorigin>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/brand-colors.css" media="print" onload="this.media='all'">
+    <link rel="preload" as="script" href="/shared-utils.js" fetchpriority="high">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pinkshade: { 50: '#FFF5F8', 100: '#FFE8EF', 200: '#FFD1DC', 300: '#FAA0B5', 400: '#F472B6', 500: '#E83E8C', 600: '#D61F69', 700: '#B81155', 800: '#8E0D41', 900: '#68072E', 950: '#42031B' },
+                        champagne: { 50: '#FDFBF7', 100: '#FAF5EB', 200: '#F3E8D0', 300: '#E9D4A8', 400: '#DCC07A', 500: '#D0AC58', 600: '#B89245', 700: '#967538', 800: '#765A30', 900: '#5E4828' },
+                        pearl: { 50: '#FDFDFD', 100: '#FAFAFA', 200: '#F2F2F2', 300: '#E8E8E8', 400: '#D4D4D4', 500: '#B8B8B8', 600: '#9C9C9C', 700: '#7E7E7E', 800: '#666666', 900: '#525252' },
+                        rosegold: { 50: '#FDF7F8', 100: '#FAEBED', 200: '#F2D1D8', 300: '#E6A8B4', 400: '#D57A8E', 500: '#C4566E', 600: '#A84058', 700: '#863246', 800: '#6B2B3A', 900: '#572531' }
+                    },
+                    fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Plus Jakarta Sans', 'sans-serif'], cursive: ['Great Vibes', 'cursive'] },
+                    fontSize: {
+                        'display-xl': ['clamp(3.5rem, 8vw, 7rem)', { lineHeight: '1.05', letterSpacing: '-0.03em', fontWeight: '700' }],
+                        'display-lg': ['clamp(2.5rem, 6vw, 5rem)', { lineHeight: '1.1', letterSpacing: '-0.02em', fontWeight: '600' }],
+                        'display-md': ['clamp(2rem, 4.5vw, 3.5rem)', { lineHeight: '1.15', letterSpacing: '-0.01em', fontWeight: '600' }],
+                        'display-sm': ['clamp(1.5rem, 3vw, 2.5rem)', { lineHeight: '1.2', letterSpacing: '0', fontWeight: '500' }],
+                        'headline': ['clamp(1.25rem, 2.5vw, 2rem)', { lineHeight: '1.3', letterSpacing: '0', fontWeight: '500' }],
+                        'title-lg': ['clamp(1.125rem, 2vw, 1.5rem)', { lineHeight: '1.4', letterSpacing: '0', fontWeight: '500' }],
+                        'title-md': ['clamp(1rem, 1.5vw, 1.25rem)', { lineHeight: '1.45', letterSpacing: '0', fontWeight: '500' }],
+                        'body-lg': ['clamp(1rem, 1.25vw, 1.125rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }],
+                        'body-md': ['clamp(0.9375rem, 1vw, 1rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }],
+                        'body-sm': ['clamp(0.8125rem, 0.875vw, 0.875rem)', { lineHeight: '1.55', letterSpacing: '0', fontWeight: '400' }],
+                        'caption': ['clamp(0.75rem, 0.75vw, 0.8125rem)', { lineHeight: '1.5', letterSpacing: '0.01em', fontWeight: '400' }],
+                        'micro': ['clamp(0.6875rem, 0.625vw, 0.75rem)', { lineHeight: '1.45', letterSpacing: '0.02em', fontWeight: '500' }],
+                    },
+                    boxShadow: {
+                        'luxury': '0 4px 24px -4px rgba(139, 69, 19, 0.1), 0 8px 48px -8px rgba(139, 69, 19, 0.08)',
+                        'luxury-lg': '0 8px 48px -8px rgba(139, 69, 19, 0.12), 0 16px 64px -16px rgba(139, 69, 19, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased min-h-screen" data-theme="light">
+
+    <button id="themeToggle" class="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-full glass shadow-luxury flex items-center justify-center hover-lift" aria-label="Toggle dark mode" style="display: none;"><i class="fa-solid fa-moon text-pinkshade-800 dark:text-champagne-400 text-lg"></i><i class="fa-solid fa-sun text-pinkshade-800 dark:text-champagne-400 text-lg hidden"></i></button>
+
+    <header class="bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-b border-pinkshade-200 dark:border-pinkshade-800 sticky top-0 z-40 safe-top">
+        <div class="max-w-2xl mx-auto px-4 py-4">
+            <div class="flex items-center justify-between mb-4">
+                <a href="account.html" class="p-2 rounded-xl bg-pinkshade-100 dark:bg-pinkshade-900/30 text-pinkshade-700 dark:text-pinkshade-300 hover:bg-pinkshade-200 dark:hover:bg-pinkshade-800/50 transition-colors"><i class="fa-solid fa-arrow-left"></i></a>
+                <span class="font-serif font-bold text-pinkshade-950 dark:text-pinkshade-200">Skin Profile Quiz</span>
+                <div class="w-10"></div>
+            </div>
+            <div class="relative h-2 bg-pinkshade-100 dark:bg-pinkshade-900/30 rounded-full overflow-hidden">
+                <div id="progressBar" class="h-full bg-gradient-to-r from-pinkshade-700 to-pinkshade-950 rounded-full transition-all duration-500" style="width: 12.5%"></div>
+            </div>
+            <div class="flex justify-between mt-2 text-caption text-slate-500 dark:text-slate-400">
+                <span id="stepLabel">Step 1 of 8</span>
+                <span id="progressPercent">12%</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl mx-auto px-4 py-8 pb-20">
+        <div class="bg-white/90 dark:bg-gray-900/90 backdrop-blur-md rounded-3xl shadow-luxury border border-pinkshade-200 dark:border-pinkshade-800 p-6 md:p-8">
+            <div id="welcomeScreen" class="step active text-center py-12">
+                <div class="w-24 h-24 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-pinkshade-400 to-pinkshade-600 flex items-center justify-center shadow-lg">
+                    <i class="fa-solid fa-sparkles text-white text-3xl"></i>
+                </div>
+                <h1 class="font-serif text-display-md font-bold text-pinkshade-950 dark:text-pinkshade-200 mb-3">Discover Your Perfect Routine</h1>
+                <p class="text-body-lg text-slate-600 dark:text-slate-400 mb-8 max-w-lg mx-auto">Answer 8 quick questions and get personalized product recommendations tailored to your unique skin needs.</p>
+                <div class="grid grid-cols-3 gap-4 text-center mb-8">
+                    <div class="p-4 bg-pinkshade-50 dark:bg-gray-900/50 rounded-xl"><p class="font-serif text-2xl font-bold text-pinkshade-800 dark:text-pinkshade-300">8</p><p class="text-caption text-slate-600 dark:text-slate-400">Questions</p></div>
+                    <div class="p-4 bg-pinkshade-50 dark:bg-gray-900/50 rounded-xl"><p class="font-serif text-2xl font-bold text-pinkshade-800 dark:text-pinkshade-300">2</p><p class="text-caption text-slate-600 dark:text-slate-400">Minutes</p></div>
+                    <div class="p-4 bg-pinkshade-50 dark:bg-gray-900/50 rounded-xl"><p class="font-serif text-2xl font-bold text-pinkshade-800 dark:text-pinkshade-300">100%</p><p class="text-caption text-slate-600 dark:text-slate-400">Personalized</p></div>
+                </div>
+                <button onclick="startQuiz()" class="btn-magnetic bg-gradient-to-r from-pinkshade-700 to-pinkshade-950 text-white font-bold py-4 px-10 rounded-xl shadow-luxury hover:shadow-glow-rose transition-all duration-300 flex items-center justify-center gap-2 mx-auto"><span>Start Quiz</span><i class="fa-solid fa-arrow-right text-sm"></i></button>
+            </div>
+
+            <form id="quizForm">
+                <div id="step1" class="step" data-step="1">
+                    <div class="mb-8"><span class="text-caption font-semibold text-pinkshade-700 dark:text-pinkshade-300 uppercase tracking-wider">Question 1 of 8</span><h2 class="font-serif text-title-lg font-bold text-pinkshade-950 dark:text-pinkshade-200 mt-2">How would you describe your skin type?</h2><p class="text-body-sm text-slate-600 dark:text-slate-400 mt-1">Select the option that best matches your skin</p></div>
+                    <div class="grid grid-cols-2 gap-4" role="radiogroup" aria-label="Skin type">
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex flex-col items-center text-center" data-value="oily"><input type="radio" name="skinType" value="oily" class="sr-only"><i class="fa-solid fa-droplet text-3xl text-pinkshade-500 mb-3"></i><p class="font-semibold text-slate-900 dark:text-white">Oily</p><p class="text-caption text-slate-500 dark:text-slate-400 mt-1">Shiny, enlarged pores, prone to breakouts</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex flex-col items-center text-center" data-value="dry"><input type="radio" name="skinType" value="dry" class="sr-only"><i class="fa-solid fa-snowflake text-3xl text-champagne-500 mb-3"></i><p class="font-semibold text-slate-900 dark:text-white">Dry</p><p class="text-caption text-slate-500 dark:text-slate-400 mt-1">Tight, flaky, rough patches</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex flex-col items-center text-center" data-value="combination"><input type="radio" name="skinType" value="combination" class="sr-only"><i class="fa-solid fa-circle-half-stroke text-3xl text-emerald-500 mb-3"></i><p class="font-semibold text-slate-900 dark:text-white">Combination</p><p class="text-caption text-slate-500 dark:text-slate-400 mt-1">Oily T-zone, dry cheeks</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex flex-col items-center text-center" data-value="normal"><input type="radio" name="skinType" value="normal" class="sr-only"><i class="fa-solid fa-circle text-3xl text-blue-500 mb-3"></i><p class="font-semibold text-slate-900 dark:text-white">Normal</p><p class="text-caption text-slate-500 dark:text-slate-400 mt-1">Balanced, few imperfections</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex flex-col items-center text-center md:col-span-2" data-value="sensitive"><input type="radio" name="skinType" value="sensitive" class="sr-only"><i class="fa-solid fa-heart text-3xl text-rose-500 mb-3"></i><p class="font-semibold text-slate-900 dark:text-white">Sensitive</p><p class="text-caption text-slate-500 dark:text-slate-400 mt-1">Easily irritated, reactive to products</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                    </div>
+                </div>
+
+                <div id="step2" class="step" data-step="2">
+                    <div class="mb-8"><span class="text-caption font-semibold text-pinkshade-700 dark:text-pinkshade-300 uppercase tracking-wider">Question 2 of 8</span><h2 class="font-serif text-title-lg font-bold text-pinkshade-950 dark:text-pinkshade-200 mt-2">What is your primary skin concern?</h2><p class="text-body-sm text-slate-600 dark:text-slate-400 mt-1">Choose your top priority</p></div>
+                    <div class="space-y-3" role="radiogroup" aria-label="Primary concern">
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="acne"><input type="radio" name="primaryConcern" value="acne" class="sr-only"><div class="w-12 h-12 rounded-xl bg-red-100 dark:bg-red-900/30 flex items-center justify-center"><i class="fa-solid fa-bug text-red-600 dark:text-red-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Acne & Breakouts</p><p class="text-caption text-slate-500 dark:text-slate-400">Blemishes, blackheads, cystic acne</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="aging"><input type="radio" name="primaryConcern" value="aging" class="sr-only"><div class="w-12 h-12 rounded-xl bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center"><i class="fa-solid fa-person text-purple-600 dark:text-purple-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Fine Lines & Wrinkles</p><p class="text-caption text-slate-500 dark:text-slate-400">Loss of elasticity, crow's feet</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="hydration"><input type="radio" name="primaryConcern" value="hydration" class="sr-only"><div class="w-12 h-12 rounded-xl bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center"><i class="fa-solid fa-tint text-blue-600 dark:text-blue-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Dehydration & Dullness</p><p class="text-caption text-slate-500 dark:text-slate-400">Lack of radiance, tight feeling</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="pigmentation"><input type="radio" name="primaryConcern" value="pigmentation" class="sr-only"><div class="w-12 h-12 rounded-xl bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center"><i class="fa-solid fa-circle-half-stroke text-amber-600 dark:text-amber-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Dark Spots & Uneven Tone</p><p class="text-caption text-slate-500 dark:text-slate-400">Post-acne marks, sun spots, melasma</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="pores"><input type="radio" name="primaryConcern" value="pores" class="sr-only"><div class="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-900/30 flex items-center justify-center"><i class="fa-solid fa-circle-dot text-green-600 dark:text-green-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Large Pores & Texture</p><p class="text-caption text-slate-500 dark:text-slate-400">Visible pores, rough skin texture</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="redness"><input type="radio" name="primaryConcern" value="redness" class="sr-only"><div class="w-12 h-12 rounded-xl bg-rose-100 dark:bg-rose-900/30 flex items-center justify-center"><i class="fa-solid fa-face-frown text-rose-600 dark:text-rose-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Redness & Sensitivity</p><p class="text-caption text-slate-500 dark:text-slate-400">Rosacea, irritation, reactive skin</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                    </div>
+                </div>
+
+                <div id="step3" class="step" data-step="3">
+                    <div class="mb-8"><span class="text-caption font-semibold text-pinkshade-700 dark:text-pinkshade-300 uppercase tracking-wider">Question 3 of 8</span><h2 class="font-serif text-title-lg font-bold text-pinkshade-950 dark:text-pinkshade-200 mt-2">What is your age range?</h2><p class="text-body-sm text-slate-600 dark:text-slate-400 mt-1">Helps us recommend age-appropriate ingredients</p></div>
+                    <div class="grid grid-cols-2 gap-4" role="radiogroup" aria-label="Age range">
+                        <label class="quiz-option p-6 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 text-center" data-value="under20"><input type="radio" name="ageRange" value="under20" class="sr-only"><p class="font-serif text-3xl font-bold text-pinkshade-700 dark:text-pinkshade-300">Under 20</p><p class="text-caption text-slate-500 dark:text-slate-400">Teen skin, hormonal changes</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-6 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 text-center" data-value="20-29"><input type="radio" name="ageRange" value="20-29" class="sr-only"><p class="font-serif text-3xl font-bold text-pinkshade-700 dark:text-pinkshade-300">20-29</p><p class="text-caption text-slate-500 dark:text-slate-400">Prevention & hydration focus</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-6 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 text-center" data-value="30-39"><input type="radio" name="ageRange" value="30-39" class="sr-only"><p class="font-serif text-3xl font-bold text-pinkshade-700 dark:text-pinkshade-300">30-39</p><p class="text-caption text-slate-500 dark:text-slate-400">Early aging prevention</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-6 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 text-center" data-value="40-49"><input type="radio" name="ageRange" value="40-49" class="sr-only"><p class="font-serif text-3xl font-bold text-pinkshade-700 dark:text-pinkshade-300">40-49</p><p class="text-caption text-slate-500 dark:text-slate-400">Collagen support & repair</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-6 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 text-center md:col-span-2" data-value="50plus"><input type="radio" name="ageRange" value="50+" class="sr-only"><p class="font-serif text-3xl font-bold text-pinkshade-700 dark:text-pinkshade-300">50+</p><p class="text-caption text-slate-500 dark:text-slate-400">Intensive nourishment & barrier repair</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                    </div>
+                </div>
+
+                <div id="step4" class="step" data-step="4">
+                    <div class="mb-8"><span class="text-caption font-semibold text-pinkshade-700 dark:text-pinkshade-300 uppercase tracking-wider">Question 4 of 8</span><h2 class="font-serif text-title-lg font-bold text-pinkshade-950 dark:text-pinkshade-200 mt-2">How would you describe your current routine?</h2></div>
+                    <div class="space-y-3" role="radiogroup" aria-label="Current routine">
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="minimal"><input type="radio" name="routine" value="minimal" class="sr-only"><div class="w-12 h-12 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center"><i class="fa-solid fa-leaf text-slate-600 dark:text-slate-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Minimalist (1-2 steps)</p><p class="text-caption text-slate-500 dark:text-slate-400">Cleanser + moisturizer only</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="basic"><input type="radio" name="routine" value="basic" class="sr-only"><div class="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-900/30 flex items-center justify-center"><i class="fa-solid fa-check text-green-600 dark:text-green-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Basic (3-4 steps)</p><p class="text-caption text-slate-500 dark:text-slate-400">Cleanser, toner, moisturizer, SPF</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="advanced"><input type="radio" name="routine" value="advanced" class="sr-only"><div class="w-12 h-12 rounded-xl bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center"><i class="fa-solid fa-star text-blue-600 dark:text-blue-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Advanced (5+ steps)</p><p class="text-caption text-slate-500 dark:text-slate-400">Serums, essences, masks, retinol</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="kbeauty"><input type="radio" name="routine" value="kbeauty" class="sr-only"><div class="w-12 h-12 rounded-xl bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center"><i class="fa-solid fa-gem text-pink-600 dark:text-pink-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">K-Beauty Routine (7-10 steps)</p><p class="text-caption text-slate-500 dark:text-slate-400">Double cleanse, essence, ampoule, sheet masks</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                    </div>
+                </div>
+
+                <div id="step5" class="step" data-step="5">
+                    <div class="mb-8"><span class="text-caption font-semibold text-pinkshade-700 dark:text-pinkshade-300 uppercase tracking-wider">Question 5 of 8</span><h2 class="font-serif text-title-lg font-bold text-pinkshade-950 dark:text-pinkshade-200 mt-2">What is your monthly skincare budget?</h2></div>
+                    <div class="grid grid-cols-2 gap-4" role="radiogroup" aria-label="Budget">
+                        <label class="quiz-option p-6 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 text-center" data-value="budget"><input type="radio" name="budget" value="budget" class="sr-only"><p class="font-serif text-2xl font-bold text-emerald-600 dark:text-emerald-400">৳1,000 - ৳2,500</p><p class="text-caption text-slate-500 dark:text-slate-400">Drugstore & affordable K-beauty</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-6 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 text-center" data-value="mid"><input type="radio" name="budget" value="mid" class="sr-only"><p class="font-serif text-2xl font-bold text-blue-600 dark:text-blue-400">৳2,500 - ৳5,000</p><p class="text-caption text-slate-500 dark:text-slate-400">Mid-range Korean & Western brands</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-6 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 text-center" data-value="premium"><input type="radio" name="budget" value="premium" class="sr-only"><p class="font-serif text-2xl font-bold text-purple-600 dark:text-purple-400">৳5,000 - ৳10,000</p><p class="text-caption text-slate-500 dark:text-slate-400">Premium serums, professional-grade</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                        <label class="quiz-option p-6 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 text-center" data-value="luxury"><input type="radio" name="budget" value="luxury" class="sr-only"><p class="font-serif text-2xl font-bold text-champagne-600 dark:text-champagne-400">৳10,000+</p><p class="text-caption text-slate-500 dark:text-slate-400">Luxury & clinical formulations</p><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl mt-2 hidden"></i></label>
+                    </div>
+                </div>
+
+                <div id="step6" class="step" data-step="6">
+                    <div class="mb-8"><span class="text-caption font-semibold text-pinkshade-700 dark:text-pinkshade-300 uppercase tracking-wider">Question 6 of 8</span><h2 class="font-serif text-title-lg font-bold text-pinkshade-950 dark:text-pinkshade-200 mt-2">Which lifestyle factors apply to you? <span class="font-normal">(Select all)</span></h2></div>
+                    <div class="grid grid-cols-2 gap-3" role="group" aria-label="Lifestyle factors">
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="outdoor"><input type="checkbox" name="lifestyle" value="outdoor" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-sun text-amber-500 text-xl"></i><span class="text-body-sm">High sun exposure / outdoors often</span></label>
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="ac"><input type="checkbox" name="lifestyle" value="ac" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-snowflake text-blue-500 text-xl"></i><span class="text-body-sm">Work in air-conditioned environment</span></label>
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="pollution"><input type="checkbox" name="lifestyle" value="pollution" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-smog text-slate-500 text-xl"></i><span class="text-body-sm">High pollution / city living</span></label>
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="stress"><input type="checkbox" name="lifestyle" value="stress" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-brain text-purple-500 text-xl"></i><span class="text-body-sm">High stress / poor sleep</span></label>
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="makeup"><input type="checkbox" name="lifestyle" value="makeup" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-brush text-pink-500 text-xl"></i><span class="text-body-sm">Wear makeup daily</span></label>
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="travel"><input type="checkbox" name="lifestyle" value="travel" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-plane text-blue-500 text-xl"></i><span class="text-body-sm">Frequent traveler</span></label>
+                    </div>
+                </div>
+
+                <div id="step7" class="step" data-step="7">
+                    <div class="mb-8"><span class="text-caption font-semibold text-pinkshade-700 dark:text-pinkshade-300 uppercase tracking-wider">Question 7 of 8</span><h2 class="font-serif text-title-lg font-bold text-pinkshade-950 dark:text-pinkshade-200 mt-2">Any ingredient preferences or avoidances?</h2></div>
+                    <div class="space-y-3" role="radiogroup" aria-label="Ingredient preferences">
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="natural"><input type="radio" name="ingredients" value="natural" class="sr-only"><div class="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-900/30 flex items-center justify-center"><i class="fa-solid fa-leaf text-green-600 dark:text-green-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Prefer Natural / Clean Beauty</p><p class="text-caption text-slate-500 dark:text-slate-400">Plant-based, fragrance-free, non-toxic</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="clinical"><input type="radio" name="ingredients" value="clinical" class="sr-only"><div class="w-12 h-12 rounded-xl bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center"><i class="fa-solid fa-flask-vial text-blue-600 dark:text-blue-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">Clinical / Science-Backed</p><p class="text-caption text-slate-500 dark:text-slate-400">Retinol, peptides, acids, proven actives</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="kbeauty_ing"><input type="radio" name="ingredients" value="kbeauty" class="sr-only"><div class="w-12 h-12 rounded-xl bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center"><i class="fa-solid fa-seedling text-pink-600 dark:text-pink-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">K-Beauty Innovations</p><p class="text-caption text-slate-500 dark:text-slate-400">Snail mucin, centella, fermented ingredients</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                        <label class="quiz-option p-4 rounded-2xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-4" data-value="no_pref"><input type="radio" name="ingredients" value="no_pref" class="sr-only"><div class="w-12 h-12 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center"><i class="fa-solid fa-circle text-slate-500 dark:text-slate-400 text-xl"></i></div><div class="flex-1"><p class="font-semibold text-slate-900 dark:text-white">No Preference</p><p class="text-caption text-slate-500 dark:text-slate-400">Open to anything that works</p></div><i class="fa-solid fa-check-circle text-pinkshade-500 text-xl hidden"></i></label>
+                    </div>
+                    <div class="mt-4 p-4 bg-rose-50 dark:bg-rose-900/20 border border-rose-200 dark:border-rose-800 rounded-xl"><p class="font-semibold text-rose-800 dark:text-rose-200 mb-2 flex items-center gap-2"><i class="fa-solid fa-triangle-exclamation text-rose-500"></i> Ingredients to Avoid (Optional)</p><div class="flex flex-wrap gap-2"><span class="px-3 py-1 bg-white dark:bg-gray-900 border border-rose-200 dark:border-rose-800 rounded-full text-caption text-rose-700 dark:text-rose-300 cursor-pointer hover:bg-rose-50 dark:hover:bg-rose-900/30 transition-colors" data-avoid="fragrance">Fragrance</span><span class="px-3 py-1 bg-white dark:bg-gray-900 border border-rose-200 dark:border-rose-800 rounded-full text-caption text-rose-700 dark:text-rose-300 cursor-pointer hover:bg-rose-50 dark:hover:bg-rose-900/30 transition-colors" data-avoid="alcohol">Alcohol</span><span class="px-3 py-1 bg-white dark:bg-gray-900 border border-rose-200 dark:border-rose-800 rounded-full text-caption text-rose-700 dark:text-rose-300 cursor-pointer hover:bg-rose-50 dark:hover:bg-rose-900/30 transition-colors" data-avoid="essential_oils">Essential Oils</span><span class="px-3 py-1 bg-white dark:bg-gray-900 border border-rose-200 dark:border-rose-800 rounded-full text-caption text-rose-700 dark:text-rose-300 cursor-pointer hover:bg-rose-50 dark:hover:bg-rose-900/30 transition-colors" data-avoid="sulfates">Sulfates</span><span class="px-3 py-1 bg-white dark:bg-gray-900 border border-rose-200 dark:border-rose-800 rounded-full text-caption text-rose-700 dark:text-rose-300 cursor-pointer hover:bg-rose-50 dark:hover:bg-rose-900/30 transition-colors" data-avoid="parabens">Parabens</span></div></div>
+                </div>
+
+                <div id="step8" class="step" data-step="8">
+                    <div class="mb-8"><span class="text-caption font-semibold text-pinkshade-700 dark:text-pinkshade-300 uppercase tracking-wider">Question 8 of 8</span><h2 class="font-serif text-title-lg font-bold text-pinkshade-950 dark:text-pinkshade-200 mt-2">What are your skin goals? <span class="font-normal">(Select up to 3)</span></h2></div>
+                    <div class="grid grid-cols-2 gap-3" role="group" aria-label="Skin goals">
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="glow"><input type="checkbox" name="goals" value="glow" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-sparkles text-champagne-500 text-xl"></i><span class="text-body-sm">Radiant, glass-skin glow</span></label>
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="clear"><input type="checkbox" name="goals" value="clear" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-face-smile text-emerald-500 text-xl"></i><span class="text-body-sm">Clear, blemish-free skin</span></label>
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="hydrated"><input type="checkbox" name="goals" value="hydrated" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-tint text-blue-500 text-xl"></i><span class="text-body-sm">Deeply hydrated, plump skin</span></label>
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="antiage"><input type="checkbox" name="goals" value="antiage" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-arrow-up-right-dots text-purple-500 text-xl"></i><span class="text-body-sm">Reduce fine lines, firm skin</span></label>
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="even"><input type="checkbox" name="goals" value="even" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-palette text-amber-500 text-xl"></i><span class="text-body-sm">Even tone, fade dark spots</span></label>
+                        <label class="quiz-option p-4 rounded-xl border-2 border-pinkshade-200 dark:border-pinkshade-800 cursor-pointer hover:border-pinkshade-400 dark:hover:border-pinkshade-600 flex items-center gap-3" data-value="pores_min"><input type="checkbox" name="goals" value="pores_min" class="w-5 h-5 text-pinkshade-600 rounded border-pinkshade-300 focus:ring-pinkshade-500"><i class="fa-solid fa-filter text-green-500 text-xl"></i><span class="text-body-sm">Minimize pore appearance</span></label>
+                    </div>
+                </div>
+
+                <div class="flex justify-between pt-6 border-t border-pinkshade-100 dark:border-pinkshade-800 mt-8">
+                    <button type="button" id="prevBtn" onclick="prevStep()" class="hidden bg-white/80 dark:bg-gray-900/80 border border-pinkshade-200 dark:border-pinkshade-800 text-pinkshade-800 dark:text-pinkshade-200 font-bold py-3.5 px-8 rounded-xl hover:bg-pinkshade-50 dark:hover:bg-gray-800 transition-colors flex items-center gap-2"><i class="fa-solid fa-arrow-left text-sm"></i><span>Back</span></button>
+                    <div class="flex gap-3">
+                        <button type="button" id="nextBtn" onclick="nextStep()" class="btn-magnetic bg-gradient-to-r from-pinkshade-700 to-pinkshade-950 text-white font-bold py-3.5 px-8 rounded-xl shadow-luxury hover:shadow-glow-rose transition-all duration-300 flex items-center gap-2"><span>Next</span><i class="fa-solid fa-arrow-right text-sm"></i></button>
+                        <button type="submit" id="submitBtn" class="hidden btn-magnetic bg-gradient-to-r from-emerald-600 to-emerald-800 text-white font-bold py-3.5 px-8 rounded-xl shadow-luxury hover:shadow-emerald-500/40 transition-all duration-300 flex items-center gap-2"><span>Get My Routine</span><i class="fa-solid fa-magic text-sm"></i></button>
+                    </div>
+                </div>
+            </form>
+
+            <div id="resultsScreen" class="step hidden text-center py-8">
+                <div class="w-24 h-24 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center shadow-lg animate-scale-in"><i class="fa-solid fa-check text-white text-3xl"></i></div>
+                <h2 class="font-serif text-display-sm font-bold text-pinkshade-950 dark:text-pinkshade-200 mb-3">Your Skin Profile is Ready!</h2>
+                <p class="text-body-lg text-slate-600 dark:text-slate-400 mb-8 max-w-lg mx-auto">Based on your answers, we've curated a personalized routine just for you.</p>
+
+                <div id="profileSummary" class="bg-pinkshade-50 dark:bg-gray-900/50 rounded-2xl p-6 mb-8 text-left"></div>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button onclick="viewRecommendations()" class="btn-magnetic bg-gradient-to-r from-pinkshade-700 to-pinkshade-950 text-white font-bold py-4 px-8 rounded-xl shadow-luxury hover:shadow-glow-rose transition-all duration-300 flex items-center justify-center gap-2"><span>View My Recommendations</span><i class="fa-solid fa-arrow-right text-sm"></i></button>
+                    <button onclick="retakeQuiz()" class="bg-white/80 dark:bg-gray-900/80 border border-pinkshade-200 dark:border-pinkshade-800 text-pinkshade-800 dark:text-pinkshade-200 font-bold py-4 px-8 rounded-xl hover:bg-pinkshade-50 dark:hover:bg-gray-800 transition-colors flex items-center justify-center gap-2"><i class="fa-solid fa-rotate-left text-sm"></i><span>Retake Quiz</span></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function initTheme() {
+            const savedTheme = localStorage.getItem('jhumur_theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+            document.documentElement.classList.toggle('dark', theme === 'dark');
+            document.body.setAttribute('data-theme', theme);
+            updateThemeToggleIcon(theme);
+        }
+        function toggleTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            const theme = isDark ? 'dark' : 'light';
+            document.body.setAttribute('data-theme', theme);
+            localStorage.setItem('jhumur_theme', theme);
+            updateThemeToggleIcon(theme);
+        }
+        function updateThemeToggleIcon(theme) {
+            const toggle = document.getElementById('themeToggle');
+            if (!toggle) return;
+            const moonIcon = toggle.querySelector('.fa-moon');
+            const sunIcon = toggle.querySelector('.fa-sun');
+            if (theme === 'dark') { moonIcon.classList.add('hidden'); sunIcon.classList.remove('hidden'); }
+            else { moonIcon.classList.remove('hidden'); sunIcon.classList.add('hidden'); }
+            toggle.style.display = 'flex';
+        }
+
+        let currentStep = 0;
+        const totalSteps = 8;
+        const answers = {};
+
+        const stepLabels = [
+            'Skin Type',
+            'Primary Concern',
+            'Age Range',
+            'Current Routine',
+            'Budget',
+            'Lifestyle',
+            'Ingredients',
+            'Goals'
+        ];
+
+        document.querySelectorAll('.quiz-option').forEach(option => {
+            option.addEventListener('click', function() {
+                const step = this.closest('.step');
+                const stepNum = parseInt(step.dataset.step);
+                const input = this.querySelector('input');
+                const name = input.name;
+
+                if (input.type === 'radio') {
+                    document.querySelectorAll(`.quiz-option[data-value] input[name="${name}"]`).forEach(inp => {
+                        inp.closest('.quiz-option').classList.remove('selected');
+                        inp.checked = false;
+                    });
+                    this.classList.add('selected');
+                    input.checked = true;
+                    answers[name] = input.value;
+                } else if (input.type === 'checkbox') {
+                    input.checked = !input.checked;
+                    this.classList.toggle('selected', input.checked);
+
+                    if (!answers[name]) answers[name] = [];
+                    if (input.checked) {
+                        answers[name].push(input.value);
+                    } else {
+                        answers[name] = answers[name].filter(v => v !== input.value);
+                    }
+
+                    if (name === 'goals' && answers[name].length > 3) {
+                        const removed = answers[name].shift();
+                        document.querySelector(`.quiz-option[data-value="${removed}"] input`).checked = false;
+                        document.querySelector(`.quiz-option[data-value="${removed}"]`).classList.remove('selected');
+                    }
+                }
+                if (window.haptic) window.haptic('light');
+                updateNavigation();
+            });
+        });
+
+        document.querySelectorAll('[data-avoid]').forEach(tag => {
+            tag.addEventListener('click', function() {
+                this.classList.toggle('selected');
+                const avoid = this.dataset.avoid;
+                if (!answers.avoid) answers.avoid = [];
+                if (this.classList.contains('selected')) {
+                    answers.avoid.push(avoid);
+                } else {
+                    answers.avoid = answers.avoid.filter(v => v !== avoid);
+                }
+            });
+        });
+
+        function startQuiz() {
+            document.getElementById('welcomeScreen').classList.remove('active');
+            document.getElementById('step1').classList.add('active');
+            currentStep = 1;
+            updateProgress();
+            updateNavigation();
+        }
+
+        function showStep(step) {
+            document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+            document.getElementById(`step${step}`).classList.add('active');
+            currentStep = step;
+            updateProgress();
+            updateNavigation();
+        }
+
+        function nextStep() {
+            if (currentStep < totalSteps) {
+                const stepEl = document.getElementById(`step${currentStep}`);
+                const requiredRadios = stepEl.querySelectorAll('input[type="radio"][name]:not([name="lifestyle"]):not([name="goals"]):not([name="avoid"])');
+                let valid = true;
+                const groups = new Set();
+                requiredRadios.forEach(r => groups.add(r.name));
+
+                groups.forEach(name => {
+                    if (!answers[name]) valid = false;
+                });
+
+                if (!valid) {
+                    alert('Please select an option to continue.');
+                    return;
+                }
+
+                showStep(currentStep + 1);
+            }
+        }
+
+        function prevStep() {
+            if (currentStep > 1) {
+                showStep(currentStep - 1);
+            }
+        }
+
+        function updateProgress() {
+            const percent = Math.round((currentStep / totalSteps) * 100);
+            document.getElementById('progressBar').style.width = `${percent}%`;
+            document.getElementById('progressPercent').innerText = `${percent}%`;
+            document.getElementById('stepLabel').innerText = `Step ${currentStep} of ${totalSteps}: ${stepLabels[currentStep - 1]}`;
+        }
+
+        function updateNavigation() {
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const submitBtn = document.getElementById('submitBtn');
+
+            prevBtn.classList.toggle('hidden', currentStep === 1);
+
+            if (currentStep === totalSteps) {
+                nextBtn.classList.add('hidden');
+                submitBtn.classList.remove('hidden');
+            } else {
+                nextBtn.classList.remove('hidden');
+                submitBtn.classList.add('hidden');
+            }
+        }
+
+        document.getElementById('quizForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            if (!answers.goals || answers.goals.length === 0) {
+                alert('Please select at least one skin goal.');
+                return;
+            }
+
+            showResults();
+        });
+
+        function showResults() {
+            document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+            document.getElementById('resultsScreen').classList.add('active');
+            document.getElementById('prevBtn').classList.add('hidden');
+            document.getElementById('nextBtn').classList.add('hidden');
+            document.getElementById('submitBtn').classList.add('hidden');
+            document.getElementById('progressBar').style.width = '100%';
+            document.getElementById('progressPercent').innerText = '100%';
+            document.getElementById('stepLabel').innerText = 'Complete!';
+
+            const profile = {
+                skinType: answers.skinType,
+                primaryConcern: answers.primaryConcern,
+                ageRange: answers.ageRange,
+                routine: answers.routine,
+                budget: answers.budget,
+                lifestyle: answers.lifestyle || [],
+                ingredients: answers.ingredients,
+                avoid: answers.avoid || [],
+                goals: answers.goals
+            };
+
+            const user = JSON.parse(localStorage.getItem('jhumur_logged_user'));
+            if (user) {
+                user.skinProfile = profile;
+                localStorage.setItem('jhumur_logged_user', JSON.stringify(user));
+
+                let usersDb = JSON.parse(localStorage.getItem('jhumur_users_db') || '[]');
+                let idx = usersDb.findIndex(u => u.email === user.email);
+                if (idx !== -1) {
+                    usersDb[idx] = user;
+                    localStorage.setItem('jhumur_users_db', JSON.stringify(usersDb));
+                }
+            }
+            localStorage.setItem('jhumur_skin_profile', JSON.stringify(profile));
+
+            const labels = {
+                skinType: { oily: 'Oily', dry: 'Dry', combination: 'Combination', normal: 'Normal', sensitive: 'Sensitive' },
+                primaryConcern: { acne: 'Acne & Breakouts', aging: 'Fine Lines & Wrinkles', hydration: 'Dehydration & Dullness', pigmentation: 'Dark Spots & Uneven Tone', pores: 'Large Pores & Texture', redness: 'Redness & Sensitivity' },
+                ageRange: { under20: 'Under 20', '20-29': '20-29', '30-39': '30-39', '40-49': '40-49', '50plus': '50+' },
+                routine: { minimal: 'Minimalist (1-2 steps)', basic: 'Basic (3-4 steps)', advanced: 'Advanced (5+ steps)', kbeauty: 'K-Beauty (7-10 steps)' },
+                budget: { budget: '৳1,000 - ৳2,500', mid: '৳2,500 - ৳5,000', premium: '৳5,000 - ৳10,000', luxury: '৳10,000+' },
+                ingredients: { natural: 'Natural / Clean Beauty', clinical: 'Clinical / Science-Backed', kbeauty: 'K-Beauty Innovations', no_pref: 'No Preference' }
+            };
+
+            const lifestyleLabels = {
+                outdoor: 'High sun exposure',
+                ac: 'Air-conditioned environment',
+                pollution: 'High pollution / city living',
+                stress: 'High stress / poor sleep',
+                makeup: 'Wear makeup daily',
+                travel: 'Frequent traveler'
+            };
+
+            const avoidLabels = {
+                fragrance: 'Fragrance',
+                alcohol: 'Alcohol',
+                essential_oils: 'Essential Oils',
+                sulfates: 'Sulfates',
+                parabens: 'Parabens'
+            };
+
+            const goalLabels = {
+                glow: 'Radiant, glass-skin glow',
+                clear: 'Clear, blemish-free skin',
+                hydrated: 'Deeply hydrated, plump skin',
+                antiage: 'Reduce fine lines, firm skin',
+                even: 'Even tone, fade dark spots',
+                pores_min: 'Minimize pore appearance'
+            };
+
+            let summaryHtml = '<div class="space-y-4">';
+            Object.entries(profile).forEach(([key, value]) => {
+                if (!value || (Array.isArray(value) && value.length === 0)) return;
+
+                let displayValue = '';
+                if (Array.isArray(value)) {
+                    if (key === 'lifestyle') displayValue = value.map(v => lifestyleLabels[v] || v).join(', ');
+                    else if (key === 'avoid') displayValue = value.map(v => avoidLabels[v] || v).join(', ');
+                    else if (key === 'goals') displayValue = value.map(v => goalLabels[v] || v).join(', ');
+                    else displayValue = value.join(', ');
+                } else {
+                    displayValue = labels[key]?.[value] || value;
+                }
+
+                const keyLabel = key.charAt(0).toUpperCase() + key.slice(1).replace('_', ' ');
+                summaryHtml += `
+                    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 p-3 bg-white dark:bg-gray-900 rounded-xl border border-pinkshade-100 dark:border-pinkshade-800">
+                        <span class="font-semibold text-slate-700 dark:text-slate-300">${keyLabel}</span>
+                        <span class="text-pinkshade-800 dark:text-pinkshade-300 font-medium">${displayValue}</span>
+                    </div>
+                `;
+            });
+            summaryHtml += '</div>';
+
+            document.getElementById('profileSummary').innerHTML = summaryHtml;
+        }
+
+        function viewRecommendations() {
+            window.location.href = 'index.html';
+        }
+
+        function retakeQuiz() {
+            currentStep = 0;
+            Object.keys(answers).forEach(key => delete answers[key]);
+            document.querySelectorAll('.quiz-option').forEach(o => o.classList.remove('selected'));
+            document.querySelectorAll('.quiz-option input').forEach(i => i.checked = false);
+            document.querySelectorAll('[data-avoid]').forEach(t => t.classList.remove('selected'));
+            document.getElementById('resultsScreen').classList.remove('active');
+            document.getElementById('welcomeScreen').classList.add('active');
+            updateProgress();
+            updateNavigation();
+        }
+
+        initTheme();
+        document.getElementById('themeToggle')?.addEventListener('click', toggleTheme);
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+            if (!localStorage.getItem('jhumur_theme')) initTheme();
+        });
+
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(reg => console.log('[SW] Registered:', reg.scope))
+                    .catch(err => console.log('[SW] Registration failed:', err));
+            });
+        }
+
+        if (window.TouchGestures) window.TouchGestures.init();
+    </script>
+</body>
+</html>

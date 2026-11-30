@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Checkout | Jhumur Hut</title>
+
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#080808" media="(prefers-color-scheme: dark)">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jhumur Hut">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Jhumur Hut">
+    <meta name="format-detection" content="telephone=no">
+
+    <script type="speculationrules">
+    {
+      "prefetch": [
+        { "source": "document", "where": { "and": [
+          { "href_matches": "/index.html*" },
+          { "href_matches": "/account.html*" }
+        ]}}
+      ]
+    }
+    </script>
+
+    <link rel="preload" as="style" href="/design-system.css" fetchpriority="high">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" crossorigin>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/design-system.css" media="print" onload="this.media='all'">
+    <link rel="preload" as="script" href="/shared-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/header-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/accessibility-seo.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/performance.js" fetchpriority="high">
+
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { obsidian: '#080808', onyx: '#121212', 'rose-gold': '#E5B7A1', 'champagne-luxe': '#F3E5D8', 'deep-rose': '#9D2D44', 'neon-rose': '#FF3B6B', silk: '#F9F7F5', pearl: '#FFFFFF' }, fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Plus Jakarta Sans', 'sans-serif'], cursive: ['Great Vibes', 'cursive'] }, fontSize: { 'display-xl': ['clamp(3.5rem, 8vw, 7rem)', { lineHeight: '1.05', letterSpacing: '-0.03em', fontWeight: '700' }], 'display-lg': ['clamp(2.5rem, 6vw, 5rem)', { lineHeight: '1.1', letterSpacing: '-0.02em', fontWeight: '600' }], 'display-md': ['clamp(2rem, 4.5vw, 3.5rem)', { lineHeight: '1.15', letterSpacing: '-0.01em', fontWeight: '600' }], 'display-sm': ['clamp(1.5rem, 3vw, 2.5rem)', { lineHeight: '1.2', letterSpacing: '0', fontWeight: '500' }], 'headline': ['clamp(1.25rem, 2.5vw, 2rem)', { lineHeight: '1.3', letterSpacing: '0', fontWeight: '500' }], 'title-lg': ['clamp(1.125rem, 2vw, 1.5rem)', { lineHeight: '1.4', letterSpacing: '0', fontWeight: '500' }], 'title-md': ['clamp(1rem, 1.5vw, 1.25rem)', { lineHeight: '1.45', letterSpacing: '0', fontWeight: '500' }], 'body-lg': ['clamp(1rem, 1.25vw, 1.125rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }], 'body-md': ['clamp(0.9375rem, 1vw, 1rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }], 'body-sm': ['clamp(0.8125rem, 0.875vw, 0.875rem)', { lineHeight: '1.55', letterSpacing: '0', fontWeight: '400' }], 'caption': ['clamp(0.75rem, 0.75vw, 0.8125rem)', { lineHeight: '1.5', letterSpacing: '0.01em', fontWeight: '400' }], 'micro': ['clamp(0.6875rem, 0.625vw, 0.75rem)', { lineHeight: '1.45', letterSpacing: '0.02em', fontWeight: '500' }], }, boxShadow: { 'float': '0 30px 60px -12px rgba(0, 0, 0, 0.25)', 'glow': '0 0 40px rgba(157, 45, 68, 0.15)', }, backgroundImage: { 'gradient-luxury': 'linear-gradient(135deg, #080808 0%, #121212 50%, #080808 100%)', } } }
+    </script>
+</head>
+<body class="antialiased flex flex-col justify-between min-h-screen bg-obsidian text-silk" data-theme="dark">
+
+    <div class="relative border-b border-white/10">
+        <header class="relative z-30 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="h-14 md:h-16 w-auto flex items-center justify-center group-hover:scale-105 transition-transform duration-400 flex-shrink-0">
+                    <img src="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png" alt="Jhumur Hut Official Logo" class="h-full w-auto object-contain drop-shadow-sm transition-transform duration-400 group-hover:rotate-3">
+                </div>
+                <div>
+                    <span class="font-cursive text-4xl md:text-5xl font-normal text-rose-gold block leading-none drop-shadow-sm tracking-wide animate-fade-up">Jhumur Hut</span>
+                    <span class="text-[10px] tracking-widest uppercase font-semibold text-silk/50 block mt-1 animate-fade-up delay-1">Ladies Beauty & Skincare Paradise</span>
+                </div>
+            </a>
+            <div id="accountMenuWrapper" class="relative group/acc flex items-center"></div>
+        </header>
+    </div>
+
+    <main class="max-w-6xl w-full mx-auto px-4 py-12 my-auto flex-1">
+        <div class="animate-reveal">
+            <h1 class="font-serif text-display-sm font-bold text-silk mb-2 text-center">Checkout</h1>
+            <p class="text-body-sm text-silk/60 text-center mb-8">Complete your beauty order</p>
+        </div>
+
+        <!-- PROGRESS INDICATOR -->
+        <div class="glass-luxe rounded-2xl p-4 mb-8 border border-white/10 shadow-float animate-reveal delay-1">
+            <div class="flex items-center justify-center gap-2 md:gap-8" role="list" aria-label="Checkout progress">
+                <div class="progress-step active flex flex-col items-center" id="step1Indicator" data-step="1">
+                    <div class="step-circle w-10 h-10 rounded-full border-2 border-white/20 flex items-center justify-center text-silk/60 font-bold text-sm z-10 transition-all duration-300"><i class="fa-solid fa-user"></i></div>
+                    <span class="text-caption font-semibold text-silk/60 mt-2">Contact</span>
+                </div>
+                <div class="progress-step flex flex-col items-center" id="step2Indicator" data-step="2">
+                    <div class="step-circle w-10 h-10 rounded-full border-2 border-white/20 flex items-center justify-center text-silk/60 font-bold text-sm z-10 transition-all duration-300"><i class="fa-solid fa-location-dot"></i></div>
+                    <span class="text-caption font-semibold text-silk/40 mt-2">Shipping</span>
+                </div>
+                <div class="progress-step flex flex-col items-center" id="step3Indicator" data-step="3">
+                    <div class="step-circle w-10 h-10 rounded-full border-2 border-white/20 flex items-center justify-center text-silk/60 font-bold text-sm z-10 transition-all duration-300"><i class="fa-solid fa-credit-card"></i></div>
+                    <span class="text-caption font-semibold text-silk/40 mt-2">Payment</span>
+                </div>
+                <div class="progress-step flex flex-col items-center" id="step4Indicator" data-step="4">
+                    <div class="step-circle w-10 h-10 rounded-full border-2 border-white/20 flex items-center justify-center text-silk/60 font-bold text-sm z-10 transition-all duration-300"><i class="fa-solid fa-eye"></i></div>
+                    <span class="text-caption font-semibold text-silk/40 mt-2">Review</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- FORM SECTION -->
+            <div class="lg:col-span-2 space-y-6">
+                <div class="glass-luxe rounded-3xl p-6 md:p-8 border border-white/10 shadow-float space-y-6 animate-reveal delay-2">
+                    <form id="checkoutForm" class="space-y-6">
+                        <!-- STEP 1: CONTACT INFO -->
+                        <div id="step1" class="step-panel active space-y-6" role="tabpanel" aria-labelledby="step1Indicator">
+                            <h2 class="font-serif text-title-lg font-bold text-silk flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-gradient-to-tr from-deep-rose to-rose-gold text-obsidian flex items-center justify-center text-caption font-bold">1</span>Contact Information</h2>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block font-semibold text-silk mb-1.5">Email Address *</label>
+                                    <input type="email" id="checkoutEmail" required autocomplete="email" class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30" placeholder="you@example.com">
+                                </div>
+                                <div>
+                                    <label class="block font-semibold text-silk mb-1.5">Phone Number *</label>
+                                    <input type="tel" id="checkoutPhone" required autocomplete="tel" class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30" placeholder="017XXXXXXXX">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block font-semibold text-silk mb-1.5">First Name *</label>
+                                    <input type="text" id="checkoutFirstName" required autocomplete="given-name" class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30" placeholder="First Name">
+                                </div>
+                                <div>
+                                    <label class="block font-semibold text-silk mb-1.5">Last Name *</label>
+                                    <input type="text" id="checkoutLastName" required autocomplete="family-name" class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30" placeholder="Last Name">
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" id="checkoutMarketing" class="w-5 h-5 text-rose-gold border-white/20 rounded focus:ring-rose-gold/50 bg-onyx/50">
+                                <label for="checkoutMarketing" class="text-body-sm text-silk/60">Subscribe to newsletter for beauty tips & exclusive offers</label>
+                            </div>
+                            <div class="flex justify-end pt-4 border-t border-white/10">
+                                <button type="button" onclick="nextStep(2)" class="btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-400 text-body-sm flex items-center gap-2">
+                                    <span>Continue to Shipping</span>
+                                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 2: SHIPPING -->
+                        <div id="step2" class="step-panel hidden space-y-6" role="tabpanel" aria-labelledby="step2Indicator">
+                            <h2 class="font-serif text-title-lg font-bold text-silk flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-gradient-to-tr from-deep-rose to-rose-gold text-obsidian flex items-center justify-center text-caption font-bold">2</span>Shipping Address</h2>
+                            <div>
+                                <label class="block font-semibold text-silk mb-1.5">Address Line 1 *</label>
+                                <input type="text" id="checkoutAddress1" required autocomplete="street-address" class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30" placeholder="House, Road, Block">
+                            </div>
+                            <div>
+                                <label class="block font-semibold text-silk mb-1.5">Address Line 2</label>
+                                <input type="text" id="checkoutAddress2" autocomplete="address-line2" class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30" placeholder="Apartment, Floor (Optional)">
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                <div>
+                                    <label class="block font-semibold text-silk mb-1.5">City *</label>
+                                    <select id="checkoutCity" required class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk">
+                                        <option value="">Select City</option>
+                                        <option value="Dhaka">Dhaka</option>
+                                        <option value="Chittagong">Chittagong</option>
+                                        <option value="Khulna">Khulna</option>
+                                        <option value="Rajshahi">Rajshahi</option>
+                                        <option value="Sylhet">Sylhet</option>
+                                        <option value="Barisal">Barisal</option>
+                                        <option value="Rangpur">Rangpur</option>
+                                        <option value="Mymensingh">Mymensingh</option>
+                                        <option value="Other">Other District</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block font-semibold text-silk mb-1.5">Postal Code *</label>
+                                    <input type="text" id="checkoutPostal" required autocomplete="postal-code" class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30" placeholder="1212">
+                                </div>
+                                <div>
+                                    <label class="block font-semibold text-silk mb-1.5">Country *</label>
+                                    <select id="checkoutCountry" required class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk">
+                                        <option value="BD" selected>Bangladesh</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="glass-luxe rounded-2xl p-4 border border-white/10">
+                                <p class="font-semibold text-silk mb-2 flex items-center gap-2"><i class="fa-solid fa-truck-fast text-rose-gold"></i> Delivery Information</p>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-body-sm text-silk/60">
+                                    <div><span class="font-medium text-silk">Dhaka Metro:</span> 1-2 business days (৳60)</div>
+                                    <div><span class="font-medium text-silk">Other Cities:</span> 2-4 business days (৳120)</div>
+                                    <div><span class="font-medium text-silk">Free Shipping:</span> Orders over ৳2,500</div>
+                                    <div><span class="font-medium text-silk">Cash on Delivery:</span> Available everywhere</div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between pt-4 border-t border-white/10">
+                                <button type="button" onclick="prevStep(1)" class="glass-luxe hover:bg-white/10 text-silk py-3.5 px-8 rounded-2xl border border-white/10 shadow-float flex items-center gap-2 transition-all duration-300 font-bold text-body-sm">
+                                    <i class="fa-solid fa-arrow-left text-sm"></i>
+                                    <span>Back</span>
+                                </button>
+                                <button type="button" onclick="nextStep(3)" class="btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-400 text-body-sm flex items-center gap-2">
+                                    <span>Continue to Payment</span>
+                                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 3: PAYMENT -->
+                        <div id="step3" class="step-panel hidden space-y-6" role="tabpanel" aria-labelledby="step3Indicator">
+                            <h2 class="font-serif text-title-lg font-bold text-silk flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-gradient-to-tr from-deep-rose to-rose-gold text-obsidian flex items-center justify-center text-caption font-bold">3</span>Payment Method</h2>
+                            <div class="space-y-3" role="radiogroup" aria-label="Payment methods">
+                                <label class="payment-option glass-luxe p-4 rounded-2xl flex items-center gap-4 cursor-pointer hover:bg-white/10 transition-colors border border-white/10">
+                                    <input type="radio" name="paymentMethod" value="COD" checked class="w-5 h-5 text-rose-gold border-white/20 focus:ring-rose-gold/50">
+                                    <div class="flex-1">
+                                        <div class="flex items-center gap-3">
+                                            <i class="fa-solid fa-money-bill-wave text-2xl text-rose-gold"></i>
+                                            <div>
+                                                <p class="font-semibold text-silk">Cash on Delivery</p>
+                                                <p class="text-body-sm text-silk/50">Pay when your order arrives</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span class="text-body-sm font-bold text-rose-gold">No extra fee</span>
+                                </label>
+                                <label class="payment-option glass-luxe p-4 rounded-2xl flex items-center gap-4 cursor-pointer hover:bg-white/10 transition-colors border border-white/10">
+                                    <input type="radio" name="paymentMethod" value="bKash" class="w-5 h-5 text-rose-gold border-white/20 focus:ring-rose-gold/50">
+                                    <div class="flex-1">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pink-500 to-rose-500 flex items-center justify-center">
+                                                <i class="fa-solid fa-phone text-white text-sm"></i>
+                                            </div>
+                                            <div>
+                                                <p class="font-semibold text-silk">bKash</p>
+                                                <p class="text-body-sm text-silk/50">Pay with bKash mobile banking</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span class="text-body-sm font-bold text-pink-500">Secure</span>
+                                </label>
+                                <label class="payment-option glass-luxe p-4 rounded-2xl flex items-center gap-4 cursor-pointer hover:bg-white/10 transition-colors border border-white/10">
+                                    <input type="radio" name="paymentMethod" value="Nagad" class="w-5 h-5 text-rose-gold border-white/20 focus:ring-rose-gold/50">
+                                    <div class="flex-1">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-500 to-amber-500 flex items-center justify-center">
+                                                <i class="fa-solid fa-mobile-screen-button text-white text-sm"></i>
+                                            </div>
+                                            <div>
+                                                <p class="font-semibold text-silk">Nagad</p>
+                                                <p class="text-body-sm text-silk/50">Pay with Nagad digital wallet</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span class="text-body-sm font-bold text-orange-500">Instant</span>
+                                </label>
+                                <label class="payment-option glass-luxe p-4 rounded-2xl flex items-center gap-4 cursor-pointer hover:bg-white/10 transition-colors border border-white/10">
+                                    <input type="radio" name="paymentMethod" value="Rocket" class="w-5 h-5 text-rose-gold border-white/20 focus:ring-rose-gold/50">
+                                    <div class="flex-1">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+                                                <i class="fa-solid fa-rocket text-white text-sm"></i>
+                                            </div>
+                                            <div>
+                                                <p class="font-semibold text-silk">Rocket</p>
+                                                <p class="text-body-sm text-silk/50">Pay with Rocket mobile banking</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span class="text-body-sm font-bold text-purple-500">Fast</span>
+                                </label>
+                            </div>
+                            <div class="glass-luxe rounded-2xl p-4 border border-white/10">
+                                <p class="font-semibold text-silk mb-2 flex items-center gap-2"><i class="fa-solid fa-shield-halved text-emerald-500"></i> Secure Payment Guarantee</p>
+                                <p class="text-body-sm text-silk/50">All transactions are encrypted and secure. We never store your payment details.</p>
+                            </div>
+                            <div class="flex justify-between pt-4 border-t border-white/10">
+                                <button type="button" onclick="prevStep(2)" class="glass-luxe hover:bg-white/10 text-silk py-3.5 px-8 rounded-2xl border border-white/10 shadow-float flex items-center gap-2 transition-all duration-300 font-bold text-body-sm">
+                                    <i class="fa-solid fa-arrow-left text-sm"></i>
+                                    <span>Back</span>
+                                </button>
+                                <button type="button" onclick="nextStep(4)" class="btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-400 text-body-sm flex items-center gap-2">
+                                    <span>Continue to Review</span>
+                                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 4: REVIEW -->
+                        <div id="step4" class="step-panel hidden space-y-6" role="tabpanel" aria-labelledby="step4Indicator">
+                            <h2 class="font-serif text-title-lg font-bold text-silk flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-gradient-to-tr from-deep-rose to-rose-gold text-obsidian flex items-center justify-center text-caption font-bold">4</span>Review Your Order</h2>
+                            <div class="space-y-6">
+                                <div class="glass-luxe border border-white/10 rounded-2xl p-4">
+                                    <h3 class="font-semibold text-silk mb-3 flex items-center gap-2"><i class="fa-solid fa-user text-rose-gold"></i> Contact</h3>
+                                    <div id="reviewContact" class="text-body-sm text-silk/60 space-y-1"></div>
+                                </div>
+                                <div class="glass-luxe border border-white/10 rounded-2xl p-4">
+                                    <h3 class="font-semibold text-silk mb-3 flex items-center gap-2"><i class="fa-solid fa-location-dot text-rose-gold"></i> Shipping Address</h3>
+                                    <div id="reviewShipping" class="text-body-sm text-silk/60 space-y-1"></div>
+                                </div>
+                                <div class="glass-luxe border border-white/10 rounded-2xl p-4">
+                                    <h3 class="font-semibold text-silk mb-3 flex items-center gap-2"><i class="fa-solid fa-credit-card text-rose-gold"></i> Payment</h3>
+                                    <div id="reviewPayment" class="text-body-sm text-silk/60"></div>
+                                </div>
+                                <div class="glass-luxe border border-white/10 rounded-2xl p-4">
+                                    <h3 class="font-semibold text-silk mb-3 flex items-center gap-2"><i class="fa-solid fa-bag-shopping text-rose-gold"></i> Order Items</h3>
+                                    <div id="reviewItems" class="space-y-3"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <input type="checkbox" id="checkoutTerms" required class="mt-1 w-5 h-5 text-rose-gold border-white/20 rounded focus:ring-rose-gold/50 bg-onyx/50">
+                                <label for="checkoutTerms" class="text-body-sm text-silk/60">I agree to the <a href="#" class="text-rose-gold hover:underline hover:text-neon-rose transition-colors">Terms & Conditions</a> and <a href="#" class="text-rose-gold hover:underline hover:text-neon-rose transition-colors">Privacy Policy</a> *</label>
+                            </div>
+                            <div class="flex justify-between pt-4 border-t border-white/10">
+                                <button type="button" onclick="prevStep(3)" class="glass-luxe hover:bg-white/10 text-silk py-3.5 px-8 rounded-2xl border border-white/10 shadow-float flex items-center gap-2 transition-all duration-300 font-bold text-body-sm">
+                                    <i class="fa-solid fa-arrow-left text-sm"></i>
+                                    <span>Back</span>
+                                </button>
+                                <button type="submit" id="placeOrderBtn" class="btn-impact bg-gradient-to-r from-deep-rose via-rose-gold to-neon-rose text-obsidian shadow-float hover:shadow-glow transition-all duration-400 text-body-sm flex items-center gap-2">
+                                    <span>Place Order</span>
+                                    <i class="fa-solid fa-lock text-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ORDER SUMMARY SIDEBAR -->
+            <div class="lg:col-span-1">
+                <div class="sticky top-24 glass-luxe rounded-3xl shadow-float border border-white/10 p-6 animate-reveal delay-3">
+                    <h3 class="font-serif text-title-md font-bold text-silk mb-4">Order Summary</h3>
+                    <div id="summaryItems" class="space-y-3 mb-4 max-h-60 overflow-y-auto pr-2"></div>
+                    <div class="border-t border-white/10 pt-4 space-y-3">
+                        <div class="flex justify-between text-body-sm text-silk/60"><span>Subtotal</span><span id="summarySubtotal" class="font-medium text-silk">৳ 0</span></div>
+                        <div class="flex justify-between text-body-sm text-silk/60"><span>Shipping</span><span id="summaryShipping" class="font-medium text-silk">৳ 60</span></div>
+                        <div class="flex justify-between text-body-sm text-silk/60"><span>Gift Wrapping</span><span id="summaryGiftWrap" class="font-medium text-silk">৳ 0</span></div>
+                        <div class="flex justify-between font-bold text-silk text-body-lg pt-2 border-t border-white/10"><span>Total</span><span id="summaryTotal" class="text-rose-gold">৳ 0</span></div>
+                    </div>
+                    <div class="mt-4 p-3 glass-luxe border border-white/10 rounded-2xl">
+                        <p class="text-body-sm text-silk flex items-center gap-2"><i class="fa-solid fa-gift text-rose-gold"></i><span id="loyaltyEarned">Earn ~50 loyalty points</span></p>
+                    </div>
+                    <div class="mt-4 p-3 glass-luxe border border-white/10 rounded-2xl">
+                        <p class="text-body-sm text-silk/60 flex items-center gap-2"><i class="fa-solid fa-shield-halved text-emerald-500"></i> Secure checkout • 100% Authentic • Easy returns</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SUCCESS MODAL -->
+    <div id="successModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-obsidian/80 backdrop-blur-md hidden">
+        <div class="glass-luxe rounded-3xl max-w-md w-full p-8 shadow-float border border-white/10 text-center space-y-5 relative">
+            <div class="w-16 h-16 bg-gradient-to-br from-emerald-500/20 to-emerald-600/20 text-emerald-400 rounded-full flex items-center justify-center mx-auto text-2xl shadow-inner">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div>
+                <h3 class="font-serif text-2xl font-bold text-silk">Thank You! ✨</h3>
+                <p class="text-body-sm text-rose-gold font-semibold mt-1">Order Confirmed Successfully</p>
+            </div>
+            <div id="successOrderInfo" class="glass-luxe p-4 rounded-2xl text-body-sm text-silk/60 border border-white/10 text-left space-y-1"></div>
+            <p class="text-caption text-silk/40">Confirmation email sent to your email address!</p>
+            <button onclick="window.location.href='index.html'" class="w-full btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-400 flex items-center justify-center gap-2">
+                <span>Continue Shopping</span>
+                <i class="fa-solid fa-arrow-right text-sm"></i>
+            </button>
+        </div>
+    </div>
+
+    <footer class="bg-onyx text-silk/60 py-8 text-center text-body-sm border-t border-white/10">
+        <p class="font-cursive text-3xl text-rose-gold mb-1">Jhumur Hut</p>
+        <p class="text-silk/40 mb-2">Dhaka, Bangladesh | Authentic Ladies Beauty & Skincare Paradise</p>
+        <p class="text-silk/30 text-caption">© 2026 Jhumur Hut. All rights reserved.</p>
+    </footer>
+
+    <script src="/shared-utils.js"></script>
+    <script src="/header-utils.js"></script>
+    <script>
+    // Use shared utilities - initTheme, toggleTheme, updateThemeToggleIcon available via window.*
+    // getUsersDb, saveUsersDb, setLoggedUser, getLoggedUser available via window.*
+    // getCart, getProducts, calculateDeliveryFee, generateOrderId, getDhakaDateTime, getOrders, saveOrders, saveProducts, clearCart available via window.*
+
+    let currentStep = 1;
+    let cart = getCart();
+    let loggedUser = getLoggedUser();
+
+    // Pre-fill if logged in
+    if (loggedUser) {
+        document.getElementById('checkoutEmail').value = loggedUser.email || '';
+        document.getElementById('checkoutPhone').value = loggedUser.phone || '';
+        const nameParts = (loggedUser.name || '').split(' ');
+        document.getElementById('checkoutFirstName').value = nameParts[0] || '';
+        document.getElementById('checkoutLastName').value = nameParts.slice(1).join(' ') || '';
+        document.getElementById('checkoutAddress1').value = loggedUser.address || '';
+    }
+
+    // Step Navigation
+    function showStep(step) {
+        document.querySelectorAll('.step-panel').forEach(p => p.classList.add('hidden'));
+        document.querySelectorAll('.progress-step').forEach(s => s.classList.remove('active', 'completed'));
+        document.getElementById(`step${step}`).classList.remove('hidden');
+        document.getElementById(`step${step}Indicator`).classList.add('active');
+        for (let i = 1; i < step; i++) {
+            document.getElementById(`step${i}Indicator`).classList.add('completed');
+        }
+        currentStep = step;
+        updateReviewStep();
+    }
+
+    function nextStep(step) {
+        if (!validateStep(currentStep)) return;
+        showStep(step);
+    }
+
+    function prevStep(step) {
+        showStep(step);
+    }
+
+    function validateStep(step) {
+        const panel = document.getElementById(`step${step}`);
+        const inputs = panel.querySelectorAll('input[required], select[required]');
+        let valid = true;
+        inputs.forEach(input => {
+            if (!input.value.trim()) {
+                input.classList.add('border-neon-rose', 'focus:ring-neon-rose/50');
+                input.classList.remove('border-white/10', 'focus:ring-rose-gold/50', 'focus:border-rose-gold');
+                valid = false;
+            } else {
+                input.classList.remove('border-neon-rose', 'focus:ring-neon-rose/50');
+                input.classList.add('border-white/10', 'focus:ring-rose-gold/50', 'focus:border-rose-gold');
+            }
+        });
+        if (!valid) {
+            const firstInvalid = panel.querySelector('input[required]:invalid, select[required]:invalid');
+            if (firstInvalid) firstInvalid.focus();
+        }
+        return valid;
+    }
+
+    function updateReviewStep() {
+        const email = document.getElementById('checkoutEmail').value;
+        const phone = document.getElementById('checkoutPhone').value;
+        const firstName = document.getElementById('checkoutFirstName').value;
+        const lastName = document.getElementById('checkoutLastName').value;
+        document.getElementById('reviewContact').innerHTML = `<p>${firstName} ${lastName}</p><p>${email}</p><p>${phone}</p>`;
+
+        const addr1 = document.getElementById('checkoutAddress1').value;
+        const addr2 = document.getElementById('checkoutAddress2').value;
+        const city = document.getElementById('checkoutCity').value;
+        const postal = document.getElementById('checkoutPostal').value;
+        const country = document.getElementById('checkoutCountry').value;
+        document.getElementById('reviewShipping').innerHTML = `<p>${addr1}${addr2 ? ', ' + addr2 : ''}</p><p>${city} ${postal}, ${country === 'BD' ? 'Bangladesh' : country}</p>`;
+
+        const payment = document.querySelector('input[name="paymentMethod"]:checked').value;
+        const paymentLabels = { 'COD': 'Cash on Delivery', 'bKash': 'bKash Mobile Banking', 'Nagad': 'Nagad Digital Wallet', 'Rocket': 'Rocket Mobile Banking' };
+        document.getElementById('reviewPayment').innerHTML = paymentLabels[payment] || payment;
+
+        renderSummary();
+    }
+
+    function renderSummary() {
+        cart = getCart();
+        const subtotal = cart.reduce((sum, item) => sum + parseFloat(item.price) * (item.quantity || 1), 0);
+        const shipping = calculateDeliveryFee(subtotal, document.getElementById('checkoutCity').value);
+        const giftWrap = document.getElementById('giftWrap')?.checked ? 200 : 0;
+        const total = subtotal + shipping + giftWrap;
+
+        document.getElementById('summaryItems').innerHTML = cart.map(item => `<div class="flex gap-3 p-2 glass-luxe rounded-2xl border border-white/10"><img src="${item.image}" alt="${item.name}" class="w-14 h-14 object-cover rounded-xl"><div class="flex-1"><p class="font-semibold text-silk text-body-sm">${item.name}</p><p class="text-body-sm text-silk/50">Qty: ${item.quantity || 1}</p><p class="text-rose-gold font-bold text-body-sm">৳ ${(item.price * (item.quantity || 1)).toLocaleString()}</p></div></div>`).join('');
+
+        document.getElementById('summarySubtotal').innerText = `৳ ${subtotal.toLocaleString()}`;
+        document.getElementById('summaryShipping').innerText = shipping === 0 ? 'Free' : `৳ ${shipping.toLocaleString()}`;
+        document.getElementById('summaryGiftWrap').innerText = giftWrap === 0 ? 'Not added' : `৳ ${giftWrap.toLocaleString()}`;
+        document.getElementById('summaryTotal').innerText = `৳ ${total.toLocaleString()}`;
+        document.getElementById('loyaltyEarned').innerHTML = `<i class="fa-solid fa-gift text-rose-gold"></i> Earn ~${Math.round(total / 50)} loyalty points`;
+    }
+
+    // Form Submit
+    document.getElementById('checkoutForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const btn = document.getElementById('placeOrderBtn');
+        btn.disabled = true;
+        btn.innerHTML = '<span>Processing...</span><i class="fa-solid fa-spinner fa-spin text-sm"></i>';
+
+        try {
+            await new Promise(r => setTimeout(r, 1500));
+
+            cart = getCart();
+            if (cart.length === 0) {
+                btn.disabled = false;
+                btn.innerHTML = '<span>Place Order</span><i class="fa-solid fa-lock text-sm"></i>';
+                return showToast('Your bag is empty!', 'error');
+            }
+
+            const subtotal = cart.reduce((sum, item) => sum + parseFloat(item.price) * (item.quantity || 1), 0);
+            const city = document.getElementById('checkoutCity').value;
+            const shipping = calculateDeliveryFee(subtotal, city);
+            const giftWrap = document.getElementById('giftWrap')?.checked ? 200 : 0;
+            const total = subtotal + shipping + giftWrap;
+
+            const orderData = {
+                orderId: generateOrderId(),
+                dateTime: getDhakaDateTime(),
+                customerName: `${document.getElementById('checkoutFirstName').value} ${document.getElementById('checkoutLastName').value}`,
+                customerEmail: document.getElementById('checkoutEmail').value,
+                phone: document.getElementById('checkoutPhone').value,
+                address: `${document.getElementById('checkoutAddress1').value}${document.getElementById('checkoutAddress2').value ? ', ' + document.getElementById('checkoutAddress2').value : ''}`,
+                city: city,
+                payMethod: document.querySelector('input[name="paymentMethod"]:checked').value,
+                items: cart,
+                grandTotal: total,
+                status: 'PROCESSING'
+            };
+
+            let orders = getOrders();
+            orders.unshift(orderData);
+            saveOrders(orders);
+
+            let products = getProducts();
+            cart.forEach(cartItem => {
+                let p = products.find(prod => prod.id === cartItem.id);
+                if (p && p.stock > 0) p.stock -= (cartItem.quantity || 1);
+            });
+            saveProducts(products);
+
+            clearCart();
+
+            document.getElementById('successOrderInfo').innerHTML = `<p><b>Order ID:</b> ${orderData.orderId}</p><p><b>Email:</b> ${orderData.customerEmail}</p><p><b>Total:</b> ৳ ${total.toLocaleString()}</p>`;
+            openModal('successModal');
+
+            // Track purchase
+            if (window.trackPurchase) window.trackPurchase(orderData);
+
+        } catch (error) {
+            console.error('Checkout error:', error);
+            showToast('Something went wrong. Please try again.', 'error');
+            btn.disabled = false;
+            btn.innerHTML = '<span>Place Order</span><i class="fa-solid fa-lock text-sm"></i>';
+        }
+    });
+
+    // Initialize
+    initTheme();
+    renderHeaderAccountSystem();
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js')
+                .then(reg => console.log('[SW] Registered:', reg.scope))
+                .catch(err => console.log('[SW] Registration failed:', err));
+        });
+    }
+    if (window.TouchGestures) window.TouchGestures.init();
+
+    // Initial render
+    renderSummary();
+
+    // Initialize Performance & Launch Engine
+    if (window.PerformanceLaunch) {
+        window.PerformanceLaunch.init();
+    }
+
+    // Scroll reveal animations
+    document.addEventListener('DOMContentLoaded', () => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal, .animate-reveal').forEach(el => observer.observe(el));
+    });
+    </script>
+</body>
+</html>

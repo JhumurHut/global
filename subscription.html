@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Subscription Management | Jhumur Hut</title>
+
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#080808" media="(prefers-color-scheme: dark)">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jhumur Hut Subscriptions">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Jhumur Hut Subscriptions">
+    <meta name="format-detection" content="telephone=no">
+
+    <link rel="preload" as="style" href="/design-system.css" fetchpriority="high">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" crossorigin>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/design-system.css" media="print" onload="this.media='all'">
+    <link rel="preload" as="script" href="/shared-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/header-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/accessibility-seo.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/performance.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/loyalty-engine.js" fetchpriority="high">
+
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { obsidian: '#080808', onyx: '#121212', 'rose-gold': '#E5B7A1', 'champagne-luxe': '#F3E5D8', 'deep-rose': '#9D2D44', 'neon-rose': '#FF3B6B', silk: '#F9F7F5', pearl: '#FFFFFF' }, fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Plus Jakarta Sans', 'sans-serif'], cursive: ['Great Vibes', 'cursive'] }, fontSize: { 'display-xl': ['clamp(3.5rem, 8vw, 7rem)', { lineHeight: '1.05', letterSpacing: '-0.03em', fontWeight: '700' }], 'display-lg': ['clamp(2.5rem, 6vw, 5rem)', { lineHeight: '1.1', letterSpacing: '-0.02em', fontWeight: '600' }], 'display-md': ['clamp(2rem, 4.5vw, 3.5rem)', { lineHeight: '1.15', letterSpacing: '-0.01em', fontWeight: '600' }], 'display-sm': ['clamp(1.5rem, 3vw, 2.5rem)', { lineHeight: '1.2', letterSpacing: '0', fontWeight: '500' }], 'headline': ['clamp(1.25rem, 2.5vw, 2rem)', { lineHeight: '1.3', letterSpacing: '0', fontWeight: '500' }], 'title-lg': ['clamp(1.125rem, 2vw, 1.5rem)', { lineHeight: '1.4', letterSpacing: '0', fontWeight: '500' }], 'title-md': ['clamp(1rem, 1.5vw, 1.25rem)', { lineHeight: '1.45', letterSpacing: '0', fontWeight: '500' }], 'body-lg': ['clamp(1rem, 1.25vw, 1.125rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }], 'body-md': ['clamp(0.9375rem, 1vw, 1rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }], 'body-sm': ['clamp(0.8125rem, 0.875vw, 0.875rem)', { lineHeight: '1.55', letterSpacing: '0', fontWeight: '400' }], 'caption': ['clamp(0.75rem, 0.75vw, 0.8125rem)', { lineHeight: '1.5', letterSpacing: '0.01em', fontWeight: '400' }], 'micro': ['clamp(0.6875rem, 0.625vw, 0.75rem)', { lineHeight: '1.45', letterSpacing: '0.02em', fontWeight: '500' }], }, boxShadow: { 'float': '0 30px 60px -12px rgba(0, 0, 0, 0.25)', 'glow': '0 0 40px rgba(157, 45, 68, 0.15)', }, backgroundImage: { 'gradient-luxury': 'linear-gradient(135deg, #080808 0%, #121212 50%, #080808 100%)', } } }
+    </script>
+</head>
+<body class="antialiased flex flex-col justify-between min-h-screen bg-obsidian text-silk" data-theme="dark">
+
+    <div class="relative border-b border-white/10">
+        <header class="relative z-30 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between gap-4">
+            <a href="account.html" class="flex items-center gap-3 group">
+                <div class="h-14 md:h-16 w-auto flex items-center justify-center group-hover:scale-105 transition-transform duration-400 flex-shrink-0">
+                    <img src="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png" alt="Jhumur Hut Official Logo" class="h-full w-auto object-contain drop-shadow-sm transition-transform duration-400 group-hover:rotate-3">
+                </div>
+                <div>
+                    <span class="font-cursive text-4xl md:text-5xl font-normal text-rose-gold block leading-none drop-shadow-sm tracking-wide animate-fade-up">Jhumur Hut</span>
+                    <span class="text-[10px] tracking-widest uppercase font-semibold text-silk/50 block mt-1 animate-fade-up delay-1">Ladies Beauty & Skincare Paradise</span>
+                </div>
+            </a>
+            <a href="account.html" class="p-3 glass-luxe rounded-full shadow-float hover:scale-105 transition-all duration-300 flex items-center justify-center text-silk/90 hover:text-rose-gold">
+                <i class="fa-solid fa-arrow-left text-base"></i>
+            </a>
+        </header>
+    </div>
+
+    <main class="max-w-4xl mx-auto w-full px-4 py-8 md:py-12 flex-1">
+        <div class="mb-8 animate-reveal">
+            <h1 class="font-serif text-display-sm font-bold text-silk mb-2">Subscription Manager</h1>
+            <p class="text-body-md text-silk/60">Manage your auto-replenishment subscriptions with full flexibility</p>
+        </div>
+
+        <!-- Subscription Perks -->
+        <div class="glass-luxe rounded-3xl p-6 mb-8 border border-white/10 animate-reveal delay-1">
+            <h3 class="font-serif text-title-lg font-bold text-silk mb-4 flex items-center gap-2">
+                <i class="fa-solid fa-crown text-rose-gold"></i>
+                Subscriber Perks
+            </h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="flex items-center gap-3 p-4 glass-luxe rounded-xl border border-white/10">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-rose-gold to-deep-rose flex items-center justify-center">
+                        <i class="fa-solid fa-percent text-obsidian"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-silk">15% Off</p>
+                        <p class="text-caption text-silk/50">On every subscription order</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 p-4 glass-luxe rounded-xl border border-white/10">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center">
+                        <i class="fa-solid fa-truck-fast text-obsidian"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-silk">Free Shipping</p>
+                        <p class="text-caption text-silk/50">On all subscription orders</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 p-4 glass-luxe rounded-xl border border-white/10">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-neon-rose to-deep-rose flex items-center justify-center">
+                        <i class="fa-solid fa-gift text-obsidian"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-silk">Exclusive Samples</p>
+                        <p class="text-caption text-silk/50">Free with every delivery</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 p-4 glass-luxe rounded-xl border border-white/10">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <i class="fa-solid fa-calendar-check text-obsidian"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-silk">Flexible Schedule</p>
+                        <p class="text-caption text-silk/50">30, 45, 60, or 90 days</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Active Subscriptions -->
+        <div class="space-y-4 animate-reveal delay-2">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="font-serif text-display-sm font-bold text-silk">Your Subscriptions</h2>
+                <button onclick="openAddSubscriptionModal()" class="btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-400 text-body-sm flex items-center gap-2 px-5 py-2.5 rounded-2xl">
+                    <i class="fa-solid fa-plus text-sm"></i>
+                    <span>Add Subscription</span>
+                </button>
+            </div>
+
+            <div id="subscriptionsContainer" class="space-y-4">
+                <!-- Rendered via JS -->
+            </div>
+
+            <!-- No subscriptions state -->
+            <div id="emptySubscriptions" class="hidden text-center py-16 glass-luxe rounded-3xl border border-white/10">
+                <i class="fa-solid fa-box-open text-4xl text-rose-gold/50 mb-4"></i>
+                <p class="font-bold text-body-lg text-silk mb-2">No active subscriptions</p>
+                <p class="text-body-md text-silk/60 mb-6 max-w-sm mx-auto">Set up auto-replenishment for your favorite products and save 15% on every order</p>
+                <button onclick="openAddSubscriptionModal()" class="inline-block btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-400 text-body-sm px-6 py-3 rounded-2xl">Create Your First Subscription</button>
+            </div>
+        </div>
+
+        <!-- Subscription History -->
+        <div class="mt-12 animate-reveal delay-3">
+            <h3 class="font-serif text-display-sm font-bold text-silk mb-4">Subscription History</h3>
+            <div id="subscriptionHistory" class="space-y-4">
+                <!-- Rendered via JS -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-onyx text-silk/60 py-8 text-center text-body-sm border-t border-white/10">
+        <p class="font-cursive text-3xl text-rose-gold mb-1">Jhumur Hut</p>
+        <p class="text-silk/40 mb-2">Dhaka, Bangladesh | Authentic Ladies Beauty & Skincare Paradise</p>
+        <p class="text-silk/30 text-caption">© 2026 Jhumur Hut. All rights reserved.</p>
+    </footer>
+
+    <!-- Add Subscription Modal -->
+    <div id="addSubModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-obsidian/80 backdrop-blur-md hidden">
+        <div class="glass-luxe rounded-3xl max-w-md w-full max-h-[92vh] overflow-y-auto p-6 sm:p-8 shadow-float border border-white/10">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+                <h2 class="font-serif text-2xl font-bold text-silk">Add Subscription</h2>
+                <button onclick="closeAddSubModal()" class="w-10 h-10 rounded-full glass-luxe hover:bg-white/10 text-silk/90 flex items-center justify-center hover:text-rose-gold transition-all duration-300"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form onsubmit="createSubscription(event)" class="space-y-4 text-body-sm">
+                <div>
+                    <label class="block font-semibold text-silk mb-1">Select Product *</label>
+                    <select id="subProduct" required class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30">
+                        <option value="">Choose a product...</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block font-semibold text-silk mb-1">Delivery Frequency *</label>
+                    <select id="subFrequency" required class="w-full p-4 bg-onyx/50 border border-white/10 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-gold/50 focus:border-rose-gold transition-all duration-300 text-silk placeholder-silk/30">
+                        <option value="30">Every 30 days</option>
+                        <option value="45" selected>Every 45 days</option>
+                        <option value="60">Every 60 days</option>
+                        <option value="90">Every 90 days</option>
+                    </select>
+                </div>
+                <div class="glass-luxe p-4 rounded-xl border border-white/10">
+                    <p class="font-semibold text-silk mb-2 flex items-center gap-2"><i class="fa-solid fa-circle-info text-rose-gold"></i> You'll save 15% on every order</p>
+                    <p class="text-body-sm text-silk/60">Free shipping on all subscription orders. Pause, skip, or cancel anytime.</p>
+                </div>
+                <div class="flex gap-3 pt-2">
+                    <button type="button" onclick="closeAddSubModal()" class="flex-1 glass-luxe hover:bg-white/10 text-silk py-3 rounded-xl border border-white/10 shadow-float flex items-center justify-center transition-colors font-semibold text-body-sm">Cancel</button>
+                    <button type="submit" class="flex-1 btn-impact bg-pearl text-obsidian shadow-float hover:shadow-glow transition-all duration-400 text-body-sm py-3 rounded-xl flex items-center justify-center">Create Subscription</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/shared-utils.js"></script>
+    <script src="/header-utils.js"></script>
+    <script src="/loyalty-engine.js"></script>
+    <script>
+    // Use shared utilities - initTheme, toggleTheme, updateThemeToggleIcon available via window.*
+    // getProducts, getLoggedUser available via window.*
+    // showToast available via window.*
+
+    // Auth check
+    const loggedUser = getLoggedUser();
+    if (!loggedUser) { window.location.href = "login.html"; }
+
+    function renderSubscriptions() {
+        const subs = JSON.parse(localStorage.getItem('jhumur_subscriptions') || '[]');
+        const products = getProducts();
+        const container = document.getElementById('subscriptionsContainer');
+        const emptyState = document.getElementById('emptySubscriptions');
+
+        const activeSubs = subs.filter(s => s.status === 'active');
+
+        if (activeSubs.length === 0) {
+            container.innerHTML = '';
+            emptyState.classList.remove('hidden');
+            return;
+        }
+
+        emptyState.classList.add('hidden');
+
+        container.innerHTML = activeSubs.map(sub => {
+            const product = products.find(p => p.id === sub.productId);
+            if (!product) return '';
+
+            const nextDelivery = new Date(sub.nextDelivery);
+            const isPaused = sub.paused;
+            const isSkipped = sub.skipNext;
+            const subscriptionPrice = Math.round(product.price * 0.85);
+
+            return `
+                <div class="card-luxe p-5 space-y-4" data-sub-id="${sub.id}">
+                    <div class="flex gap-4">
+                        <img src="${product.image}" alt="${product.name}" class="w-20 h-20 object-cover rounded-xl">
+                        <div class="flex-1 min-w-0">
+                            <div class="flex items-center justify-between mb-2">
+                                <h4 class="font-serif font-semibold text-body-md text-silk truncate">${product.name}</h4>
+                                <span class="px-3 py-1 rounded-full text-caption font-bold ${sub.paused ? 'bg-amber-400/20 text-amber-300' : 'bg-emerald-400/20 text-emerald-300'}">
+                                    ${sub.paused ? 'Paused' : 'Active'}
+                                </span>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-4 text-body-sm text-silk/60 mb-3">
+                                <span><b>Frequency:</b> Every ${sub.frequencyDays} days</span>
+                                <span><b>Next Delivery:</b> ${nextDelivery.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}</span>
+                                <span class="font-bold text-rose-gold">৳ ${subscriptionPrice.toLocaleString()}<span class="font-normal text-silk/40 line-through ml-1">৳ ${product.price.toLocaleString()}</span></span>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <button onclick="togglePause('${sub.id}')" class="px-4 py-2 rounded-xl glass-luxe hover:bg-white/10 text-silk font-semibold text-body-sm transition-colors flex items-center gap-2">
+                                    <i class="fa-solid ${sub.paused ? 'fa-play' : 'fa-pause'} text-sm"></i>
+                                    <span>${sub.paused ? 'Resume' : 'Pause'}</span>
+                                </button>
+                                <button onclick="skipNext('${sub.id}')" class="px-4 py-2 rounded-xl glass-luxe hover:bg-white/10 text-silk font-semibold text-body-sm transition-colors flex items-center gap-2">
+                                    <i class="fa-solid fa-forward-step text-sm"></i>
+                                    <span>Skip Next</span>
+                                </button>
+                                <button onclick="changeFrequency('${sub.id}')" class="px-4 py-2 rounded-xl glass-luxe hover:bg-white/10 text-silk font-semibold text-body-sm transition-colors flex items-center gap-2">
+                                    <i class="fa-solid fa-calendar-days text-sm"></i>
+                                    <span>Change Frequency</span>
+                                </button>
+                                <button onclick="swapProduct('${sub.id}')" class="px-4 py-2 rounded-xl glass-luxe hover:bg-white/10 text-silk font-semibold text-body-sm transition-colors flex items-center gap-2">
+                                    <i class="fa-solid fa-exchange-alt text-sm"></i>
+                                    <span>Swap Product</span>
+                                </button>
+                                <button onclick="cancelSubscription('${sub.id}')" class="px-4 py-2 rounded-xl glass-luxe hover:bg-white/10 text-rose-400 font-semibold text-body-sm transition-colors flex items-center gap-2">
+                                    <i class="fa-solid fa-trash-can text-sm"></i>
+                                    <span>Cancel</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+            `;
+        }).join('');
+    }
+
+    function renderHistory() {
+        const subs = JSON.parse(localStorage.getItem('jhumur_subscriptions') || '[]');
+        const products = getProducts();
+        const container = document.getElementById('subscriptionHistory');
+
+        const allSubs = subs.filter(s => s.status !== 'active').sort((a, b) => b.createdAt - a.createdAt);
+
+        if (allSubs.length === 0) {
+            container.innerHTML = '<p class="text-center text-silk/40 py-8">No past subscriptions</p>';
+            return;
+        }
+
+        container.innerHTML = allSubs.map(sub => {
+            const product = products.find(p => p.id === sub.productId);
+            if (!product) return '';
+
+            const created = new Date(sub.createdAt);
+            const ended = sub.endedAt ? new Date(sub.endedAt) : null;
+
+            const statusClass = sub.status === 'cancelled' ? 'bg-rose-400/20 text-rose-300' : 'bg-slate-400/20 text-slate-300';
+
+            return `
+                <div class="card-luxe p-4">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <img src="${product.image}" alt="${product.name}" class="w-12 h-12 object-cover rounded-lg">
+                            <div>
+                                <p class="font-semibold text-silk">${product.name}</p>
+                                <p class="text-caption text-silk/50">Frequency: Every ${sub.frequencyDays} days</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <span class="px-3 py-1 rounded-full text-caption font-bold ${statusClass}">${sub.status}</span>
+                            <p class="text-caption text-silk/50 mt-1">Started: ${created.toLocaleDateString()}${ended ? ' • Ended: ' + ended.toLocaleDateString() : ''}</p>
+                        </div>
+                    </div>
+                `;
+        }).join('');
+    }
+
+    // Modal functions
+    function openAddSubscriptionModal() {
+        populateProductSelect();
+        document.getElementById('addSubModal').classList.remove('hidden');
+    }
+
+    function closeAddSubModal() {
+        document.getElementById('addSubModal').classList.add('hidden');
+    }
+
+    function populateProductSelect() {
+        const products = getProducts();
+        const select = document.getElementById('subProduct');
+        select.innerHTML = '<option value="">Choose a product...</option>' + products.filter(p => p.subscriptionEligible).map(p => `<option value="${p.id}">${p.name} (৳${p.price.toLocaleString()})</option>`).join('');
+    }
+
+    function createSubscription(e) {
+        e.preventDefault();
+        const productId = parseInt(document.getElementById('subProduct').value);
+        const frequency = parseInt(document.getElementById('subFrequency').value);
+
+        if (!productId) return showToast('Please select a product', 'error');
+
+        const user = getLoggedUser();
+        if (!user) return showToast('Please log in first', 'error');
+
+        // Check if already subscribed to this product
+        const subs = JSON.parse(localStorage.getItem('jhumur_subscriptions') || '[]');
+        const existing = subs.find(s => s.productId === productId && s.status === 'active');
+        if (existing) return showToast('You already have an active subscription for this product!', 'error');
+
+        const subscription = {
+            id: 'sub_' + Date.now(),
+            productId,
+            frequencyDays: frequency,
+            status: 'active',
+            createdAt: Date.now(),
+            nextDelivery: Date.now() + frequency * 86400000,
+            paused: false,
+            skipNext: false,
+            totalDeliveries: 0
+        };
+
+        subs.push(subscription);
+        localStorage.setItem('jhumur_subscriptions', JSON.stringify(subs));
+
+        closeAddSubModal();
+        showToast('Subscription created successfully! You\'ll save 15% on every order.', 'success');
+        renderSubscriptions();
+        renderHistory();
+    }
+
+    function togglePause(subId) {
+        const subs = JSON.parse(localStorage.getItem('jhumur_subscriptions') || '[]');
+        const sub = subs.find(s => s.id === subId);
+        if (sub) {
+            sub.paused = !sub.paused;
+            localStorage.setItem('jhumur_subscriptions', JSON.stringify(subs));
+            renderSubscriptions();
+            showToast(sub.paused ? 'Subscription paused' : 'Subscription resumed', 'success');
+        }
+    }
+
+    function skipNext(subId) {
+        const subs = JSON.parse(localStorage.getItem('jhumur_subscriptions') || '[]');
+        const sub = subs.find(s => s.id === subId);
+        if (sub) {
+            sub.skipNext = true;
+            sub.nextDelivery = Date.now() + sub.frequencyDays * 86400000;
+            localStorage.setItem('jhumur_subscriptions', JSON.stringify(subs));
+            renderSubscriptions();
+            showToast('Next delivery skipped', 'success');
+        }
+    }
+
+    function changeFrequency(subId) {
+        const frequencies = [30, 45, 60, 90];
+        const subs = JSON.parse(localStorage.getItem('jhumur_subscriptions') || '[]');
+        const sub = subs.find(s => s.id === subId);
+        if (!sub) return;
+
+        const currentIndex = frequencies.indexOf(sub.frequencyDays);
+        const nextIndex = (currentIndex + 1) % frequencies.length;
+        sub.frequencyDays = frequencies[nextIndex];
+        sub.nextDelivery = Date.now() + sub.frequencyDays * 86400000;
+        localStorage.setItem('jhumur_subscriptions', JSON.stringify(subs));
+        renderSubscriptions();
+        showToast(`Frequency changed to every ${sub.frequencyDays} days`, 'success');
+    }
+
+    function swapProduct(subId) {
+        const products = getProducts().filter(p => p.subscriptionEligible);
+        const choice = prompt(`Choose a product to swap to:\n${products.map((p, i) => `${i+1}. ${p.name} (৳${p.price.toLocaleString()})`).join('\n')}\n\nEnter number:`);
+        const index = parseInt(choice) - 1;
+        if (index >= 0 && index < products.length) {
+            const subs = JSON.parse(localStorage.getItem('jhumur_subscriptions') || '[]');
+            const sub = subs.find(s => s.id === subId);
+            if (sub) {
+                sub.productId = products[index].id;
+                localStorage.setItem('jhumur_subscriptions', JSON.stringify(subs));
+                renderSubscriptions();
+                showToast('Product swapped successfully', 'success');
+            }
+        }
+    }
+
+    function cancelSubscription(subId) {
+        if (!confirm('Are you sure you want to cancel this subscription? You\'ll lose your 15% discount.')) return;
+
+        const subs = JSON.parse(localStorage.getItem('jhumur_subscriptions') || '[]');
+        const sub = subs.find(s => s.id === subId);
+        if (sub) {
+            sub.status = 'cancelled';
+            sub.endedAt = Date.now();
+            localStorage.setItem('jhumur_subscriptions', JSON.stringify(subs));
+            renderSubscriptions();
+            renderHistory();
+            showToast('Subscription cancelled', 'success');
+        }
+    }
+
+    // Initialize
+    initTheme();
+    renderHeaderAccountSystem();
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js')
+                .then(reg => console.log('[SW] Registered:', reg.scope))
+                .catch(err => console.log('[SW] Registration failed:', err));
+        });
+    }
+    if (window.TouchGestures) window.TouchGestures.init();
+    if (window.LoyaltyEngine) window.LoyaltyEngine.init();
+    renderSubscriptions();
+    renderHistory();
+
+    // Initialize Performance & Launch Engine
+    if (window.PerformanceLaunch) {
+        window.PerformanceLaunch.init();
+    }
+
+    // Scroll reveal animations
+    document.addEventListener('DOMContentLoaded', () => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal, .animate-reveal').forEach(el => observer.observe(el));
+    });
+    </script>
+</body>
+</html>

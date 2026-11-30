@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Order Management | Jhumur Hut</title>
+
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#080808" media="(prefers-color-scheme: dark)">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jhumur Hut Orders">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Jhumur Hut Orders">
+    <meta name="format-detection" content="telephone=no">
+
+    <link rel="preload" as="style" href="/design-system.css" fetchpriority="high">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" crossorigin>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/design-system.css" media="print" onload="this.media='all'">
+    <link rel="preload" as="script" href="/shared-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/header-utils.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/accessibility-seo.js" fetchpriority="high">
+    <link rel="preload" as="script" href="/performance.js" fetchpriority="high">
+
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { obsidian: '#080808', onyx: '#121212', 'rose-gold': '#E5B7A1', 'champagne-luxe': '#F3E5D8', 'deep-rose': '#9D2D44', 'neon-rose': '#FF3B6B', silk: '#F9F7F5', pearl: '#FFFFFF' }, fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Plus Jakarta Sans', 'sans-serif'], cursive: ['Great Vibes', 'cursive'] }, fontSize: { 'display-xl': ['clamp(3.5rem, 8vw, 7rem)', { lineHeight: '1.05', letterSpacing: '-0.03em', fontWeight: '700' }], 'display-lg': ['clamp(2.5rem, 6vw, 5rem)', { lineHeight: '1.1', letterSpacing: '-0.02em', fontWeight: '600' }], 'display-md': ['clamp(2rem, 4.5vw, 3.5rem)', { lineHeight: '1.15', letterSpacing: '-0.01em', fontWeight: '600' }], 'display-sm': ['clamp(1.5rem, 3vw, 2.5rem)', { lineHeight: '1.2', letterSpacing: '0', fontWeight: '500' }], 'headline': ['clamp(1.25rem, 2.5vw, 2rem)', { lineHeight: '1.3', letterSpacing: '0', fontWeight: '500' }], 'title-lg': ['clamp(1.125rem, 2vw, 1.5rem)', { lineHeight: '1.4', letterSpacing: '0', fontWeight: '500' }], 'title-md': ['clamp(1rem, 1.5vw, 1.25rem)', { lineHeight: '1.45', letterSpacing: '0', fontWeight: '500' }], 'body-lg': ['clamp(1rem, 1.25vw, 1.125rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }], 'body-md': ['clamp(0.9375rem, 1vw, 1rem)', { lineHeight: '1.6', letterSpacing: '0', fontWeight: '400' }], 'body-sm': ['clamp(0.8125rem, 0.875vw, 0.875rem)', { lineHeight: '1.55', letterSpacing: '0', fontWeight: '400' }], 'caption': ['clamp(0.75rem, 0.75vw, 0.8125rem)', { lineHeight: '1.5', letterSpacing: '0.01em', fontWeight: '400' }], 'micro': ['clamp(0.6875rem, 0.625vw, 0.75rem)', { lineHeight: '1.45', letterSpacing: '0.02em', fontWeight: '500' }], }, boxShadow: { 'float': '0 30px 60px -12px rgba(0, 0, 0, 0.25)', 'glow': '0 0 40px rgba(157, 45, 68, 0.15)', }, backgroundImage: { 'gradient-luxury': 'linear-gradient(135deg, #080808 0%, #121212 50%, #080808 100%)', } } }
+    </script>
+</head>
+<body class="antialiased flex flex-col justify-between min-h-screen bg-obsidian text-silk" data-theme="dark">
+
+    <div class="relative border-b border-white/10">
+        <header class="relative z-30 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="h-14 md:h-16 w-auto flex items-center justify-center group-hover:scale-105 transition-transform duration-400 flex-shrink-0">
+                    <img src="https://raw.githubusercontent.com/JhumurHut/global/refs/heads/main/Logo.png" alt="Jhumur Hut Official Logo" class="h-full w-auto object-contain drop-shadow-sm transition-transform duration-400 group-hover:rotate-3">
+                </div>
+                <div>
+                    <span class="font-cursive text-4xl md:text-5xl font-normal text-rose-gold block leading-none drop-shadow-sm tracking-wide animate-fade-up">Jhumur Hut</span>
+                    <span class="text-[10px] tracking-widest uppercase font-semibold text-silk/50 block mt-1 animate-fade-up delay-1">Ladies Beauty & Skincare Paradise</span>
+                </div>
+            </a>
+            <a href="admin.html" class="p-3 glass-luxe rounded-full shadow-float hover:scale-105 transition-all duration-300 flex items-center justify-center text-silk/90 hover:text-rose-gold">
+                <i class="fa-solid fa-arrow-left text-base"></i>
+            </a>
+        </header>
+    </div>
+
+    <main class="max-w-6xl w-full mx-auto px-4 py-12 my-auto flex-1">
+        <div class="animate-reveal">
+            <h1 class="font-serif text-display-sm font-bold text-silk mb-2">Order Management</h1>
+            <p class="text-body-sm text-silk/60">View and manage customer orders</p>
+        </div>
+
+        <!-- STATS SUMMARY -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8 animate-reveal delay-1" id="orderStats"></div>
+
+        <!-- ORDERS LIST -->
+        <div id="ordersList" class="space-y-4 animate-reveal delay-2"></div>
+    </main>
+
+    <!-- ORDER DETAIL MODAL -->
+    <div id="orderDetailModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-obsidian/80 backdrop-blur-md hidden">
+        <div class="glass-luxe rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto p-6 sm:p-8 shadow-float border border-white/10">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+                <h2 class="font-serif text-title-lg font-bold text-silk">Order Details</h2>
+                <button onclick="closeOrderDetailModal()" class="w-10 h-10 rounded-full glass-luxe hover:bg-white/10 text-silk/90 flex items-center justify-center hover:text-rose-gold transition-all duration-300"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="orderDetailContent" class="space-y-4 text-body-sm"></div>
+        </div>
+    </div>
+
+    <footer class="bg-onyx text-silk/60 py-8 text-center text-body-sm border-t border-white/10">
+        <p class="font-cursive text-3xl text-rose-gold mb-1">Jhumur Hut</p>
+        <p class="text-silk/40 mb-2">Dhaka, Bangladesh | Authentic Ladies Beauty & Skincare Paradise</p>
+        <p class="text-silk/30 text-caption">© 2026 Jhumur Hut. All rights reserved.</p>
+    </footer>
+
+    <script src="/shared-utils.js"></script>
+    <script src="/header-utils.js"></script>
+    <script>
+    // Use shared utilities - initTheme, toggleTheme, updateThemeToggleIcon available via window.*
+    // getOrders, saveOrders available via window.*
+
+    function renderOrders() {
+        const orders = getOrders();
+        const container = document.getElementById('ordersList');
+
+        // Stats
+        const totalOrders = orders.length;
+        const totalRevenue = orders.reduce((sum, o) => sum + parseFloat(o.grandTotal || 0), 0);
+        const processing = orders.filter(o => o.status === 'PROCESSING').length;
+        const completed = orders.filter(o => o.status === 'COMPLETED' || o.status === 'DELIVERED').length;
+
+        document.getElementById('orderStats').innerHTML = `
+            <div class="glass-luxe rounded-2xl p-5 border border-white/10 shadow-float hover:shadow-glow transition-shadow duration-300">
+                <p class="text-caption text-silk/50 uppercase tracking-wider">Total Orders</p>
+                <p class="font-serif text-2xl font-bold text-silk mt-1">${totalOrders}</p>
+            </div>
+            <div class="glass-luxe rounded-2xl p-5 border border-white/10 shadow-float hover:shadow-glow transition-shadow duration-300">
+                <p class="text-caption text-silk/50 uppercase tracking-wider">Total Revenue</p>
+                <p class="font-serif text-2xl font-bold text-rose-gold mt-1">৳${totalRevenue.toLocaleString()}</p>
+            </div>
+            <div class="glass-luxe rounded-2xl p-5 border border-white/10 shadow-float hover:shadow-glow transition-shadow duration-300">
+                <p class="text-caption text-silk/50 uppercase tracking-wider">Processing</p>
+                <p class="font-serif text-2xl font-bold text-amber-400 mt-1">${processing}</p>
+            </div>
+            <div class="glass-luxe rounded-2xl p-5 border border-white/10 shadow-float hover:shadow-glow transition-shadow duration-300">
+                <p class="text-caption text-silk/50 uppercase tracking-wider">Completed</p>
+                <p class="font-serif text-2xl font-bold text-emerald-400 mt-1">${completed}</p>
+            </div>
+        `;
+
+        if (orders.length === 0) {
+            container.innerHTML = `<div class="text-center py-16 glass-luxe rounded-3xl border border-white/10"><i class="fa-solid fa-box-open text-4xl text-rose-gold/50 mb-4"></i><p class="text-silk/50 text-body-md">No customer orders received yet.</p></div>`;
+            return;
+        }
+
+        container.innerHTML = orders.map(o => `
+            <div class="glass-luxe rounded-2xl p-5 border border-white/10 shadow-float space-y-3 text-body-sm hover:shadow-glow transition-all duration-300 cursor-pointer" onclick="openOrderDetail('${o.orderId}')">
+                <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                    <div>
+                        <span class="font-bold text-silk text-body-md">${o.orderId}</span>
+                        <span class="text-caption text-silk/50 ml-2">${o.dateTime}</span>
+                    </div>
+                    <span class="glass-luxe text-silk font-bold px-3 py-1.5 rounded-full text-capitalize text-caption">${o.payMethod}</span>
+                </div>
+                <div>
+                    <p class="font-semibold text-silk">Customer: ${o.customerName || o.name} (${o.phone})</p>
+                    <p class="text-silk/50">Address: ${o.address}, ${o.city}</p>
+                </div>
+                <div class="glass-luxe p-3 rounded-xl border border-white/10">
+                    <p class="font-semibold mb-2 text-silk">Ordered Items:</p>
+                    ${o.items && o.items.length ? o.items.map(i => `<div class="flex justify-between text-silk/60"><span>• ${i.name}</span><span class="font-medium text-rose-gold">৳ ${i.price.toLocaleString()}</span></div>`).join('') : '<p class="text-silk/40 text-caption">No items listed</p>'}
+                </div>
+                <div class="flex justify-between items-center pt-2 font-bold text-body-md text-silk">
+                    <span>Grand Total: ৳ ${parseFloat(o.grandTotal || 0).toLocaleString()}</span>
+                    <div class="flex items-center gap-2">
+                        <select onchange="updateOrderStatus('${o.orderId}', this.value)" class="glass-luxe p-1.5 rounded-lg text-caption focus:outline-none focus:ring-2 focus:ring-rose-gold/50 border border-white/10" style="background: rgba(255,255,255,0.02);">
+                            <option value="PROCESSING" ${o.status === 'PROCESSING' ? 'selected' : ''}>Processing</option>
+                            <option value="SHIPPED" ${o.status === 'SHIPPED' ? 'selected' : ''}>Shipped</option>
+                            <option value="DELIVERED" ${o.status === 'DELIVERED' ? 'selected' : ''}>Delivered</option>
+                            <option value="CANCELLED" ${o.status === 'CANCELLED' ? 'selected' : ''}>Cancelled</option>
+                        </select>
+                        <button onclick="event.stopPropagation(); deleteOrder('${o.orderId}')" class="p-2 rounded-xl text-rose-400 hover:bg-rose-400/10 transition-colors glass-luxe" aria-label="Delete order ${o.orderId}"><i class="fa-solid fa-trash-can"></i></button>
+                    </div>
+                </div>
+            </div>
+        `).join('');
+    }
+
+    function openOrderDetail(orderId) {
+        const orders = getOrders();
+        const order = orders.find(o => o.orderId === orderId);
+        if (!order) return;
+
+        const container = document.getElementById('orderDetailContent');
+        container.innerHTML = `
+            <div class="grid grid-cols-2 gap-4 p-4 glass-luxe rounded-2xl border border-white/10">
+                <div><p class="text-caption text-silk/50">Order ID</p><p class="font-bold text-silk">${order.orderId}</p></div>
+                <div><p class="text-caption text-silk/50">Date</p><p class="font-medium text-silk">${order.dateTime}</p></div>
+                <div><p class="text-caption text-silk/50">Status</p><p class="font-bold px-2 py-1 rounded-full text-capitalize ${getStatusClass(order.status)}">${order.status}</p></div>
+                <div><p class="text-caption text-silk/50">Payment</p><p class="font-medium text-silk">${order.payMethod}</p></div>
+            </div>
+            <div class="space-y-3">
+                <div class="border-b border-white/10 pb-3"><p class="font-semibold text-silk mb-1">Customer Details</p><p class="text-silk/70">${order.customerName || order.name}</p><p class="text-silk/60">${order.phone}</p><p class="text-silk/60">${order.customerEmail || order.email}</p></div>
+                <div class="border-b border-white/10 pb-3"><p class="font-semibold text-silk mb-1">Shipping Address</p><p class="text-silk/70">${order.address}, ${order.city}</p></div>
+                <div><p class="font-semibold text-silk mb-1">Items</p>${order.items && order.items.length ? order.items.map(i => `<div class="flex justify-between py-1 border-b border-white/10"><span class="text-silk/70">${i.name}</span><span class="font-medium text-rose-gold">৳ ${i.price.toLocaleString()}</span></div>`).join('') : '<p class="text-silk/40">No items</p>'}</div>
+                <div class="pt-3 border-t border-white/10 flex justify-between font-bold text-silk text-body-lg"><span>Grand Total</span><span class="text-rose-gold">৳ ${parseFloat(order.grandTotal || 0).toLocaleString()}</span></div>
+            </div>
+        `;
+        document.getElementById('orderDetailModal').classList.remove('hidden');
+    }
+
+    function getStatusClass(status) {
+        const classes = {
+            'PROCESSING': 'bg-amber-400/20 text-amber-300',
+            'SHIPPED': 'bg-blue-400/20 text-blue-300',
+            'DELIVERED': 'bg-emerald-400/20 text-emerald-300',
+            'CANCELLED': 'bg-rose-400/20 text-rose-300'
+        };
+        return classes[status] || 'bg-slate-400/20 text-slate-300';
+    }
+
+    function closeOrderDetailModal() {
+        document.getElementById('orderDetailModal').classList.add('hidden');
+    }
+
+    function updateOrderStatus(orderId, newStatus) {
+        let orders = getOrders();
+        orders = orders.map(o => o.orderId === orderId ? {...o, status: newStatus} : o);
+        saveOrders(orders);
+        renderOrders();
+        closeOrderDetailModal();
+        showToast(`Order status updated to ${newStatus}`, 'success');
+    }
+
+    function deleteOrder(id) {
+        if (confirm('Are you sure you want to delete this order?')) {
+            let orders = getOrders();
+            orders = orders.filter(o => o.orderId !== id);
+            saveOrders(orders);
+            renderOrders();
+            showToast('Order deleted successfully', 'success');
+        }
+    }
+
+    // Initialize
+    initTheme();
+    renderHeaderAccountSystem();
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js')
+                .then(reg => console.log('[SW] Registered:', reg.scope))
+                .catch(err => console.log('[SW] Registration failed:', err));
+        });
+    }
+    if (window.TouchGestures) window.TouchGestures.init();
+    renderOrders();
+
+    // Initialize Performance & Launch Engine
+    if (window.PerformanceLaunch) {
+        window.PerformanceLaunch.init();
+    }
+
+    // Scroll reveal animations
+    document.addEventListener('DOMContentLoaded', () => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal, .animate-reveal').forEach(el => observer.observe(el));
+    });
+    </script>
+</body>
+</html>
